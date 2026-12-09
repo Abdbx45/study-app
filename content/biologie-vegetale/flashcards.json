@@ -1,0 +1,1815 @@
+{
+  "subject": "biologie-vegetale",
+  "version": 1,
+  "items": [
+    {
+      "id": "bv-ch1-fc-001",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "définition",
+        "végétal"
+      ],
+      "front": "Définition d'un végétal (syllabus)",
+      "back": "Organisme eucaryote pluricellulaire autotrophe, faisant la photosynthèse et adapté à la vie sur Terre.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-002",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "biosphère",
+        "définition"
+      ],
+      "front": "Biosphère",
+      "back": "Ensemble des organismes vivants et des conditions abiotiques (physico-chimiques) de l'environnement, c'est-à-dire l'ensemble des écosystèmes terrestres et marins.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-003",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "photoautotrophie",
+        "définition"
+      ],
+      "front": "Photo-autotrophie",
+      "back": "Mode de nutrition qui permet l'élaboration de molécules organiques à partir de molécules inorganiques grâce à l'énergie lumineuse.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-004",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "molécules organiques",
+        "définition"
+      ],
+      "front": "Molécules organiques",
+      "back": "Molécules propres aux êtres vivants, trouvées uniquement dans l'activité biologique (ex. glucides).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-005",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "oxygène",
+        "biogène"
+      ],
+      "front": "Origine du dioxygène atmosphérique",
+      "back": "Origine biotique (biogène) : il a été produit par la photosynthèse, d'abord des organismes unicellulaires marins / algues, puis des végétaux terrestres.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-006",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "ozone"
+      ],
+      "front": "Comment se forme la couche d'ozone et à quoi sert-elle ?",
+      "back": "L'ozone (O3) se forme dans la stratosphère (10-40 km) par recombinaison de molécules de dioxygène. Elle protège la Terre de certains rayons UV.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-007",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "chaîne trophique",
+        "producteurs primaires"
+      ],
+      "front": "Pourquoi les végétaux sont-ils des producteurs primaires ?",
+      "back": "Ils synthétisent des molécules organiques à partir de molécules inorganiques ; tous les hétérotrophes (consommateurs, décomposeurs) en dépendent directement ou indirectement. Ils sont à la base de l'immense majorité des chaînes trophiques.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-008",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "détritivores"
+      ],
+      "front": "Détritivores",
+      "back": "Hétérotrophes décomposeurs de matière organique morte (végétale ou animale).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-009",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "climat",
+        "CO2"
+      ],
+      "front": "Rôle des végétaux face au réchauffement climatique",
+      "back": "En consommant du CO2 (réactif de la photosynthèse), ils diminuent la concentration en CO2 atmosphérique ; d'où l'importance de préserver les forêts.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-010",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "médicaments",
+        "exemples"
+      ],
+      "front": "Quinine : origine et usage",
+      "back": "Extraite de l'écorce des arbres du genre Cinchona ; utilisée dans le traitement de la malaria (paludisme).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-011",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "médicaments",
+        "exemples"
+      ],
+      "front": "Vinblastine : origine et usage",
+      "back": "Molécule anticancéreuse (cancer des ovaires selon les notes) extraite de la pervenche de Madagascar.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-012",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "histoire",
+        "médicaments"
+      ],
+      "front": "Materia Medica",
+      "back": "Plus ancien document décrivant les usages thérapeutiques des plantes (près de 600 espèces), écrit par le Grec Dioscorides au Ier siècle de notre ère.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-013",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "médicaments",
+        "chiffres"
+      ],
+      "front": "Part des nouvelles molécules anticancéreuses d'origine végétale",
+      "back": "75 %.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-014",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "exemples",
+        "usages"
+      ],
+      "front": "Safran : de quoi est-il constitué ?",
+      "back": "Des stigmates de la fleur de Crocus sativus (Iridaceae).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-015",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "exemples",
+        "usages",
+        "fruits"
+      ],
+      "front": "Blé tendre vs blé dur",
+      "back": "Blé tendre (Triticum aestivum) → farine pour le pain ; blé dur (Triticum durum) → pâtes. Même genre, même famille (Poaceae), même type de fruit : le caryopse (fruit sec indéhiscent).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-016",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "exemples",
+        "usages",
+        "fruits"
+      ],
+      "front": "Café : origine botanique",
+      "back": "Graines de caféiers (Coffea robusta, Coffea arabica… ; Rubiaceae), contenues dans des fruits appelés baies.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-017",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "exemples",
+        "usages",
+        "fruits"
+      ],
+      "front": "Coton : origine botanique",
+      "back": "Fibres cellulosiques liées au tégument des graines de Gossypium spp. (Malvaceae) ; les graines sont dans une capsule à 5 loges.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-018",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "eucaryote",
+        "cellule"
+      ],
+      "front": "Eucaryote",
+      "back": "Organisme dont le noyau (donc l'ADN) est entouré d'une double membrane ; ses cellules contiennent des organites délimités par une membrane (ex. réticulum endoplasmique).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-019",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "procaryote",
+        "cellule"
+      ],
+      "front": "Procaryote",
+      "back": "Organisme sans noyau : son ADN est rassemblé dans le cytoplasme.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-020",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "immobilisme",
+        "définition"
+      ],
+      "front": "Immobilisme (végétaux)",
+      "back": "La vie et la croissance d'un individu se font à un seul endroit ; il ne se déplace plus une fois son développement commencé (seules les graines peuvent être déplacées avant de se fixer).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-021",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "terrestre",
+        "algues"
+      ],
+      "front": "Pourquoi les nénuphars sont-ils des végétaux et pas des algues ?",
+      "back": "Ce sont des végétaux retournés secondairement à la vie aquatique : leurs ancêtres étaient des plantes terrestres.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-022",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "autotrophe",
+        "définition"
+      ],
+      "front": "Organisme autotrophe",
+      "back": "Utilise des molécules inorganiques (eau, CO2) pour en faire des molécules organiques (glucides).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-023",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "hétérotrophe",
+        "définition"
+      ],
+      "front": "Organisme hétérotrophe",
+      "back": "Ne sait utiliser que des molécules organiques (venant d'autres organismes) pour fabriquer ses propres molécules organiques.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-024",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "chimioautotrophe"
+      ],
+      "front": "Organismes chimio-autotrophes",
+      "back": "Certaines bactéries qui tirent leur énergie de l'oxydation de composés inorganiques (ex. H2S, NH4 ; molécules soufrées).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-025",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "taxonomie",
+        "définition"
+      ],
+      "front": "Taxonomie",
+      "back": "Discipline (sous-discipline) de la biologie qui identifie (décrit), nomme et classe les êtres vivants de façon ordonnée.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-026",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "histoire"
+      ],
+      "front": "Premier auteur connu à avoir proposé une classification du vivant",
+      "back": "Aristote (384-322 av. J.-C.), qui ordonnait les êtres vivants selon leur complexité.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-027",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "espèce"
+      ],
+      "front": "Unité de base de toute classification",
+      "back": "L'espèce (seule entité « réelle » ; les rangs supérieurs résultent de règles humaines).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-028",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "espèce",
+        "définition"
+      ],
+      "front": "Définition biologique de l'espèce",
+      "back": "Ensemble des individus capables de se reproduire entre eux (interféconds, même pool génétique) et d'avoir une descendance fertile.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-029",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "espèce",
+        "définition"
+      ],
+      "front": "Définition morphologique de l'espèce",
+      "back": "Ensemble des individus qui se ressemblent plus entre eux qu'ils ne ressemblent aux membres d'une autre espèce, sur base de caractères communs observables.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-030",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "caractère",
+        "définition"
+      ],
+      "front": "Caractère (taxonomie)",
+      "back": "Propriété héréditaire observable d'un organisme (morphologique, biochimique, physiologique, moléculaire…). Ex. nombre de pétales, phyllotaxie, forme des feuilles, forme des trichomes.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-031",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "caractère diagnostique"
+      ],
+      "front": "Caractère diagnostique",
+      "back": "Caractère (macro- ou microscopique) qui permet de différencier une espèce ; il doit avoir une base génétique forte (ex. nombre de pétales).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-032",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "nomenclature",
+        "Linné"
+      ],
+      "front": "Nomenclature binomiale",
+      "back": "Système de nom scientifique en 2 mots latins (genre + adjectif spécifique), instauré par Linné (XVIIIe siècle).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-033",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "front": "Règles d'écriture d'un nom scientifique",
+      "back": "Genre avec majuscule, adjectif spécifique sans majuscule, les deux en italique (ni souligné, ni gras). Ex. Papaver somniferum.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-034",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature",
+        "abréviations"
+      ],
+      "front": "spp. vs sp.",
+      "back": "spp. = toutes/plusieurs espèces d'un genre (Lactuca spp.) ; sp. = une espèce non identifiée d'un genre (Lactuca sp.).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-035",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "nomenclature",
+        "autorité"
+      ],
+      "front": "Autorité botanique",
+      "back": "Nom du chercheur qui a validé le nom scientifique actuel, écrit après le nom de l'espèce (souvent abrégé : « L. » = Linné).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-036",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "herbarium"
+      ],
+      "front": "Herbarium",
+      "back": "Institution scientifique (centre de recherche) qui conserve des spécimens séchés, mis en herbier et étiquetés, dont les spécimens types qui ont servi à décrire les espèces.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-037",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "herbarium",
+        "types"
+      ],
+      "front": "Type (spécimen)",
+      "back": "Spécimen d'herbier utilisé comme référence pour la description d'une espèce. Il en existe plusieurs sortes : holotype, isotype, syntype, néotype…",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-038",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "nom vernaculaire"
+      ],
+      "front": "Nom vernaculaire",
+      "back": "Nom « commun » d'une espèce (ex. ortie, pissenlit, pavot somnifère).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-039",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "synonymie"
+      ],
+      "front": "Synonymie",
+      "back": "Même espèce décrite plusieurs fois (à des endroits différents, sur base de petites différences) sous des noms différents ; fréquent chez les Lamiaceae.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-040",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "hybride"
+      ],
+      "front": "Comment écrit-on un hybride entre espèces ?",
+      "back": "Avec un « × » entre le genre et l'adjectif : Mentha × piperita L. (menthe poivrée).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-041",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "population"
+      ],
+      "front": "Population",
+      "back": "Groupe d'individus conspécifiques vivant au même endroit et se reproduisant essentiellement entre eux (partage d'allèles).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-042",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "génotype"
+      ],
+      "front": "Génotype",
+      "back": "Combinaison unique d'allèles (= versions d'un gène) d'un individu.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-043",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "aire de répartition"
+      ],
+      "front": "Aire de répartition",
+      "back": "Zone géographique où les individus d'une espèce peuvent survivre et se reproduire naturellement ; elle dépend de l'écologie de l'espèce.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-044",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "habitat"
+      ],
+      "front": "Habitat",
+      "back": "Zones de l'aire de répartition correspondant aux conditions physico-chimiques auxquelles l'espèce est adaptée (ex. Fagus sylvatica en forêt mais pas en prairie).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-045",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "sous-espèce"
+      ],
+      "front": "Sous-espèce (subsp.)",
+      "back": "Populations d'une même espèce avec des différences morphologiques stables associées à une répartition géographique distincte, mais restant interfécondes.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-046",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "variété"
+      ],
+      "front": "Variété (var.)",
+      "back": "Groupe d'individus distincts au sein d'une espèce, sans isolement géographique (ex. digitales pourpres à fleurs blanches).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-047",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "cultivar"
+      ],
+      "front": "Cultivar (cv.)",
+      "back": "Variété obtenue artificiellement par sélection humaine (directionnelle) et maintenue par l'homme (ex. tomates 'Noire de Crimée', 'Ananas').",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-048",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "taxon"
+      ],
+      "front": "Taxon",
+      "back": "Ensemble des individus inclus dans un rang taxonomique quelconque.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-049",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "classification",
+        "terminaisons"
+      ],
+      "front": "Terminaisons de la famille et de l'ordre",
+      "back": "Famille : -aceae (ex. Hypericaceae) ; ordre : -ales (ex. Malpighiales).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-050",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "classification",
+        "exemple"
+      ],
+      "front": "Classification hiérarchique du millepertuis",
+      "back": "Espèce Hypericum perforatum → genre Hypericum → famille Hypericaceae → ordre Malpighiales → classe Fabidae.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-051",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "phylogénie"
+      ],
+      "front": "Arbre phylogénétique",
+      "back": "Diagramme branché qui montre les relations de parenté entre différents groupes (taxons).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-052",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "phylogénie"
+      ],
+      "front": "Monophylétique vs paraphylétique",
+      "back": "Monophylétique : un ancêtre commun et tous ses descendants. Paraphylétique : un ancêtre et une partie seulement de ses descendants.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-053",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "front": "Les 4 grands groupes de végétaux",
+      "back": "Mousses s.l. (non vasculaires, spores) ; Fougères s.l. (vasculaires, spores, sans graines) ; Gymnospermes (ligneuses, graines nues, ni fleurs ni fruits) ; Angiospermes (fleurs et fruits protégeant les graines).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-054",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "chiffres"
+      ],
+      "front": "Nombre d'espèces végétales décrites et part des Angiospermes",
+      "back": "Environ 390 000 espèces ; environ 95 % sont des Angiospermes.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-055",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "chiffres",
+        "Angiospermes"
+      ],
+      "front": "Nombre de familles et d'ordres d'Angiospermes",
+      "back": "416 familles, regroupées en 64 ordres.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-056",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "ATP",
+        "énergie"
+      ],
+      "front": "D'où vient l'énergie utilisée par les cellules ?",
+      "back": "Essentiellement de l'hydrolyse de l'ATP, produit par la respiration cellulaire (dans les mitochondries).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-057",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "réaction endergonique"
+      ],
+      "front": "Réaction endergonique",
+      "back": "Réaction qui absorbe l'énergie libre de son environnement.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-058",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "énergie chimique"
+      ],
+      "front": "Énergie chimique",
+      "back": "Forme d'énergie potentielle emmagasinée dans les liaisons chimiques des molécules.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-059",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "photosynthèse",
+        "équation"
+      ],
+      "front": "Équation globale de la photosynthèse (syllabus)",
+      "back": "6 CO2 + 12 H2O + énergie lumineuse → C6H12O6 + 6 O2 + 6 H2O. C'est un bilan de plusieurs réactions enzymatiques.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-060",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "glucides"
+      ],
+      "front": "À quoi servent les glucides chez les végétaux ?",
+      "back": "1) Squelette polysaccharidique (cellulose) pour la croissance ; 2) source d'énergie pour produire de l'ATP par respiration cellulaire.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-061",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "cellulose",
+        "paroi"
+      ],
+      "front": "Cellulose",
+      "back": "Molécule la plus abondante, polymère de glucose, présente sous forme de fibres dans les parois de toutes les cellules végétales (paroi pecto-cellulosique).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-062",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 4,
+      "tags": [
+        "déchets",
+        "lysosomes"
+      ],
+      "front": "Pourquoi la photoautotrophie n'implique-t-elle pas de déchets métaboliques ?",
+      "back": "Les végétaux fabriquent leurs glucides et n'ingèrent pas la matière organique d'autres organismes : pas de métabolisme de dégradation (pas de lysosomes ni de phagosomes).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-063",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "croissance"
+      ],
+      "front": "Croissance déterminée vs indéterminée",
+      "back": "Déterminée (animaux) : limitée aux périodes embryonnaires et juvéniles, nombre de membres fixé. Indéterminée (végétaux) : nombre de feuilles, fleurs, fruits et taille des racines dépendent de l'environnement.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-064",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "croissance"
+      ],
+      "front": "Organes végétaux à croissance déterminée",
+      "back": "La fleur et la feuille.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-065",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "plasticité phénotypique"
+      ],
+      "front": "Plasticité phénotypique",
+      "back": "Propriété d'un génotype de donner des phénotypes variés en fonction de l'environnement (interaction génotype-environnement).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-066",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 1,
+      "tags": [
+        "phénotype"
+      ],
+      "front": "Phénotype",
+      "back": "Ce que l'on mesure / observe chez un individu ; il dépend du génotype et de l'environnement.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-067",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "NPK",
+        "sels minéraux"
+      ],
+      "front": "Rôles de N, P et K",
+      "back": "N : synthèse des acides aminés et nucléiques. P : ATP et acides nucléiques (+ phospholipides). K : fermeture des stomates.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-068",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "ressources limitantes"
+      ],
+      "front": "Ressources pouvant être limitantes pour la croissance",
+      "back": "Lumière, eau, sels minéraux (surtout N, P, K). Le CO2 est essentiel mais jamais limitant.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-069",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "méristèmes"
+      ],
+      "front": "Sur quoi repose la croissance indéterminée ?",
+      "back": "Sur la présence de cellules embryonnaires (méristématiques) à de très nombreux endroits de la plante.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-070",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "fonctions vitales"
+      ],
+      "front": "Les 3 grandes fonctions de tout organisme vivant",
+      "back": "Croissance (acquisition des ressources), survie (défense), reproduction.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-071",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "plasticité phénotypique",
+        "exemples"
+      ],
+      "front": "Exemples de plasticité phénotypique pour l'acquisition des ressources",
+      "back": "Développement des racines, orientation des feuilles/tiges vers la lumière, allongement des entre-nœuds.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-072",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "étiolement"
+      ],
+      "front": "Plante étiolée",
+      "back": "Plante à grande tige qui grandit beaucoup pour accéder au maximum à la lumière.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-073",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "nœud"
+      ],
+      "front": "Nœud",
+      "back": "Zone d'insertion des feuilles sur la tige.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-074",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "environnement"
+      ],
+      "front": "Environnement abiotique",
+      "back": "Environnement physico-chimique.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-075",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "pollen"
+      ],
+      "front": "Que contient le grain de pollen ?",
+      "back": "Les gamètes mâles.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-076",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "pollen"
+      ],
+      "front": "Taille des grains de pollen et lieu de production",
+      "back": "Entre 7 et 150 µm (invisibles à l'œil nu) ; produits dans les anthères des étamines.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-077",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "zoogamie"
+      ],
+      "front": "Zoogamie",
+      "back": "Mode de reproduction où les grains de pollen sont déplacés par les animaux.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-078",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "anémogamie"
+      ],
+      "front": "Anémogamie",
+      "back": "Mode de reproduction où les grains de pollen sont déplacés par le vent.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-079",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "syndrome de pollinisation"
+      ],
+      "front": "Syndrome de pollinisation",
+      "back": "Ensemble de caractères qui se sont développés ensemble pour favoriser la pollinisation par un vecteur spécifique.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-080",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "COV"
+      ],
+      "front": "COV",
+      "back": "Composés organiques volatils : très petites molécules qui correspondent aux odeurs des fleurs et attirent les animaux pollinisateurs.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-081",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "éperon"
+      ],
+      "front": "Éperon (fleur)",
+      "back": "Modification des pétales formant un tube contenant du nectar : le pollinisateur doit entrer profondément et se couvre de pollen.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-082",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "anémogamie"
+      ],
+      "front": "Fleurs « cryptiques »",
+      "back": "Fleurs anémogames très petites, en général sans enveloppe florale (pétales, sépales).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-083",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "enveloppe florale"
+      ],
+      "front": "Enveloppe florale",
+      "back": "Tout ce qui entoure les organes reproducteurs de la fleur (pétales, sépales…).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-084",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "compétition"
+      ],
+      "front": "Pourquoi les plantes dispersent-elles leurs graines ?",
+      "back": "Pour éviter la compétition entre la plante-mère et ses descendants, et entre descendants, pour les ressources locales (eau, lumière…).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-085",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "zoochorie"
+      ],
+      "front": "Zoochorie",
+      "back": "Dispersion des graines contenues dans le fruit par les animaux.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-086",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "zoochorie"
+      ],
+      "front": "Endozoochorie vs exozoochorie",
+      "back": "Endo : fruits comestibles mangés, graines résistantes aux enzymes digestives dispersées par les excréments. Exo : fruits qui s'accrochent aux poils/vêtements (ex. bardane).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-087",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "hydrochorie"
+      ],
+      "front": "Hydrochorie",
+      "back": "Dispersion par l'eau (ex. noix de coco).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-088",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "anémochorie"
+      ],
+      "front": "Anémochorie",
+      "back": "Dispersion par le vent (ex. pissenlit et son pappus).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-089",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "barochorie"
+      ],
+      "front": "Barochorie",
+      "back": "Expulsion des graines par le fruit qui explose ; dispersion à petite distance (ex. balsamines).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-090",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "pappus"
+      ],
+      "front": "Pappus",
+      "back": "Faisceau de « plumes » en forme d'ombelle qui surmonte les graines et fait prise au vent (ex. pissenlit).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-091",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "défense"
+      ],
+      "front": "Types de défenses des végétaux",
+      "back": "Physiques (poils urticants des orties, épines des rosiers) et chimiques (métabolites secondaires, goûts désagréables) contre herbivores et pathogènes.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-fc-092",
+      "type": "flashcard",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "métabolites secondaires"
+      ],
+      "front": "Pourquoi les métabolites secondaires intéressent-ils la pharmacie et la taxonomie ?",
+      "back": "Ce sont les molécules utilisées à des fins thérapeutiques ; leur structure est souvent caractéristique de certains genres/familles, donc elles ont une valeur taxonomique.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        }
+      ]
+    }
+  ]
+}

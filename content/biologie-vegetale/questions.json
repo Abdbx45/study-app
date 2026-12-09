@@ -1,0 +1,4725 @@
+{
+  "subject": "biologie-vegetale",
+  "version": 1,
+  "items": [
+    {
+      "id": "bv-ch1-q-001",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "photosynthèse"
+      ],
+      "question": "Quelles molécules inorganiques sont utilisées par la photosynthèse ?",
+      "explanation": "La photosynthèse utilise le CO2 de l'air et l'eau du sol pour produire des glucides et du O2.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "choices": [
+        "Glucose et O2",
+        "Azote et eau",
+        "CO2 et eau",
+        "ATP et CO2"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-002",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "photosynthèse"
+      ],
+      "question": "Quel est le « déchet » de la photosynthèse ?",
+      "explanation": "Le O2 est relargué par les feuilles ; la plante ne le conserve pas.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Le glucose",
+        "L'eau",
+        "Le dioxygène",
+        "Le dioxyde de carbone"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-003",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "ozone"
+      ],
+      "question": "Où se forme la couche d'ozone ?",
+      "explanation": "L'ozone se forme dans la stratosphère (10-40 km) par recombinaison de molécules de O2.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Dans les océans",
+        "Dans la stratosphère, entre 10 et 40 km d'altitude",
+        "Dans la troposphère, au niveau du sol",
+        "Dans les feuilles des végétaux"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-004",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "oxygène"
+      ],
+      "question": "L'oxygène que nous respirons est d'origine biotique.",
+      "explanation": "Il a été généré par la photosynthèse des algues puis des végétaux terrestres.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-005",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "biosphère"
+      ],
+      "question": "La biosphère ne comprend que les organismes vivants.",
+      "explanation": "Elle comprend aussi les conditions abiotiques (physico-chimiques) : c'est l'ensemble des écosystèmes.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-006",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "nénuphar"
+      ],
+      "question": "Les nénuphars sont des algues car ils vivent dans l'eau.",
+      "explanation": "Ce sont des végétaux retournés secondairement à la vie aquatique ; leurs ancêtres étaient terrestres.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-007",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "végétal",
+        "caractéristiques"
+      ],
+      "question": "Quelles caractéristiques font partie de la définition d'un végétal ?",
+      "explanation": "Un végétal est un eucaryote pluricellulaire autotrophe faisant la photosynthèse, adapté à la vie terrestre.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Pluricellulaire",
+        "Procaryote",
+        "Eucaryote",
+        "Autotrophe (photosynthèse)",
+        "Hétérotrophe"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-008",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "procaryote"
+      ],
+      "question": "Où se trouve l'ADN chez un procaryote ?",
+      "explanation": "Les procaryotes n'ont pas de noyau : leur ADN est dans le cytoplasme.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Dans un noyau à double membrane",
+        "Dans les chloroplastes uniquement",
+        "Dans le réticulum endoplasmique",
+        "Rassemblé dans le cytoplasme"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-009",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "médicaments"
+      ],
+      "question": "De quelle plante est extraite la vinblastine ?",
+      "explanation": "La vinblastine, anticancéreuse, vient de la pervenche de Madagascar.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Le pavot somnifère",
+        "L'écorce de Cinchona",
+        "Le millepertuis",
+        "La pervenche de Madagascar"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-010",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "médicaments"
+      ],
+      "question": "La quinine, utilisée contre la malaria, est extraite :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Des graines de caféier",
+        "De l'écorce des arbres du genre Cinchona",
+        "Des feuilles de menthe",
+        "Des capsules du pavot"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-011",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "histoire"
+      ],
+      "question": "Qui a écrit le Materia Medica, plus ancien document décrivant les usages de près de 600 plantes ?",
+      "explanation": "Le Materia Medica du Grec Dioscorides date du Ier siècle de notre ère.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Théophraste",
+        "Linné (XVIIIe siècle)",
+        "Dioscorides (Ier siècle)",
+        "Aristote (IVe siècle av. J.-C.)"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-012",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "chiffres"
+      ],
+      "question": "Quelle proportion des nouvelles molécules anticancéreuses est d'origine végétale ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "95 %",
+        "50 %",
+        "75 %",
+        "25 %"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-013",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "usages"
+      ],
+      "question": "Le safran est constitué :",
+      "explanation": "Safran = stigmates de la fleur de Crocus sativus (Iridaceae).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Des étamines de Crocus sativus",
+        "Des stigmates de Crocus sativus",
+        "Des pétales de Crocus sativus",
+        "Des graines de Crocus sativus"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-014",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "usages",
+        "fruits"
+      ],
+      "question": "Dans quel type de fruit se trouvent les graines de blé ?",
+      "explanation": "Triticum aestivum et T. durum ont tous deux des caryopses.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Une capsule",
+        "Une baie",
+        "Un akène plumeux",
+        "Un caryopse (fruit sec indéhiscent)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-015",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 4,
+      "tags": [
+        "usages",
+        "fruits"
+      ],
+      "question": "Pourquoi le blé tendre et le blé dur ont-ils le même type de fruit ?",
+      "explanation": "Les espèces d'un même genre partagent un certain nombre de caractères, dont le type de fruit.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Ce sont deux cultivars de la même variété",
+        "Ils sont tous deux broyés en farine",
+        "Ils appartiennent au même genre (Triticum) et à la même famille (Poaceae), donc partagent des caractères communs",
+        "Ils sont cultivés dans les mêmes régions"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-016",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "usages"
+      ],
+      "question": "Les fibres de coton proviennent :",
+      "explanation": "Fibres cellulosiques liées au tégument des graines, enfermées dans une capsule à 5 loges.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "De la tige de Gossypium",
+        "Du tégument des graines de Gossypium",
+        "Du péricarpe d'une baie",
+        "Des feuilles de lin"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-017",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "usages"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "text": "Le café est issu des {{1}} de caféiers (famille des {{2}}), qui se trouvent dans des fruits appelés {{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "graines"
+          ]
+        },
+        {
+          "answers": [
+            "Rubiaceae"
+          ]
+        },
+        {
+          "answers": [
+            "baies"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-018",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "usages"
+      ],
+      "question": "Pour quels usages l'humain utilise-t-il les végétaux selon le cours ?",
+      "explanation": "Alimentation, vêtements, chauffage, construction, déplacement (pétrole), médicaments.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Produire de l'oxygène par la respiration humaine",
+        "Se chauffer (bois, tourbe)",
+        "Se nourrir",
+        "Se vêtir (coton, lin)",
+        "Se soigner (médicaments)"
+      ],
+      "correct": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bv-ch1-q-019",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "autotrophie"
+      ],
+      "question": "Un organisme autotrophe :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "choices": [
+        "Décompose la matière organique morte",
+        "Ne fait pas de respiration cellulaire",
+        "Fabrique des molécules organiques à partir de molécules inorganiques",
+        "Ingère des molécules organiques d'autres organismes"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-020",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "hétérotrophie"
+      ],
+      "question": "Pourquoi faut-il ingérer des protéines pour produire du collagène de la peau ?",
+      "explanation": "Exemple du cours pour illustrer l'hétérotrophie.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Parce que le collagène est une molécule inorganique",
+        "Parce que nous faisons la photosynthèse",
+        "Parce que le CO2 est limitant",
+        "Parce que nous sommes hétérotrophes : nous ne savons utiliser que des molécules organiques"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-021",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "chaîne trophique"
+      ],
+      "question": "Quels organismes dépendent directement ou indirectement de la photosynthèse ?",
+      "explanation": "Tous les hétérotrophes (consommateurs et décomposeurs) en dépendent.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Les carnivores",
+        "Les détritivores",
+        "Les herbivores",
+        "Les décomposeurs"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-022",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "chimioautotrophes"
+      ],
+      "question": "Tous les organismes autotrophes sont photo-autotrophes.",
+      "explanation": "Certaines bactéries sont chimio-autotrophes : elles tirent leur énergie de l'oxydation de composés inorganiques (H2S, NH4).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-023",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "eucaryote"
+      ],
+      "question": "Chez les eucaryotes, le noyau est entouré d'une double membrane.",
+      "explanation": "Double couche de phospholipides ; présence d'organites membranaires.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-024",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 4,
+      "tags": [
+        "climat"
+      ],
+      "question": "Explique pourquoi la préservation des forêts est importante dans la lutte contre le réchauffement climatique.",
+      "explanation": "Les végétaux consomment du CO2 comme réactif de la photosynthèse, ce qui diminue la concentration de CO2 atmosphérique ; en plus, ils libèrent du O2.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "model_answer": "Les végétaux consomment du CO2 comme réactif de la photosynthèse, ce qui diminue la concentration de CO2 atmosphérique ; en plus, ils libèrent du O2.",
+      "key_points": [
+        "CO2 = réactif de la photosynthèse",
+        "Diminution du CO2 atmosphérique",
+        "Lien avec l'augmentation de température"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-025",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 5,
+      "tags": [
+        "photosynthèse",
+        "biosphère"
+      ],
+      "question": "Explique en quoi le mode de nutrition des végétaux fait leur importance dans la biosphère (au moins 3 arguments).",
+      "explanation": "Grâce à la photo-autotrophie, ils produisent des molécules organiques à partir de molécules inorganiques et d'énergie lumineuse : ils sont producteurs primaires à la base de presque toutes les chaînes trophiques. La photosynthèse a produit le O2 atmosphérique (origine biogène), indispensable à la respiration et à la formation de la couche d'ozone qui protège des UV. Enfin, ils consomment du CO2 et limitent le réchauffement.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "model_answer": "Grâce à la photo-autotrophie, ils produisent des molécules organiques à partir de molécules inorganiques et d'énergie lumineuse : ils sont producteurs primaires à la base de presque toutes les chaînes trophiques. La photosynthèse a produit le O2 atmosphérique (origine biogène), indispensable à la respiration et à la formation de la couche d'ozone qui protège des UV. Enfin, ils consomment du CO2 et limitent le réchauffement.",
+      "key_points": [
+        "Producteurs primaires / chaînes trophiques",
+        "O2 d'origine biogène + respiration aérobie",
+        "Couche d'ozone (UV)",
+        "Consommation de CO2"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-026",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "taxonomie"
+      ],
+      "question": "La taxonomie est la discipline qui :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Étudie la reproduction des plantes",
+        "Étudie les relations entre espèces et milieu",
+        "Étudie la photosynthèse",
+        "Identifie, nomme et classe les êtres vivants"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-027",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 1,
+      "tags": [
+        "Linné"
+      ],
+      "question": "Qui a proposé la nomenclature binomiale ?",
+      "explanation": "Linné (biologiste suédois, XVIIIe siècle).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Linné",
+        "Dioscorides",
+        "Aristote",
+        "Darwin"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-028",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "Quelle écriture du nom scientifique est correcte ?",
+      "explanation": "Genre avec majuscule, adjectif spécifique en minuscule, en italique, ni souligné ni gras.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "papaver Somniferum",
+        "Papaver somniferum (en italique)",
+        "PAPAVER somniferum (en gras)",
+        "Papaver Somniferum"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-029",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "Quelle est l'abréviation correcte de Lactuca biennis ?",
+      "explanation": "On abrège le genre mais jamais l'adjectif spécifique, qui seul ne veut rien dire (Lactuca biennis ou Oenothera biennis ?).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Lactuca b.",
+        "L. biennis",
+        "L. b.",
+        "biennis"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-030",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "« Oenothera sp. » signifie :",
+      "explanation": "sp. = une espèce non identifiée ; spp. = toutes/plusieurs espèces.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Une espèce non identifiée du genre Oenothera",
+        "Un hybride d'Oenothera",
+        "Toutes les espèces du genre Oenothera",
+        "Une sous-espèce d'Oenothera"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-031",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "Comment désigner plusieurs espèces du genre Lactuca ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Lactuca spp.",
+        "Lactuca var.",
+        "Lactuca sp.",
+        "Lactuca ×"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-032",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "autorité"
+      ],
+      "question": "Dans « Oenothera biennis L. », que signifie « L. » ?",
+      "explanation": "Le nom scientifique est suivi de l'autorité qui a validé le nom ; L. = Linné.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Une variété",
+        "L'autorité botanique : Linné",
+        "Le mot latin « Lactuca »",
+        "Le nom de l'herbarium"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-033",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "autorité"
+      ],
+      "question": "Dans « Lactuca biennis (Moench) Fernald », qui est le dernier descripteur dont la description fait foi ?",
+      "explanation": "La description de Fernald remplace celle de Moench (entre parenthèses).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Fernald",
+        "Linné",
+        "Moench",
+        "Lactuca"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-034",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "L'adjectif spécifique d'un nom scientifique commence toujours par une majuscule.",
+      "explanation": "Il ne porte jamais de majuscule ; seul le genre en a une.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-035",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "espèce"
+      ],
+      "question": "Selon le syllabus, l'espèce est la seule entité « réelle » de la classification.",
+      "explanation": "Les regroupements supérieurs résultent de règles décidées par les humains.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-036",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "espèce"
+      ],
+      "question": "La définition biologique de l'espèce repose sur :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "La ressemblance morphologique",
+        "L'interfécondité et une descendance fertile",
+        "La répartition géographique",
+        "Le nombre de pétales"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-037",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "espèce"
+      ],
+      "question": "La définition morphologique de l'espèce repose sur :",
+      "explanation": "Les individus se ressemblent plus entre eux qu'aux membres d'une autre espèce.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Des caractères communs observables",
+        "Les séquences d'ADN uniquement",
+        "Le nom vernaculaire",
+        "L'interfécondité"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-038",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "espèce"
+      ],
+      "question": "Quel concept d'espèce est le plus utilisé en pratique (ouvrages de détermination) ?",
+      "explanation": "Les ouvrages de détermination listent des caractères diagnostiques.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Le concept géographique",
+        "Le concept morphologique",
+        "Le concept cultivar",
+        "Le concept biologique"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-039",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "caractère diagnostique"
+      ],
+      "question": "Un bon caractère diagnostique doit avoir une base génétique forte.",
+      "explanation": "Ex. le nombre de pétales, fixé dans les espèces.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-040",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "caractère"
+      ],
+      "question": "Quels types de caractères peuvent servir à classer les espèces ?",
+      "explanation": "Ils sont très nombreux et variables.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Morphologiques",
+        "Moléculaires",
+        "Physiologiques",
+        "Biochimiques"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-041",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "classification"
+      ],
+      "question": "Sur quoi repose actuellement la classification acceptée internationalement ?",
+      "explanation": "Les espèces partageant un ancêtre commun récent sont classées proches.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "L'utilité pour l'homme",
+        "La complexité des organismes",
+        "La phylogénie (parenté évolutive)",
+        "La ressemblance morphologique seule"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-042",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "convergence"
+      ],
+      "question": "Pourquoi la ressemblance morphologique ne suffit-elle pas pour classer les espèces ?",
+      "explanation": "Exemple du cours : baleines et poissons.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Certaines ressemblances sont des convergences évolutives et non des caractères hérités d'un ancêtre commun",
+        "Les analyses d'ADN sont moins fiables",
+        "Les caractères morphologiques ne sont pas héréditaires",
+        "Les plantes n'ont pas de caractères morphologiques stables"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-043",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "herbarium"
+      ],
+      "question": "Qu'est-ce qu'un herbarium ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Un jardin botanique",
+        "Une institution scientifique qui conserve des spécimens séchés et étiquetés",
+        "Une base de données de séquences d'ADN",
+        "Un livre de recettes médicinales"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-044",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "herbarium",
+        "types"
+      ],
+      "question": "Quels termes désignent des sortes de types (spécimens de référence) ?",
+      "explanation": "Holotype, isotype, syntype, néotype… Génotype et phénotype n'ont rien à voir.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Holotype",
+        "Isotype",
+        "Phénotype",
+        "Syntype",
+        "Génotype"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-045",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "herbarium"
+      ],
+      "question": "Quelles informations figurent sur l'étiquette d'un spécimen d'herbier ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Date de collecte",
+        "Prix du spécimen",
+        "Lieu précis",
+        "Nom de la personne qui a récolté"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-046",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "synonymie"
+      ],
+      "question": "La synonymie désigne :",
+      "explanation": "Souvent chez les Lamiaceae (menthes, thym, romarin, origan).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Deux espèces différentes portant le même nom vernaculaire",
+        "Un hybride entre deux espèces",
+        "Une variété cultivée",
+        "Une même espèce décrite sous plusieurs noms"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-047",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "hybride"
+      ],
+      "question": "Comment écrit-on la menthe poivrée, hybride ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Mentha × piperita",
+        "Mentha sp. piperita",
+        "Mentha piperita var.",
+        "Mentha spp."
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-048",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "hybride",
+        "médicaments"
+      ],
+      "question": "La scopolamine du Buscopan provient d'hybrides de Duboisia. Comment ces hybrides sont-ils maintenus ?",
+      "explanation": "Les hybrides sont peu féconds mais peuvent se reproduire de façon clonale.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Par endozoochorie",
+        "Par bouturage (reproduction végétative)",
+        "Par dispersion anémochore",
+        "Par reproduction sexuée entre hybrides"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-049",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "hybride"
+      ],
+      "question": "Les hybrides entre espèces sont généralement très féconds.",
+      "explanation": "Ils sont peu féconds, mais peuvent se reproduire de façon clonale.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-050",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "population"
+      ],
+      "question": "Une population est :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "L'ensemble des individus d'un genre",
+        "Un groupe d'individus conspécifiques vivant au même endroit et se reproduisant surtout entre eux",
+        "L'ensemble des espèces d'un écosystème",
+        "Un groupe de cultivars"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-051",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "sous-espèce"
+      ],
+      "question": "Une sous-espèce se distingue d'une variété par :",
+      "explanation": "Sous-espèce = variation stable + géographie ; variété = variation sans géographie.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Une sélection humaine",
+        "L'absence d'interfécondité",
+        "Un nom vernaculaire",
+        "Une répartition géographique distincte"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-052",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "variété"
+      ],
+      "question": "Des digitales pourpres à fleurs blanches au sein d'une population à fleurs roses sont :",
+      "explanation": "Variants sans distribution géographique particulière.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Une variété",
+        "Un cultivar",
+        "Une sous-espèce",
+        "Une nouvelle espèce"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-053",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "cultivar"
+      ],
+      "question": "Les tomates 'Noire de Crimée' et 'Ananas' sont :",
+      "explanation": "Sélectionnées et maintenues par l'homme.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Des cultivars",
+        "Des hybrides interspécifiques",
+        "Des sous-espèces",
+        "Des variétés sauvages"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-054",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "sous-espèce"
+      ],
+      "question": "Noccaea caerulescens subsp. calaminare et N. caerulescens subsp. caerulescens sont :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        }
+      ],
+      "choices": [
+        "Deux hybrides",
+        "Deux espèces différentes",
+        "Deux sous-espèces d'une même espèce",
+        "Deux cultivars"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-055",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "infraspécifique"
+      ],
+      "question": "Quelles affirmations sur les rangs infraspécifiques sont exactes ?",
+      "explanation": "Les variétés apparaissent spontanément ; ce sont les cultivars qui sont sélectionnés.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Une variété n'est pas liée à une zone géographique précise",
+        "Un cultivar est obtenu par sélection humaine",
+        "Une variété est toujours créée par l'homme",
+        "Les individus d'une sous-espèce restent interféconds avec le reste de l'espèce"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-056",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "abréviations"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "text": "Les sous-espèces s'abrègent {{1}}, les variétés {{2}} et les cultivars {{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "subsp."
+          ]
+        },
+        {
+          "answers": [
+            "var."
+          ]
+        },
+        {
+          "answers": [
+            "cv.",
+            "cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-057",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "sous-espèce"
+      ],
+      "question": "Selon les notes, à partir de combien de caractères variant avec un pattern géographique hésite-t-on entre sous-espèce et espèce ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "5",
+        "1",
+        "2",
+        "10"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-058",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "génotype"
+      ],
+      "question": "Chaque individu issu de reproduction sexuée possède une combinaison unique d'allèles.",
+      "explanation": "C'est la définition du génotype (sauf reproduction clonale).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-059",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "prêles",
+        "allèles"
+      ],
+      "question": "Pourquoi les prêles de Sibérie et les prêles belges ont-elles des allèles différents ?",
+      "explanation": "La variation au sein d'une espèce se traduit par des populations.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Ce sont des espèces différentes",
+        "Les prêles sibériennes sont des hybrides",
+        "Les populations froides partagent des allèles de résistance au froid",
+        "Les prêles belges sont des cultivars"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-060",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "pavot"
+      ],
+      "question": "De quelle partie du pavot somnifère tire-t-on la morphine ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Des graines mûres",
+        "Des racines",
+        "Des pétales",
+        "Du latex des capsules pas mûres"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-061",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "phytochimie"
+      ],
+      "question": "La teneur en alcaloïdes peut varier entre cultivars d'une même espèce (ex. Papaver somniferum).",
+      "explanation": "On trouve des variations phytochimiques au sein des espèces.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-062",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "terminaisons"
+      ],
+      "question": "Quelle est la terminaison d'un nom de famille botanique ?",
+      "explanation": "Ex. Hypericaceae, Violaceae, Euphorbiaceae.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "-ales",
+        "-aceae",
+        "-idae",
+        "-us"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-063",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "terminaisons"
+      ],
+      "question": "Quelle est la terminaison d'un nom d'ordre ?",
+      "explanation": "Ex. Malpighiales, Celastrales, Oxalidales.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "-ae",
+        "-idae",
+        "-ales",
+        "-aceae"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-064",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "classification"
+      ],
+      "question": "Dans l'exemple du millepertuis, à quel rang correspond « Malpighiales » ?",
+      "explanation": "Hypericum perforatum → Hypericum → Hypericaceae → Malpighiales → Fabidae.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Ordre",
+        "Famille",
+        "Classe",
+        "Genre"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-065",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "classification"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "text": "Hypericum perforatum : genre {{1}}, famille {{2}}, ordre {{3}}, classe {{4}}.",
+      "blanks": [
+        {
+          "answers": [
+            "Hypericum"
+          ]
+        },
+        {
+          "answers": [
+            "Hypericaceae"
+          ]
+        },
+        {
+          "answers": [
+            "Malpighiales"
+          ]
+        },
+        {
+          "answers": [
+            "Fabidae"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-066",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "classification"
+      ],
+      "question": "Violaceae et Euphorbiaceae sont, dans l'exemple du cours :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "D'autres genres d'Hypericaceae",
+        "D'autres familles de l'ordre des Malpighiales",
+        "D'autres ordres de Fabidae",
+        "Des classes"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-067",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "classification"
+      ],
+      "question": "Celastrales et Oxalidales sont :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "D'autres familles de Malpighiales",
+        "Des genres",
+        "D'autres ordres de la classe Fabidae",
+        "Des sous-espèces"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-068",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "taxon"
+      ],
+      "question": "Un taxon est :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "L'ensemble des individus inclus dans un rang taxonomique quelconque",
+        "Uniquement une espèce",
+        "Un caractère diagnostique",
+        "Un spécimen d'herbier"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-069",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "phylogénie"
+      ],
+      "question": "Un groupe qui comprend un ancêtre commun et TOUS ses descendants est :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Polyphylétique",
+        "Hybride",
+        "Monophylétique",
+        "Paraphylétique"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-070",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "phylogénie"
+      ],
+      "question": "Un groupe qui comprend un ancêtre et seulement une partie de ses descendants est :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Un taxon infraspécifique",
+        "Monophylétique",
+        "Paraphylétique",
+        "Une population"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-071",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "champignons"
+      ],
+      "question": "D'un point de vue évolutif, les champignons sont plus proches des plantes que des animaux.",
+      "explanation": "Ils sont plus proches des animaux, avec qui ils partagent un mode de nutrition hétérotrophe.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-072",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "lignée"
+      ],
+      "question": "À quelle lignée des Eucaryotes appartiennent les plantes selon les études d'ADN ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "La lignée rouge/verte",
+        "La lignée des Champignons",
+        "La lignée des Animaux",
+        "La lignée des Procaryotes"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-073",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "question": "Quel groupe produit des graines « nues », sans fleurs ni fruits ?",
+      "explanation": "Ex. Conifères.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Les Fougères",
+        "Les Mousses",
+        "Les Gymnospermes",
+        "Les Angiospermes"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-074",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "question": "Quel groupe est non vasculaire ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Les Fougères s.l.",
+        "Les Mousses s.l.",
+        "Les Gymnospermes",
+        "Les Angiospermes"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-075",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "question": "Quels groupes se reproduisent à l'aide de spores ?",
+      "explanation": "Gymnospermes et Angiospermes produisent des graines.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Gymnospermes",
+        "Mousses s.l.",
+        "Fougères s.l.",
+        "Angiospermes"
+      ],
+      "correct": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-076",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "question": "Quels groupes sont vasculaires ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Mousses s.l.",
+        "Gymnospermes",
+        "Fougères s.l.",
+        "Angiospermes"
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-077",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "chiffres"
+      ],
+      "question": "Environ combien d'espèces végétales ont été décrites ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "95 000",
+        "390 000",
+        "3 900 000",
+        "39 000"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-078",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "chiffres"
+      ],
+      "question": "Quelle part des végétaux actuels sont des Angiospermes ?",
+      "explanation": "Et la très grande majorité des espèces médicinales.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Environ 75 %",
+        "Environ 95 %",
+        "Environ 50 %",
+        "Environ 20 %"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-079",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "chiffres"
+      ],
+      "question": "Combien de familles et d'ordres d'Angiospermes compte-t-on ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "416 familles, 64 ordres",
+        "64 familles, 416 ordres",
+        "216 familles, 46 ordres",
+        "390 familles, 95 ordres"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-080",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "Monocotylédones"
+      ],
+      "question": "La distinction Monocotylédones/Dicotylédones est une classification plus pratique que scientifique.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-081",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "histoire"
+      ],
+      "question": "Aristote classait les êtres vivants selon :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Leur nom vernaculaire",
+        "Leur complexité",
+        "Leur ADN",
+        "Leur parenté évolutive"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-082",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "habitat"
+      ],
+      "question": "Fagus sylvatica (hêtre) pousse en forêt mais pas en prairie en Europe. Cela illustre la notion :",
+      "explanation": "L'espèce n'est présente que dans les zones correspondant aux conditions physico-chimiques auxquelles elle est adaptée.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "De synonymie",
+        "D'hybride",
+        "D'habitat",
+        "De cultivar"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-083",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "nom vernaculaire"
+      ],
+      "question": "Urtica dioica est le nom vernaculaire de l'ortie.",
+      "explanation": "C'est son nom scientifique ; « ortie » est le nom vernaculaire.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-084",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "espèce"
+      ],
+      "question": "Compare les définitions morphologique et biologique de l'espèce.",
+      "explanation": "Morphologique : individus qui se ressemblent plus entre eux qu'aux membres d'une autre espèce, d'après des caractères communs observables (utilisée en pratique, ouvrages de détermination). Biologique : individus interféconds (même pool génétique) ayant une descendance fertile.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 4
+        }
+      ],
+      "model_answer": "Morphologique : individus qui se ressemblent plus entre eux qu'aux membres d'une autre espèce, d'après des caractères communs observables (utilisée en pratique, ouvrages de détermination). Biologique : individus interféconds (même pool génétique) ayant une descendance fertile.",
+      "key_points": [
+        "Ressemblance / caractères observables",
+        "Interfécondité + descendance fertile",
+        "Le concept morphologique est le plus utilisé en pratique"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-085",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "Cite au moins 5 règles d'écriture des noms scientifiques d'espèces.",
+      "explanation": "Deux mots latins (genre + adjectif spécifique) ; genre avec majuscule ; adjectif sans majuscule ; en italique, ni souligné ni gras ; abréviation : initiale du genre + adjectif entier (L. biennis) ; spp. = plusieurs espèces, sp. = espèce non identifiée ; suivi de l'autorité botanique ; hybride noté ×.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 6
+        }
+      ],
+      "model_answer": "Deux mots latins (genre + adjectif spécifique) ; genre avec majuscule ; adjectif sans majuscule ; en italique, ni souligné ni gras ; abréviation : initiale du genre + adjectif entier (L. biennis) ; spp. = plusieurs espèces, sp. = espèce non identifiée ; suivi de l'autorité botanique ; hybride noté ×.",
+      "key_points": [
+        "Binôme genre + adjectif",
+        "Majuscule au genre seulement",
+        "Italique",
+        "Abréviation correcte",
+        "spp./sp.",
+        "Autorité botanique"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-086",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "infraspécifique"
+      ],
+      "question": "Distingue sous-espèce, variété et cultivar en donnant un exemple de chacun.",
+      "explanation": "Sous-espèce : variation stable associée à une répartition géographique distincte (Noccaea caerulescens subsp. calaminare). Variété : variants sans isolement géographique (digitales pourpres à fleurs blanches). Cultivar : variété sélectionnée et maintenue par l'homme (tomate 'Noire de Crimée').",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "model_answer": "Sous-espèce : variation stable associée à une répartition géographique distincte (Noccaea caerulescens subsp. calaminare). Variété : variants sans isolement géographique (digitales pourpres à fleurs blanches). Cultivar : variété sélectionnée et maintenue par l'homme (tomate 'Noire de Crimée').",
+      "key_points": [
+        "Sous-espèce = géographie",
+        "Variété = sans géographie, spontanée",
+        "Cultivar = sélection humaine",
+        "Un exemple correct pour chaque"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-087",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "ATP"
+      ],
+      "question": "Où est produit l'ATP lors de la respiration cellulaire ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Dans le noyau",
+        "Dans les lysosomes",
+        "Dans la paroi",
+        "Dans les mitochondries"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-088",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "respiration"
+      ],
+      "question": "Les plantes ne font pas de respiration cellulaire puisqu'elles font la photosynthèse.",
+      "explanation": "Les végétaux, comme les animaux, font la respiration cellulaire : ils utilisent des glucides pour fabriquer de l'ATP dans les mitochondries.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-089",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "photosynthèse",
+        "équation"
+      ],
+      "question": "Selon le syllabus, quelle est l'équation globale de la photosynthèse ?",
+      "explanation": "Les notes en donnent une forme simplifiée (6 CO2 + 6 H2O → C6H12O6 + 6 O2).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "choices": [
+        "6 CO2 + 12 H2O + énergie lum. → C6H12O6 + 6 O2 + 6 H2O",
+        "6 O2 + 6 H2O → C6H12O6 + 6 CO2",
+        "C6H12O6 + 6 O2 → 6 CO2 + 6 H2O",
+        "6 CO2 + 6 O2 → C6H12O6 + 6 H2O"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-090",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 4,
+      "tags": [
+        "équation"
+      ],
+      "question": "Dans l'équation globale de la photosynthèse, les réactifs réagissent directement entre eux.",
+      "explanation": "C'est un bilan de plusieurs réactions enzymatiques différentes.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-091",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "ATP"
+      ],
+      "question": "Quels exemples de réactions consomment de l'ATP selon le syllabus ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Transport des vésicules dans la cellule",
+        "Synthèse d'acides gras",
+        "Synthèse d'acides aminés (glutamine)",
+        "Absorption de la lumière par la chlorophylle"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-092",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "chlorophylle"
+      ],
+      "question": "À quoi est due la couleur verte des végétaux ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "choices": [
+        "À la cellulose",
+        "Aux COV",
+        "À l'ATP",
+        "Aux chlorophylles"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-093",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 2,
+      "tags": [
+        "paroi"
+      ],
+      "question": "De quoi est faite la paroi des cellules végétales ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "De pecto-cellulose",
+        "De protéines (collagène)",
+        "De chitine",
+        "De phospholipides uniquement"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-094",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "squelette"
+      ],
+      "question": "Comme chez les animaux, le squelette des végétaux est majoritairement fait de protéines.",
+      "explanation": "Chez les végétaux le squelette est polysaccharidique (cellulose) ; chez les animaux il est surtout protéique.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-095",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 4,
+      "tags": [
+        "lysosomes"
+      ],
+      "question": "Pourquoi les cellules végétales n'ont-elles pas de lysosomes ni de phagosomes ?",
+      "explanation": "La photoautotrophie n'implique pas de métabolisme lié à la dégradation.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Elles ne font pas de respiration",
+        "Elles sont procaryotes",
+        "Elles n'ingèrent pas la matière organique d'autres organismes",
+        "Elles n'ont pas de membrane"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-096",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "énergie"
+      ],
+      "question": "Une réaction endergonique est une réaction qui :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Ne nécessite pas d'enzyme",
+        "Libère de l'énergie",
+        "Produit de l'oxygène",
+        "Absorbe l'énergie libre de son environnement"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-097",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 3,
+      "tags": [
+        "glucides"
+      ],
+      "question": "Les glucides produits par photosynthèse :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 3
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Sont stockés dans les lysosomes",
+        "Servent d'unités structurales pour la croissance (cellulose)",
+        "Permettent d'élaborer d'autres molécules (acides aminés, lipides, acides nucléiques)",
+        "Contiennent l'énergie pour synthétiser l'ATP"
+      ],
+      "correct": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-098",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 5,
+      "tags": [
+        "respiration",
+        "photosynthèse"
+      ],
+      "question": "Pourquoi est-il faux de dire que les plantes ne font pas la respiration cellulaire ? Relie photosynthèse et respiration.",
+      "explanation": "Toutes les cellules ont besoin d'ATP, produit par la respiration cellulaire dans les mitochondries à partir des glucides. La photosynthèse produit ces glucides (et du O2), mais ne remplace pas la respiration : les plantes respirent comme les animaux, ce qui explique aussi qu'elles aient besoin d'oxygène.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "model_answer": "Toutes les cellules ont besoin d'ATP, produit par la respiration cellulaire dans les mitochondries à partir des glucides. La photosynthèse produit ces glucides (et du O2), mais ne remplace pas la respiration : les plantes respirent comme les animaux, ce qui explique aussi qu'elles aient besoin d'oxygène.",
+      "key_points": [
+        "Besoin d'ATP de toutes les cellules",
+        "Respiration = glucides → ATP (mitochondries)",
+        "Photosynthèse fournit les glucides",
+        "Besoin en O2"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-099",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "croissance"
+      ],
+      "question": "Chez les animaux, la croissance est :",
+      "explanation": "Ex. insectes 6 pattes, mammifères 4, arachnides 8.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Dépendante du nombre de feuilles",
+        "Déterminée : limitée aux périodes embryonnaires et juvéniles",
+        "Toujours plastique",
+        "Indéterminée"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-100",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "croissance"
+      ],
+      "question": "Chez une plante, le nombre de feuilles dépend surtout :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "De l'âge de la graine",
+        "Du nombre de cotylédons",
+        "Des conditions de croissance (environnement)",
+        "De contraintes génétiques strictes"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-101",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "croissance"
+      ],
+      "question": "Quels organes végétaux ont une croissance déterminée ?",
+      "explanation": "La croissance de l'individu est indéterminée, mais certains organes sont déterminés.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "La feuille",
+        "Le système racinaire",
+        "La fleur",
+        "La tige principale"
+      ],
+      "correct": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-102",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "ressources"
+      ],
+      "question": "Quelle ressource essentielle n'est jamais limitante pour les végétaux ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "L'azote",
+        "Le CO2",
+        "L'eau",
+        "La lumière"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-103",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "NPK"
+      ],
+      "question": "Quels sont les trois éléments minéraux les plus importants pour les végétaux ?",
+      "explanation": "NPK, trouvés dans les engrais.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Soufre, sodium, chlore",
+        "Azote, phosphore, potassium",
+        "Calcium, fer, magnésium",
+        "Carbone, hydrogène, oxygène"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-104",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "NPK"
+      ],
+      "question": "Quel élément est important pour la fermeture des stomates ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Le phosphore",
+        "Le potassium",
+        "L'azote",
+        "Le carbone"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-105",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "NPK"
+      ],
+      "question": "Le phosphore est contenu dans :",
+      "explanation": "Et éventuellement les phospholipides.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Le CO2",
+        "Les COV",
+        "L'ATP et les acides nucléiques",
+        "La cellulose"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-106",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "NPK"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "text": "L'{{1}} est utile à la synthèse des acides aminés et nucléiques, le {{2}} est contenu dans l'ATP et le {{3}} intervient dans la fermeture des stomates.",
+      "blanks": [
+        {
+          "answers": [
+            "azote",
+            "N"
+          ]
+        },
+        {
+          "answers": [
+            "phosphore",
+            "P"
+          ]
+        },
+        {
+          "answers": [
+            "potassium",
+            "K"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-107",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "plasticité"
+      ],
+      "question": "La plasticité phénotypique est la propriété :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "D'un génotype de donner des phénotypes variés selon l'environnement",
+        "D'un phénotype de modifier le génotype",
+        "D'une plante de se déplacer",
+        "D'une espèce de s'hybrider"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-108",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 2,
+      "tags": [
+        "phénotype"
+      ],
+      "question": "Le phénotype dépend uniquement du génotype.",
+      "explanation": "Il dépend du génotype ET de l'environnement (interaction génotype-environnement).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-109",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "méristèmes"
+      ],
+      "question": "La croissance indéterminée repose notamment sur :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Des cellules méristématiques (embryonnaires) réparties dans la plante",
+        "Les stomates",
+        "Des cellules mortes lignifiées",
+        "La respiration cellulaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-110",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 3,
+      "tags": [
+        "hydroponie"
+      ],
+      "question": "Pourquoi tous les végétaux ont-ils besoin d'oxygène ?",
+      "explanation": "Le O2 est nécessaire à la respiration (production d'ATP).",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 1
+        }
+      ],
+      "choices": [
+        "Pour fixer le CO2",
+        "Pour la respiration cellulaire",
+        "Pour fermer les stomates",
+        "Pour la photosynthèse"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-111",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 4,
+      "tags": [
+        "croissance",
+        "environnement"
+      ],
+      "question": "Explique comment le niveau de ressources influence la croissance d'une plante.",
+      "explanation": "Lumière, eau et sels minéraux (surtout N, P, K) sont essentiels : un faible niveau ralentit ou restreint croissance et reproduction (ressources limitantes), un apport accru (ex. engrais) la favorise. Le CO2 est essentiel mais jamais limitant.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "model_answer": "Lumière, eau et sels minéraux (surtout N, P, K) sont essentiels : un faible niveau ralentit ou restreint croissance et reproduction (ressources limitantes), un apport accru (ex. engrais) la favorise. Le CO2 est essentiel mais jamais limitant.",
+      "key_points": [
+        "Lumière, eau, NPK",
+        "Notion de ressource limitante",
+        "Engrais favorisent la croissance",
+        "CO2 jamais limitant"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-112",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "fonctions vitales"
+      ],
+      "question": "Quelles sont les 3 grandes fonctions de tout organisme vivant ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Croissance",
+        "Survie (défense)",
+        "Déplacement",
+        "Reproduction"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-113",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "plasticité",
+        "expérience"
+      ],
+      "question": "Deux fraisiers clones reçoivent la même quantité d'eau, l'un par-dessus, l'autre au fond du pot. Que montre l'expérience ?",
+      "explanation": "L'un se développe très peu, l'autre développe beaucoup ses racines : plasticité phénotypique.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Les deux plantes ont des génotypes différents",
+        "La plante arrosée au fond meurt",
+        "Le phénotype (développement des racines) diffère malgré un même génotype",
+        "L'eau n'a aucun effet sur les racines"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-114",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "plasticité"
+      ],
+      "question": "Quels sont des exemples de plasticité phénotypique cités dans le cours ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Courbure de la tige vers la lumière",
+        "Allongement des entre-nœuds",
+        "Plus de racines dans les zones du sol riches en eau ou sels minéraux",
+        "Augmentation du nombre de chromosomes"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-115",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "étiolement"
+      ],
+      "question": "Une plante étiolée :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "A beaucoup de racines",
+        "A une grande tige pour accéder au maximum à la lumière",
+        "Est une plante hybride",
+        "Produit beaucoup de COV"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-116",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "plasticité"
+      ],
+      "question": "La plasticité phénotypique peut aussi être biochimique : une plante attaquée peut augmenter ses métabolites secondaires de défense.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "answer": true
+    },
+    {
+      "id": "bv-ch1-q-117",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "plasticité"
+      ],
+      "question": "La plasticité phénotypique est présentée comme une adaptation à :",
+      "explanation": "Elle permet d'optimiser l'acquisition des ressources limitantes.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "La vie aquatique",
+        "La photosynthèse",
+        "L'hybridation",
+        "L'immobilisme"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-118",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "pollen"
+      ],
+      "question": "Les grains de pollen sont produits dans :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Les ovules",
+        "Les pétales",
+        "Les anthères des étamines",
+        "Les stigmates"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-119",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "pollen"
+      ],
+      "question": "Quelle est la taille des grains de pollen ?",
+      "explanation": "Ils sont invisibles à l'œil nu.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Environ 1 cm",
+        "Entre 7 et 150 µm",
+        "Entre 7 et 150 nm",
+        "Entre 1 et 5 mm"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-120",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "pollen"
+      ],
+      "question": "Le grain de pollen contient les gamètes femelles.",
+      "explanation": "Il contient les gamètes mâles.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-121",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "zoogamie"
+      ],
+      "question": "La zoogamie est le transport du pollen par :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "La gravité",
+        "Les animaux",
+        "Le vent",
+        "L'eau"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-122",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 1,
+      "tags": [
+        "anémogamie"
+      ],
+      "question": "L'anémogamie est le transport du pollen par :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Les fruits",
+        "L'eau",
+        "Le vent",
+        "Les animaux"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-123",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "COV"
+      ],
+      "question": "Quelle caractéristique commune ont les fleurs zoogames ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Elles émettent des composés organiques volatils (odeurs)",
+        "Elles ne produisent pas de nectar",
+        "Elles n'ont pas d'enveloppe florale",
+        "Leurs stigmates sont plumeux"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-124",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "couleurs"
+      ],
+      "question": "Selon les notes, des fleurs blanches (ex. cactus) sont typiquement pollinisées par :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Les colibris",
+        "Le vent",
+        "Les chauves-souris et papillons de nuit (nocturnes)",
+        "Les abeilles"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-125",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "couleurs"
+      ],
+      "question": "Les fleurs rouges tropicales sont typiquement pollinisées par :",
+      "explanation": "Les abeilles sont, elles, attirées par les fleurs jaunes.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Les papillons de nuit",
+        "Les colibris",
+        "Le vent",
+        "Les chauves-souris"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-126",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "éperon"
+      ],
+      "question": "À quoi sert l'éperon de certaines fleurs ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Il disperse les graines par le vent",
+        "Il protège la fleur contre les herbivores",
+        "Il produit des COV",
+        "Il contient du nectar et oblige le pollinisateur à entrer profondément, ce qui le couvre de pollen"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-127",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "rétribution"
+      ],
+      "question": "Qu'offrent les fleurs zoogames aux animaux en « rétribution énergétique » ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Du nectar ou du pollen",
+        "Du CO2",
+        "De l'ATP",
+        "Des graines"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-128",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "tricheurs"
+      ],
+      "question": "Le bénéfice entre plante et pollinisateur est toujours parfaitement équilibré.",
+      "explanation": "Il est variable : une partie du pollen est dispersée, l'autre mangée, et il existe des insectes tricheurs.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-129",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "anémogamie",
+        "syndrome"
+      ],
+      "question": "Quelles caractéristiques font partie du syndrome de pollinisation par le vent ?",
+      "explanation": "Pas de signaux visuels, olfactifs ni de nectar.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Stigmates plumeux",
+        "Longs filets faisant saillir les anthères",
+        "Production de COV et de nectar",
+        "Fleurs très petites, souvent sans enveloppe florale"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-130",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "anémogamie"
+      ],
+      "question": "Pourquoi les stigmates des fleurs anémogames sont-ils plumeux ?",
+      "explanation": "Comparaison du cours : antennes plumeuses des papillons de nuit mâles.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Pour attirer les insectes",
+        "Pour produire du nectar",
+        "Pour maximiser la réception d'un pollen dispersé de façon erratique",
+        "Pour protéger les ovules du froid"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-131",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "anémogamie"
+      ],
+      "question": "Quelle famille est l'exemple type de plantes anémogames dans le cours ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "choices": [
+        "Les Rubiacées",
+        "Les Lamiacées",
+        "Les Hypericacées",
+        "Les Poacées (graminées)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-132",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "anémogamie"
+      ],
+      "question": "Les graminées présentent des caractéristiques d'attraction propres à la zoogamie.",
+      "explanation": "Leur pollen est dispersé par le vent : elles n'en ont pas.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-133",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "Attention à ne pas confondre les deux.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ],
+      "text": "Le transport des grains de {{1}} correspond à la pollinisation ; le transport des {{2}} enfermées dans un fruit correspond à la dispersion.",
+      "blanks": [
+        {
+          "answers": [
+            "pollen"
+          ]
+        },
+        {
+          "answers": [
+            "graines"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-134",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "compétition"
+      ],
+      "question": "Pourquoi la dispersion des graines est-elle importante ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Pour augmenter la photosynthèse de la plante-mère",
+        "Pour éviter la compétition avec la plante-mère et entre descendants",
+        "Pour produire plus de pollen",
+        "Pour favoriser l'hybridation"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-135",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "compétition"
+      ],
+      "question": "Dans l'expérience 1 fraisier vs 3 fraisiers par pot, que observe-t-on ?",
+      "explanation": "La compétition se traduit par une croissance inférieure à conditions égales.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Les 3 fraisiers fleurissent plus tôt",
+        "Le fraisier seul est plus grand",
+        "Les 3 fraisiers sont plus grands",
+        "Aucune différence"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-136",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "compétition"
+      ],
+      "question": "Sur un sol très riche en azote, la compétition entre plantes est plus forte que sur un sol pauvre.",
+      "explanation": "Elle est moins forte sur sol riche : la compétition dépend de l'environnement.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-137",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "fruits"
+      ],
+      "question": "Chez les Angiospermes, quelles structures présentent le plus souvent les adaptations à la dispersion ?",
+      "explanation": "Les graines étant enfermées dans un fruit, ce sont les fruits qui portent les adaptations.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Les racines",
+        "Les fruits (péricarpe)",
+        "Les fleurs",
+        "Les graines nues"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-138",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "La dispersion des graines par le vent s'appelle :",
+      "explanation": "Attention : anémogamie = pollen par le vent.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "L'anémochorie",
+        "L'hydrochorie",
+        "L'anémogamie",
+        "La barochorie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-139",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "La noix de coco est dispersée par :",
+      "explanation": "Sa coque de fibres et d'air lui permet de flotter.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Barochorie",
+        "Hydrochorie",
+        "Exozoochorie",
+        "Anémochorie"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-140",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Les balsamines, dont le fruit explose, pratiquent :",
+      "explanation": "Dispersion à petite distance.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "L'anémochorie",
+        "L'hydrochorie",
+        "L'endozoochorie",
+        "La barochorie"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-141",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "La bardane, qui a inspiré le scratch, est un exemple :",
+      "explanation": "Les fruits s'accrochent aux poils ou aux vêtements.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "D'anémochorie",
+        "D'endozoochorie",
+        "D'hydrochorie",
+        "D'exozoochorie"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-142",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Des fruits charnus, colorés et sucrés, dont les graines résistent aux enzymes digestives, sont adaptés à :",
+      "explanation": "Dispersion par les excréments.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "L'endozoochorie",
+        "L'exozoochorie",
+        "La barochorie",
+        "L'anémogamie"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-143",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Le pissenlit est dispersé grâce à :",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Une coque flottante (hydrochorie)",
+        "Un pappus (anémochorie)",
+        "Un fruit explosif (barochorie)",
+        "Des crochets (exozoochorie)"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-144",
+      "type": "texte_a_trous",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Complète le texte.",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "text": "Dispersion par l'eau : {{1}} ; par le vent : {{2}} ; par les animaux : {{3}} ; par expulsion du fruit : {{4}}.",
+      "blanks": [
+        {
+          "answers": [
+            "hydrochorie"
+          ]
+        },
+        {
+          "answers": [
+            "anémochorie"
+          ]
+        },
+        {
+          "answers": [
+            "zoochorie"
+          ]
+        },
+        {
+          "answers": [
+            "barochorie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bv-ch1-q-145",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "défense"
+      ],
+      "question": "Quels sont des exemples de défenses physiques des végétaux ?",
+      "explanation": "Les métabolites secondaires et les goûts désagréables sont des défenses chimiques.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Goûts désagréables",
+        "Poils urticants des orties",
+        "Métabolites secondaires",
+        "Épines des rosiers"
+      ],
+      "correct": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-146",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "métabolites secondaires"
+      ],
+      "question": "Pourquoi les métabolites secondaires ont-ils une valeur taxonomique ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        }
+      ],
+      "choices": [
+        "Ils déterminent le nombre de pétales",
+        "Leur structure est souvent caractéristique de certains genres ou familles",
+        "Ils sont produits uniquement par les Gymnospermes",
+        "Ils sont présents de façon identique chez toutes les plantes"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-147",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "pathogènes"
+      ],
+      "question": "Contre quoi les défenses des végétaux sont-elles dirigées ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        }
+      ],
+      "choices": [
+        "Les graines de la plante-mère",
+        "Uniquement les pollinisateurs",
+        "Le CO2",
+        "Les herbivores et les pathogènes (champignons, bactéries, virus)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-148",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 2,
+      "tags": [
+        "immobilisme"
+      ],
+      "question": "Une fois fixée, une graine germée peut encore se déplacer.",
+      "explanation": "Les graines peuvent être déplacées, mais une fois fixées il n'y a plus de déplacement possible.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-149",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "immobilisme"
+      ],
+      "question": "Chez les Angiospermes et les Gymnospermes, quels gamètes sont déplacés par les vecteurs ?",
+      "explanation": "Les gamètes femelles sont immobiles, dans l'ovule.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Les spores",
+        "Les gamètes femelles",
+        "Les graines",
+        "Les gamètes mâles, contenus dans le pollen"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-150",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "succès reproducteur"
+      ],
+      "question": "De quoi dépend le succès reproducteur d'une plante ?",
+      "explanation": "1) De sa capacité à se reproduire, via la rencontre de gamètes conspécifiques (pollinisation) ; 2) de sa capacité à disperser ses descendants pour qu'ils n'entrent pas en compétition entre eux ou avec la plante-mère.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        }
+      ],
+      "model_answer": "1) De sa capacité à se reproduire, via la rencontre de gamètes conspécifiques (pollinisation) ; 2) de sa capacité à disperser ses descendants pour qu'ils n'entrent pas en compétition entre eux ou avec la plante-mère.",
+      "key_points": [
+        "Rencontre des gamètes (pollinisation)",
+        "Dispersion des descendants",
+        "Éviter la compétition"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-151",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 5,
+      "tags": [
+        "syndromes"
+      ],
+      "question": "Compare les syndromes de pollinisation zoogame et anémogame.",
+      "explanation": "Zoogamie : COV (odeurs), couleurs indiquant le vecteur, nectar/pollen comme rétribution, structures comme l'éperon. Anémogamie : fleurs cryptiques très petites sans enveloppe florale, longs filets faisant saillir les anthères, stigmates plumeux, pas de COV ni de nectar (ex. Poacées).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "model_answer": "Zoogamie : COV (odeurs), couleurs indiquant le vecteur, nectar/pollen comme rétribution, structures comme l'éperon. Anémogamie : fleurs cryptiques très petites sans enveloppe florale, longs filets faisant saillir les anthères, stigmates plumeux, pas de COV ni de nectar (ex. Poacées).",
+      "key_points": [
+        "COV / couleurs / nectar pour la zoogamie",
+        "Petites fleurs sans enveloppe pour l'anémogamie",
+        "Longs filets + stigmates plumeux",
+        "Exemple : graminées"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-152",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 5,
+      "tags": [
+        "immobilisme",
+        "synthèse"
+      ],
+      "question": "Montre comment l'immobilisme des végétaux explique leurs stratégies de croissance, de défense et de reproduction.",
+      "explanation": "Ne pouvant se déplacer (contrairement aux animaux qui ont des réponses comportementales), les plantes ont développé : la plasticité phénotypique pour acquérir les ressources (racines, orientation vers la lumière, entre-nœuds) ; des défenses physiques (épines, poils urticants) et chimiques (métabolites secondaires) contre herbivores et pathogènes ; des vecteurs pour le pollen (zoogamie, anémogamie) et des modes de dispersion des graines (zoo-, anémo-, hydro-, barochorie) pour éviter la compétition.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 13
+        }
+      ],
+      "model_answer": "Ne pouvant se déplacer (contrairement aux animaux qui ont des réponses comportementales), les plantes ont développé : la plasticité phénotypique pour acquérir les ressources (racines, orientation vers la lumière, entre-nœuds) ; des défenses physiques (épines, poils urticants) et chimiques (métabolites secondaires) contre herbivores et pathogènes ; des vecteurs pour le pollen (zoogamie, anémogamie) et des modes de dispersion des graines (zoo-, anémo-, hydro-, barochorie) pour éviter la compétition.",
+      "key_points": [
+        "Croissance : plasticité phénotypique",
+        "Défense : physique + chimique",
+        "Reproduction : vecteurs de pollen",
+        "Dispersion des graines contre la compétition"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-153",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 3,
+      "tags": [
+        "environnement"
+      ],
+      "question": "Définis environnement biotique et abiotique, avec un exemple d'interaction pour chacun.",
+      "explanation": "Biotique : les êtres vivants qui entourent la plante (ex. herbivores, pathogènes, pollinisateurs). Abiotique : le milieu physico-chimique (ex. lumière, eau, sels minéraux).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 133
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 10
+        }
+      ],
+      "model_answer": "Biotique : les êtres vivants qui entourent la plante (ex. herbivores, pathogènes, pollinisateurs). Abiotique : le milieu physico-chimique (ex. lumière, eau, sels minéraux).",
+      "key_points": [
+        "Biotique = vivant",
+        "Abiotique = physico-chimique",
+        "Exemples corrects"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-154",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "nomenclature",
+        "application"
+      ],
+      "question": "Tu trouves une laitue sauvage mais tu n'arrives pas à déterminer l'espèce. Comment la noter ?",
+      "explanation": "sp. = une espèce non identifiée d'un genre connu.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Lactuca spp.",
+        "L. sp. biennis",
+        "Lactuca sp.",
+        "Lactuca × sp."
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-155",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "nomenclature"
+      ],
+      "question": "Pourquoi ne peut-on pas utiliser « biennis » seul pour désigner une espèce ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 5
+        }
+      ],
+      "choices": [
+        "Parce qu'il doit être en majuscule",
+        "Le même adjectif peut exister dans plusieurs genres (Lactuca biennis, Oenothera biennis)",
+        "Parce qu'il désigne une variété",
+        "Parce que c'est un nom vernaculaire"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bv-ch1-q-156",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "classification",
+        "piège"
+      ],
+      "question": "Quel couple rang / exemple est INCORRECT ?",
+      "explanation": "Violaceae se termine par -aceae : c'est une famille.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Famille : Hypericaceae",
+        "Classe : Fabidae",
+        "Genre : Violaceae",
+        "Ordre : Malpighiales"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-157",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 5,
+      "tags": [
+        "dispersion",
+        "piège"
+      ],
+      "question": "Quel couple mode de dispersion / exemple est INCORRECT ?",
+      "explanation": "Les fruits charnus mangés relèvent de l'endozoochorie ; l'exozoochorie concerne les fruits qui s'accrochent (bardane).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Hydrochorie : noix de coco",
+        "Barochorie : balsamine",
+        "Exozoochorie : fruits charnus et sucrés mangés par les animaux",
+        "Anémochorie : pissenlit"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-158",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "piège"
+      ],
+      "question": "Anémogamie et anémochorie désignent le même phénomène.",
+      "explanation": "Anémogamie = transport du pollen par le vent ; anémochorie = dispersion des graines par le vent.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 10
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-159",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "groupes végétaux"
+      ],
+      "question": "Les Gymnospermes forment des fruits qui protègent leurs graines.",
+      "explanation": "Les Gymnospermes ont des graines « nues », sans fleurs ni fruits.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-160",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 4,
+      "tags": [
+        "groupes végétaux",
+        "application"
+      ],
+      "question": "Une plante herbacée, vasculaire, qui se reproduit par spores appartient aux :",
+      "explanation": "Les Mousses sont non vasculaires ; Gymnospermes et Angiospermes font des graines.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 7
+        }
+      ],
+      "choices": [
+        "Angiospermes",
+        "Mousses s.l.",
+        "Gymnospermes",
+        "Fougères s.l."
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-161",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 4,
+      "tags": [
+        "hétérotrophie"
+      ],
+      "question": "Quels organismes sont hétérotrophes selon le cours ?",
+      "explanation": "",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        }
+      ],
+      "choices": [
+        "Les animaux, qui ingèrent des composés organiques",
+        "Les bactéries chimio-autotrophes",
+        "Les champignons saprotrophes, qui décomposent des composés organiques",
+        "Les cloportes, qui dégradent la matière organique"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-162",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.2",
+      "difficulty": 5,
+      "tags": [
+        "synthèse",
+        "piège"
+      ],
+      "question": "Quelles affirmations sont exactes ?",
+      "explanation": "C'est le potassium qui intervient dans la fermeture des stomates ; le nombre de feuilles dépend des conditions de croissance.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 9
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 9
+        }
+      ],
+      "choices": [
+        "Tous les végétaux ont besoin d'oxygène",
+        "Le CO2 est une ressource essentielle mais jamais limitante",
+        "Le nombre de feuilles d'une plante est fixé génétiquement",
+        "Le phosphore sert à la fermeture des stomates",
+        "La feuille a une croissance déterminée"
+      ],
+      "correct": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "bv-ch1-q-163",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "infraspécifique",
+        "hybride"
+      ],
+      "question": "Lesquels n'existent ou ne se maintiennent que grâce à l'intervention humaine ?",
+      "explanation": "Cultivars : sélection humaine. Hybrides de Duboisia : faits par l'homme et maintenus par bouturage. La variété et la sous-espèce sont spontanées.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 6
+        }
+      ],
+      "choices": [
+        "Les digitales pourpres à fleurs blanches",
+        "Noccaea caerulescens subsp. calaminare",
+        "Les hybrides de Duboisia producteurs de scopolamine",
+        "Les cultivars de tomate"
+      ],
+      "correct": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bv-ch1-q-164",
+      "type": "vrai_faux",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 5,
+      "tags": [
+        "caractère diagnostique",
+        "piège"
+      ],
+      "question": "Le nombre de pétales est un mauvais caractère diagnostique car il dépend fortement de l'environnement.",
+      "explanation": "Le cours le donne justement comme exemple de caractère à base génétique forte, fixé dans les espèces.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 5
+        }
+      ],
+      "answer": false
+    },
+    {
+      "id": "bv-ch1-q-165",
+      "type": "qrm",
+      "chapter": "ch1",
+      "section": "ch1.3.1",
+      "difficulty": 5,
+      "tags": [
+        "photosynthèse",
+        "respiration",
+        "piège"
+      ],
+      "question": "Quelles affirmations sont exactes ?",
+      "explanation": "Le O2 est relargué par les feuilles ; la respiration reste indispensable pour produire l'ATP.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 8
+        }
+      ],
+      "choices": [
+        "Les plantes font la respiration cellulaire dans leurs mitochondries",
+        "La photosynthèse produit des glucides et du O2 à partir de CO2 et d'eau",
+        "L'équation de la photosynthèse est le bilan de plusieurs réactions enzymatiques",
+        "Les plantes conservent l'oxygène produit pour leurs besoins",
+        "La photosynthèse remplace la respiration chez les plantes"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-166",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "compétition",
+        "application"
+      ],
+      "question": "Deux plantes de même espèce poussent côte à côte sur un sol pauvre. Qu'attend-on par rapport à une plante seule dans les mêmes conditions ?",
+      "explanation": "La compétition (intra ou interspécifique) réduit la croissance, et elle est plus forte sur sol pauvre.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "choices": [
+        "Une croissance inférieure à cause de la compétition intraspécifique",
+        "Une compétition plus faible que sur sol riche",
+        "Une croissance supérieure grâce à l'entraide",
+        "Aucune différence car c'est la même espèce"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bv-ch1-q-167",
+      "type": "qcm",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "couleurs",
+        "application"
+      ],
+      "question": "Une fleur blanche qui s'ouvre la nuit dans le désert est probablement pollinisée par :",
+      "explanation": "Les fleurs blanches sont typiquement pollinisées par des animaux nocturnes.",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 11
+        }
+      ],
+      "choices": [
+        "Des colibris",
+        "Des abeilles",
+        "Des chauves-souris ou des papillons de nuit",
+        "Le vent, car elle est blanche"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bv-ch1-q-168",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.3.3",
+      "difficulty": 4,
+      "tags": [
+        "dispersion"
+      ],
+      "question": "Explique pourquoi une plante qui ne disperserait pas ses graines finirait par échouer à se reproduire.",
+      "explanation": "Si les graines germent à côté de la plante-mère, les plantules partagent les ressources locales (eau, lumière, sels minéraux) avec elle et entre elles : les ressources s'épuisent vite, la croissance diminue (compétition) et les plantules n'atteignent pas le stade adulte pour se reproduire.",
+      "source": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 12
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 12
+        }
+      ],
+      "model_answer": "Si les graines germent à côté de la plante-mère, les plantules partagent les ressources locales (eau, lumière, sels minéraux) avec elle et entre elles : les ressources s'épuisent vite, la croissance diminue (compétition) et les plantules n'atteignent pas le stade adulte pour se reproduire.",
+      "key_points": [
+        "Germination à côté de la plante-mère",
+        "Épuisement des ressources locales",
+        "Compétition → croissance réduite",
+        "Pas de stade adulte → échec reproducteur"
+      ]
+    },
+    {
+      "id": "bv-ch1-q-169",
+      "type": "ouverte",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 4,
+      "tags": [
+        "autotrophie",
+        "hétérotrophie"
+      ],
+      "question": "Compare organismes autotrophes et hétérotrophes et donne un exemple de chaque.",
+      "explanation": "Autotrophes : fabriquent leurs molécules organiques à partir de molécules inorganiques (eau, CO2), en utilisant la lumière (végétaux photo-autotrophes) ou l'oxydation de composés inorganiques (bactéries chimio-autotrophes). Hétérotrophes : ne savent utiliser que des molécules organiques venant d'autres organismes, en les ingérant (animaux) ou en les décomposant (champignons saprotrophes, cloportes).",
+      "source": [
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 2
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "page": 4
+        },
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "page": 8
+        }
+      ],
+      "model_answer": "Autotrophes : fabriquent leurs molécules organiques à partir de molécules inorganiques (eau, CO2), en utilisant la lumière (végétaux photo-autotrophes) ou l'oxydation de composés inorganiques (bactéries chimio-autotrophes). Hétérotrophes : ne savent utiliser que des molécules organiques venant d'autres organismes, en les ingérant (animaux) ou en les décomposant (champignons saprotrophes, cloportes).",
+      "key_points": [
+        "Inorganique → organique pour les autotrophes",
+        "Photo- vs chimio-autotrophes",
+        "Hétérotrophes : ingestion ou décomposition",
+        "Exemples corrects"
+      ]
+    }
+  ]
+}

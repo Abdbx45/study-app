@@ -1,0 +1,196 @@
+{
+  "subject": {
+    "id": "biologie-vegetale",
+    "title": "Biologie végétale",
+    "course_code": "BIOLJ102"
+  },
+  "page_convention": "Les numéros de page sont ceux du lecteur PDF (page 1 = première page du fichier), pas ceux imprimés en bas de page.",
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Introduction au monde végétal",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch1.1",
+          "title": "Importance des végétaux dans la biosphère"
+        },
+        {
+          "id": "ch1.2",
+          "title": "Taxonomie"
+        },
+        {
+          "id": "ch1.3.1",
+          "title": "Photo-autotrophie"
+        },
+        {
+          "id": "ch1.3.2",
+          "title": "Croissance indéterminée"
+        },
+        {
+          "id": "ch1.3.3",
+          "title": "Immobilisme (reproduction, dispersion, défense)"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "3-13"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "1-12"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "Description macroscopique et cycle de vie des Angiospermes",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch2.1",
+          "title": "Les organes végétatifs de la plante adulte"
+        },
+        {
+          "id": "ch2.2",
+          "title": "Les organes reproducteurs"
+        },
+        {
+          "id": "ch2.3",
+          "title": "Cycles de vie et types biologiques des Angiospermes"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Introduction à la Biochimie",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch3.2",
+          "title": "Les glucides"
+        },
+        {
+          "id": "ch3.3",
+          "title": "Les lipides"
+        },
+        {
+          "id": "ch3.4",
+          "title": "Les protéines"
+        },
+        {
+          "id": "ch3.5",
+          "title": "Les acides nucléiques"
+        },
+        {
+          "id": "ch3.6",
+          "title": "Les métabolites secondaires"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "Biologie cellulaire des végétaux",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch4.2",
+          "title": "Les plastes"
+        },
+        {
+          "id": "ch4.3",
+          "title": "Les vacuoles"
+        },
+        {
+          "id": "ch4.4",
+          "title": "La paroi cellulaire"
+        },
+        {
+          "id": "ch4.5",
+          "title": "Autres organites des cellules végétales"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Histologie, anatomie et physiologie végétales",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch5.1",
+          "title": "Les méristèmes"
+        },
+        {
+          "id": "ch5.2",
+          "title": "Les tissus de revêtement"
+        },
+        {
+          "id": "ch5.3",
+          "title": "Les tissus fondamentaux"
+        },
+        {
+          "id": "ch5.4",
+          "title": "Les tissus de conduction"
+        },
+        {
+          "id": "ch5.5",
+          "title": "Les tissus de sécrétion"
+        },
+        {
+          "id": "ch5.6",
+          "title": "Anatomie"
+        },
+        {
+          "id": "ch5.7",
+          "title": "Physiologie"
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "Régulation de la croissance et du développement",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch6.2",
+          "title": "Les hormones végétales"
+        },
+        {
+          "id": "ch6.3",
+          "title": "Cultures de tissus in vitro"
+        },
+        {
+          "id": "ch6.4",
+          "title": "Réponses à l'environnement abiotique"
+        },
+        {
+          "id": "ch6.5",
+          "title": "Relations avec l'environnement biotique"
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "title": "Introduction à l'Evolution",
+      "status": "planned",
+      "sections": [
+        {
+          "id": "ch7.1",
+          "title": "Introduction"
+        },
+        {
+          "id": "ch7.2",
+          "title": "Evolution des végétaux"
+        }
+      ]
+    }
+  ]
+}
