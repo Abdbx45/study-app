@@ -51,7 +51,7 @@ Les questions sont dans `content/<matiere>/` :
 - n'importe quel autre `.json` (`flashcards.json`, `questions.json`…) au format `{ "items": [ ... ] }`.
 
 Le format détaillé est décrit dans [`content/biologie-vegetale/README.md`](content/biologie-vegetale/README.md).
-Pour une nouvelle matière, crée un nouveau dossier (ex. `content/chimie/`) avec les mêmes fichiers : elle apparaît automatiquement.
+Pour un nouveau cours, crée un nouveau dossier (ex. `content/chimie/`) avec les mêmes fichiers : il apparaît automatiquement dans « 1. Cours » sur l'écran d'accueil, avec ses chapitres à cocher dans « 2. Chapitres » (dans l'ordre de `chapters.json` ; un chapitre sans questions s'affiche « bientôt »). Les ids des items doivent être uniques sur tous les cours (préfixe conseillé : `chim-ch1-q-001`).
 
 Après une modification :
 

@@ -14,7 +14,7 @@ export const MODE_TYPES: Record<Mode, ItemType[]> = {
 
 export interface SessionFilter {
   subject: string;
-  chapter: string | null;
+  chapters: string[]; // [] = tous les chapitres
   mode: Mode;
 }
 

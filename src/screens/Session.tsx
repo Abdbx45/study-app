@@ -18,7 +18,7 @@ interface Props {
 export default function Session({ filter, onExit, toast }: Props) {
   const subject = SUBJECTS.find((s) => s.id === filter.subject)!;
   const pool = useMemo(
-    () => subject.items.filter((i) => (!filter.chapter || i.chapter === filter.chapter) && MODE_TYPES[filter.mode].includes(i.type)),
+    () => subject.items.filter((i) => (filter.chapters.length === 0 || filter.chapters.includes(i.chapter)) && MODE_TYPES[filter.mode].includes(i.type)),
     [subject, filter]
   );
 

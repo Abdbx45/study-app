@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { SUBJECTS } from '../content';
 import { db, todayKey, type Profile } from '../db';
@@ -12,23 +12,47 @@ const MODES: { id: Mode; label: string }[] = [
   { id: 'ouvertes', label: '✍️ Questions ouvertes' }
 ];
 
+const SEL_KEY = 'studingo-selection';
+
+interface Selection {
+  subject: string;
+  chapters: Record<string, string[]>; // par cours : chapitres cochés ([] = tous)
+  mode: Mode;
+}
+
+function loadSelection(): Selection {
+  try {
+    const s = JSON.parse(localStorage.getItem(SEL_KEY) ?? '') as Selection;
+    if (SUBJECTS.some((x) => x.id === s.subject)) return { subject: s.subject, chapters: s.chapters ?? {}, mode: s.mode ?? 'mix' };
+  } catch {
+    /* première visite */
+  }
+  return { subject: SUBJECTS[0].id, chapters: {}, mode: 'mix' };
+}
+
 export default function Home({ profile, onStart }: { profile: Profile; onStart: (f: SessionFilter) => void }) {
-  const [subjectId, setSubjectId] = useState(SUBJECTS[0].id);
-  const [chapter, setChapter] = useState<string | null>(null);
-  const [mode, setMode] = useState<Mode>('mix');
-  const subject = SUBJECTS.find((s) => s.id === subjectId) ?? SUBJECTS[0];
+  const [sel, setSel] = useState<Selection>(loadSelection);
+  useEffect(() => localStorage.setItem(SEL_KEY, JSON.stringify(sel)), [sel]);
+
+  const subject = SUBJECTS.find((s) => s.id === sel.subject) ?? SUBJECTS[0];
+  const picked = sel.chapters[subject.id] ?? [];
+  const mode = sel.mode;
 
   const today = useLiveQuery(() => db.days.get(todayKey()), []);
   const cards = useLiveQuery(() => loadCards(subject.id), [subject.id]);
 
+  /** Chapitres dans l'ordre du cours ; ceux sans questions apparaissent comme « bientôt ». */
   const chapters = useMemo(() => {
-    const ids = [...new Set(subject.items.map((i) => i.chapter))];
-    return ids.map((id) => ({ id, title: subject.chapters.find((c) => c.id === id)?.title ?? id }));
+    const counts = new Map<string, number>();
+    for (const i of subject.items) counts.set(i.chapter, (counts.get(i.chapter) ?? 0) + 1);
+    const list = subject.chapters.map((c, k) => ({ id: c.id, title: c.title, num: c.number ?? k + 1, count: counts.get(c.id) ?? 0 }));
+    for (const [id, count] of counts) if (!list.some((c) => c.id === id)) list.push({ id, title: id, num: list.length + 1, count });
+    return list;
   }, [subject]);
 
   const pool = useMemo(
-    () => subject.items.filter((i) => (!chapter || i.chapter === chapter) && MODE_TYPES[mode].includes(i.type)),
-    [subject, chapter, mode]
+    () => subject.items.filter((i) => (picked.length === 0 || picked.includes(i.chapter)) && MODE_TYPES[mode].includes(i.type)),
+    [subject, picked, mode]
   );
   const counts = cards ? countDue(pool, cards) : { due: 0, fresh: 0 };
 
@@ -36,6 +60,9 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
   const todayXp = today?.xp ?? 0;
   const goalPct = Math.min(100, Math.round((todayXp / profile.dailyGoal) * 100));
   const adaptive = profile.adaptive[subject.id] ?? newAdaptive();
+
+  const setPicked = (list: string[]) => setSel((s) => ({ ...s, chapters: { ...s.chapters, [subject.id]: list } }));
+  const toggle = (id: string) => setPicked(picked.includes(id) ? picked.filter((x) => x !== id) : [...picked, id]);
 
   return (
     <div>
@@ -70,44 +97,46 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
         </div>
       </div>
 
-      <h2>Matière</h2>
-      {SUBJECTS.length > 1 && (
-        <select
-          className="input"
-          value={subjectId}
-          onChange={(e) => {
-            setSubjectId(e.target.value);
-            setChapter(null);
-          }}
-          style={{ marginBottom: 10 }}
-        >
-          {SUBJECTS.map((s) => (
-            <option key={s.id} value={s.id}>
-              {s.title}
-            </option>
-          ))}
-        </select>
-      )}
-      {SUBJECTS.length === 1 && <div className="card" style={{ padding: 12, marginBottom: 10 }}><b>{subject.title}</b> <span className="muted small">· {subject.items.length} items</span></div>}
-
-      {chapters.length > 1 && (
-        <div className="chips" style={{ marginBottom: 6 }}>
-          <button className={`chip ${!chapter ? 'on' : ''}`} onClick={() => setChapter(null)}>
-            Tous les chapitres
+      <h2>1. Cours</h2>
+      <div className="courses">
+        {SUBJECTS.map((s) => (
+          <button key={s.id} className={`course ${s.id === subject.id ? 'on' : ''}`} onClick={() => setSel((x) => ({ ...x, subject: s.id }))}>
+            <b>{s.title}</b>
+            <span className="muted small">
+              {new Set(s.items.map((i) => i.chapter)).size} chap. · {s.items.length} questions
+            </span>
           </button>
-          {chapters.map((c) => (
-            <button key={c.id} className={`chip ${chapter === c.id ? 'on' : ''}`} onClick={() => setChapter(c.id)}>
-              {c.title}
-            </button>
-          ))}
-        </div>
-      )}
-      {chapters.length === 1 && <p className="muted small" style={{ margin: '0 0 6px' }}>{chapters[0].title}</p>}
+        ))}
+      </div>
 
-      <h2>Mode</h2>
+      <div className="row between" style={{ marginTop: 20 }}>
+        <h2 style={{ margin: 0 }}>2. Chapitres</h2>
+        <span className="muted small">{picked.length === 0 ? 'tous' : `${picked.length} choisi${picked.length > 1 ? 's' : ''}`}</span>
+      </div>
+      <div className="chapters">
+        <button className={`chapter ${picked.length === 0 ? 'on' : ''}`} onClick={() => setPicked([])}>
+          <span className="tick">{picked.length === 0 ? '✓' : ''}</span>
+          <span className="grow">Tous les chapitres</span>
+          <span className="muted small">{subject.items.length}</span>
+        </button>
+        {chapters.map((c) => {
+          const on = picked.includes(c.id);
+          return (
+            <button key={c.id} className={`chapter ${on ? 'on' : ''}`} disabled={c.count === 0} onClick={() => toggle(c.id)}>
+              <span className="tick">{on ? '✓' : ''}</span>
+              <span className="grow">
+                {c.num}. {c.title}
+              </span>
+              <span className="muted small">{c.count === 0 ? 'bientôt' : c.count}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      <h2>3. Mode</h2>
       <div className="chips">
         {MODES.map((m) => (
-          <button key={m.id} className={`chip ${mode === m.id ? 'on' : ''}`} onClick={() => setMode(m.id)}>
+          <button key={m.id} className={`chip ${mode === m.id ? 'on' : ''}`} onClick={() => setSel((x) => ({ ...x, mode: m.id }))}>
             {m.label}
           </button>
         ))}
@@ -132,9 +161,9 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
           className="btn primary block"
           style={{ marginTop: 14 }}
           disabled={pool.length === 0}
-          onClick={() => onStart({ subject: subject.id, chapter, mode })}
+          onClick={() => onStart({ subject: subject.id, chapters: picked, mode })}
         >
-          {pool.length === 0 ? 'Aucune question pour ce filtre' : counts.due > 0 ? `Réviser (${counts.due} à revoir)` : 'Commencer une session'}
+          {pool.length === 0 ? 'Aucune question pour ce choix' : counts.due > 0 ? `Réviser (${counts.due} à revoir)` : 'Commencer une session'}
         </button>
       </div>
     </div>
