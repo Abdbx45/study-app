@@ -1,8 +1,11 @@
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { db, getProfile } from './db';
 
-const URL = import.meta.env.VITE_SUPABASE_URL as string | undefined;
-const KEY = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
+// On retire espaces, retours à la ligne et caractères invisibles (BOM…) qu'un copier-coller peut ajouter :
+// ils feraient échouer fetch() (« non ISO-8859-1 code point »).
+const clean = (v: unknown) => (typeof v === 'string' ? v.replace(/[^\x21-\x7e]/g, '') : '');
+const URL = clean(import.meta.env.VITE_SUPABASE_URL);
+const KEY = clean(import.meta.env.VITE_SUPABASE_ANON_KEY);
 
 /** Le classement n'est actif que si les deux variables d'environnement sont définies. */
 export const leaderboardEnabled = Boolean(URL && KEY);
