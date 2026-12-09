@@ -63,6 +63,10 @@ Les deux fichiers d'items ont la forme `{ "subject": "biologie-vegetale", "versi
 }
 ```
 
+## État
+
+Les 7 chapitres sont disponibles : 537 flashcards et 925 questions (651 QCM, 62 QRM, 129 vrai/faux, 23 textes à trous, 60 questions ouvertes). Quand le syllabus et les notes se contredisent, l'explication le signale.
+
 ## Ajouter un chapitre
 
 Mettre `status: "available"` dans `chapters.json` et ajouter les items dans `flashcards.json` / `questions.json` avec des ids `bv-chN-fc-XXX` / `bv-chN-q-XXX`. Ne jamais réutiliser ni renuméroter un id existant (l'historique de révision en dépend).

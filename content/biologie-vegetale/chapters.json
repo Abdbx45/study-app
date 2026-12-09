@@ -48,19 +48,45 @@
       "id": "ch2",
       "number": 2,
       "title": "Description macroscopique et cycle de vie des Angiospermes",
-      "status": "planned",
+      "status": "available",
       "sections": [
         {
           "id": "ch2.1",
-          "title": "Les organes végétatifs de la plante adulte"
+          "title": "Les organes végétatifs (feuille, tige, racine)"
         },
         {
-          "id": "ch2.2",
-          "title": "Les organes reproducteurs"
+          "id": "ch2.2.1",
+          "title": "La fleur"
         },
         {
-          "id": "ch2.3",
-          "title": "Cycles de vie et types biologiques des Angiospermes"
+          "id": "ch2.2.2",
+          "title": "Les inflorescences"
+        },
+        {
+          "id": "ch2.2.3",
+          "title": "Le fruit"
+        },
+        {
+          "id": "ch2.3.1",
+          "title": "Cycles de vie, graine et plantule"
+        },
+        {
+          "id": "ch2.3.2",
+          "title": "Les types biologiques"
+        },
+        {
+          "id": "ch2.3.3",
+          "title": "La reproduction des Angiospermes"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "14-65"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "13-49"
         }
       ]
     },
@@ -68,8 +94,12 @@
       "id": "ch3",
       "number": 3,
       "title": "Introduction à la Biochimie",
-      "status": "planned",
+      "status": "available",
       "sections": [
+        {
+          "id": "ch3.1",
+          "title": "Introduction (eau, macromolécules)"
+        },
         {
           "id": "ch3.2",
           "title": "Les glucides"
@@ -90,14 +120,32 @@
           "id": "ch3.6",
           "title": "Les métabolites secondaires"
         }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "66-93"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "50-69"
+        }
       ]
     },
     {
       "id": "ch4",
       "number": 4,
       "title": "Biologie cellulaire des végétaux",
-      "status": "planned",
+      "status": "available",
       "sections": [
+        {
+          "id": "ch4.1",
+          "title": "Introduction et structures communes aux cellules eucaryotes"
+        },
+        {
+          "id": "ch4.1.2",
+          "title": "Particularités des cellules végétales"
+        },
         {
           "id": "ch4.2",
           "title": "Les plastes"
@@ -114,13 +162,23 @@
           "id": "ch4.5",
           "title": "Autres organites des cellules végétales"
         }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "94-120"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "70-80"
+        }
       ]
     },
     {
       "id": "ch5",
       "number": 5,
       "title": "Histologie, anatomie et physiologie végétales",
-      "status": "planned",
+      "status": "available",
       "sections": [
         {
           "id": "ch5.1",
@@ -143,12 +201,34 @@
           "title": "Les tissus de sécrétion"
         },
         {
-          "id": "ch5.6",
-          "title": "Anatomie"
+          "id": "ch5.6.1",
+          "title": "Anatomie racinaire"
+        },
+        {
+          "id": "ch5.6.2",
+          "title": "Anatomie foliaire"
+        },
+        {
+          "id": "ch5.6.3",
+          "title": "Anatomie caulinaire et métamorphoses"
         },
         {
           "id": "ch5.7",
-          "title": "Physiologie"
+          "title": "Physiologie : photosynthèse"
+        },
+        {
+          "id": "ch5.8",
+          "title": "Physiologie de la racine et transport des sèves"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "122-199"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "81-120"
         }
       ]
     },
@@ -156,8 +236,12 @@
       "id": "ch6",
       "number": 6,
       "title": "Régulation de la croissance et du développement",
-      "status": "planned",
+      "status": "available",
       "sections": [
+        {
+          "id": "ch6.1",
+          "title": "Perception et transduction des signaux"
+        },
         {
           "id": "ch6.2",
           "title": "Les hormones végétales"
@@ -173,6 +257,20 @@
         {
           "id": "ch6.5",
           "title": "Relations avec l'environnement biotique"
+        },
+        {
+          "id": "ch6.6",
+          "title": "Notions d'écologie"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "201-223"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "121-136"
         }
       ]
     },
@@ -180,15 +278,41 @@
       "id": "ch7",
       "number": 7,
       "title": "Introduction à l'Evolution",
-      "status": "planned",
+      "status": "available",
       "sections": [
         {
           "id": "ch7.1",
-          "title": "Introduction"
+          "title": "Variation intraspécifique et sélection naturelle"
         },
         {
           "id": "ch7.2",
-          "title": "Evolution des végétaux"
+          "title": "Spéciation et biodiversité"
+        },
+        {
+          "id": "ch7.3",
+          "title": "Arbres phylogénétiques"
+        },
+        {
+          "id": "ch7.4",
+          "title": "Lycophytes, prêles et fougères"
+        },
+        {
+          "id": "ch7.5",
+          "title": "Spermatophytes et Gymnospermes"
+        },
+        {
+          "id": "ch7.6",
+          "title": "Angiospermes"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Syllabus_BIOLJ102__261102_130628.pdf",
+          "pages": "224-253"
+        },
+        {
+          "file": "Chapitre 1 _ Introduction Au Monde Végétal .pdf",
+          "pages": "137-150"
         }
       ]
     }
