@@ -13,9 +13,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'Révisions',
-        short_name: 'Révisions',
-        description: 'Flashcards et quiz de révision, hors ligne.',
+        name: 'Studingo',
+        short_name: 'Studingo',
+        description: 'Studingo : flashcards et quiz de révision, hors ligne.',
         lang: 'fr',
         start_url: base,
         scope: base,

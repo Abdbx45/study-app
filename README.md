@@ -1,4 +1,4 @@
-# Révisions : app de flashcards et quiz (PWA hors ligne)
+# Studingo : app de flashcards et quiz (PWA hors ligne)
 
 App de révision mobile, en français, qui marche sans connexion une fois installée.
 Les questions viennent **uniquement** des documents de cours (dossier `content/`), et chaque explication cite le PDF et la page.

@@ -17,7 +17,7 @@ export default function Settings({ profile, toast }: { profile: Profile; toast: 
     const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `revisions-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `studingo-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(a.href);
   };

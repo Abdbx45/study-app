@@ -40,7 +40,7 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
   return (
     <div>
       <div className="row between">
-        <h1>Révisions</h1>
+        <h1>Studingo</h1>
         <div className="row" style={{ gap: 6 }}>
           <span className="pill" title="Série de jours">🔥 {profile.streak}</span>
           <span className="pill" title="Protections de série">🧊 {profile.freezes}</span>
