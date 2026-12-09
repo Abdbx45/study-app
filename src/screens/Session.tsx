@@ -4,6 +4,7 @@ import { db, getProfile, type CardState } from '../db';
 import { finishSession, loadCards, MODE_TYPES, pickNext, recordAnswer, type AnswerResult, type SessionFilter } from '../engine';
 import { BADGES, comboMultiplier, newAdaptive, targetDifficulty, type ChestReward } from '../game';
 import QuestionView from '../components/QuestionView';
+import { requestSync } from '../leaderboard';
 import { TYPE_LABELS, type Grade, type Item } from '../types';
 
 const SESSION_LEN = 15;
@@ -105,7 +106,10 @@ export default function Session({ filter, onExit, toast }: Props) {
   };
 
   useEffect(() => {
-    if (done) finishSession(stats.total, stats.correct).then((b) => b.forEach(() => toast('✨ Badge : Sans faute')));
+    if (done) finishSession(stats.total, stats.correct).then((b) => {
+      b.forEach(() => toast('✨ Badge : Sans faute'));
+      requestSync();
+    });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [done]);
 

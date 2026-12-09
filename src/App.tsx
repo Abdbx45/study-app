@@ -63,7 +63,7 @@ export default function App() {
       <Toasts items={toasts.items} />
       {tab === 'home' && <Home profile={profile} onStart={setSession} />}
       {tab === 'stats' && <Stats profile={profile} />}
-      {tab === 'board' && <Leaderboard profile={profile} />}
+      {tab === 'board' && <Leaderboard profile={profile} toast={toasts.push} />}
       {tab === 'settings' && <Settings profile={profile} toast={toasts.push} />}
       <nav className="tabbar">
         <div>

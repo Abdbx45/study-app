@@ -54,6 +54,7 @@ export interface Profile {
   adaptive: Record<string, AdaptiveState>; // par matière
   displayName: string;
   groupCode: string;
+  playerId: string; // compte en ligne (vide = pas connecté)
   theme: 'dark' | 'light';
 }
 
@@ -73,6 +74,7 @@ export const DEFAULT_PROFILE: Profile = {
   adaptive: {},
   displayName: '',
   groupCode: '',
+  playerId: '',
   theme: 'dark'
 };
 
