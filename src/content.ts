@@ -33,7 +33,13 @@ function normalizeItem(raw: Raw, subject: string): Item | null {
   switch (type) {
     case 'flashcard':
       if (!raw.front || !raw.back) return null;
-      return { ...base, type: 'flashcard', front: String(raw.front), back: String(raw.back) };
+      return {
+        ...base,
+        type: 'flashcard',
+        front: String(raw.front),
+        back: String(raw.back),
+        isTerm: typeof raw.reversible === 'boolean' ? raw.reversible : looksLikeTerm(String(raw.front))
+      };
     case 'qcm':
     case 'qrm': {
       const choices = Array.isArray(raw.choices) ? (raw.choices as string[]).map(String) : [];
@@ -59,6 +65,19 @@ function normalizeItem(raw: Raw, subject: string): Item | null {
       };
   }
   return null;
+}
+
+/**
+ * Une flashcard est un « terme » (inversable) si son recto est un mot ou une courte expression,
+ * pas une question ni une consigne (« Rôles de… », « A vs B », « Café : origine… »).
+ * Le champ JSON optionnel `reversible: true/false` force le choix.
+ */
+const NOT_TERM_START = /^(définition|rôles?|règles?|types?|les |nombre|origine|organes?|exemples?|taille|équation|croissance|terminaisons?|classification|part |premier|unité|ressources?)/i;
+export function looksLikeTerm(front: string) {
+  const f = front.trim();
+  if (/[?:]/.test(f) || /\svs\.?\s/i.test(f)) return false;
+  if (NOT_TERM_START.test(f)) return false;
+  return f.split(/\s+/).length <= 4;
 }
 
 function prettify(id: string) {

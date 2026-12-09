@@ -58,6 +58,17 @@ export default function Settings({ profile, toast }: { profile: Profile; toast: 
       </div>
       <p className="muted small">Atteindre l'objectif chaque jour fait grandir ta série 🔥. Chaque semaine de série te rapporte une protection 🧊 (3 max).</p>
 
+      <h2>Flashcards</h2>
+      <div className="chips">
+        <button className={`chip ${profile.flashReverse ? 'on' : ''}`} onClick={() => set({ flashReverse: true })}>
+          Définition → mot
+        </button>
+        <button className={`chip ${!profile.flashReverse ? 'on' : ''}`} onClick={() => set({ flashReverse: false })}>
+          Mot → définition
+        </button>
+      </div>
+      <p className="muted small">S'applique aux cartes de vocabulaire ; les cartes-questions restent dans le même sens.</p>
+
       <h2>Thème</h2>
       <div className="chips">
         <button className={`chip ${profile.theme === 'dark' ? 'on' : ''}`} onClick={() => set({ theme: 'dark' })}>

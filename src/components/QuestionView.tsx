@@ -9,6 +9,16 @@ interface Props<T extends Item = Item> {
   card?: CardState;
   revealed: boolean;
   onGrade: (grade: Grade, partial?: number) => void;
+  /** Flashcards « terme » : montrer la définition et faire retrouver le mot. */
+  reverseFlash?: boolean;
+}
+
+/** Masque le terme dans sa définition pour ne pas donner la réponse (« Zoogamie » → « … »). */
+export function maskTerm(text: string, term: string) {
+  const core = term.replace(/\(.*?\)/g, '').replace(/[«»"]/g, '').trim();
+  if (core.length < 3) return text;
+  const esc = core.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+  return text.replace(new RegExp(esc, 'gi'), '…');
 }
 
 export function normalize(s: string) {
@@ -39,14 +49,29 @@ export default function QuestionView(props: Props) {
   }
 }
 
-function FlashcardView({ item, card, revealed, onGrade }: Props<Flashcard>) {
+function FlashcardView({ item, card, revealed, onGrade, reverseFlash }: Props<Flashcard>) {
   const [flipped, setFlipped] = useState(false);
   const iv = previewIntervals(card ?? newCard(item.id, item.subject));
+  const reversed = Boolean(reverseFlash && item.isTerm);
   return (
     <div>
       <div className="card flash" onClick={() => setFlipped(true)} role="button" tabIndex={0}>
-        <div className="front">{item.front}</div>
-        {flipped ? <div className="back">{item.back}</div> : <div className="muted small" style={{ marginTop: 16 }}>Touche pour retourner</div>}
+        {reversed ? (
+          <>
+            <div className="muted small" style={{ marginBottom: 10 }}>Quel est le terme ?</div>
+            <div style={{ fontSize: '1.1rem', fontWeight: 600 }}>{flipped ? item.back : maskTerm(item.back, item.front)}</div>
+            {flipped ? (
+              <div className="back front">{item.front}</div>
+            ) : (
+              <div className="muted small" style={{ marginTop: 16 }}>Trouve le mot, puis touche pour vérifier</div>
+            )}
+          </>
+        ) : (
+          <>
+            <div className="front">{item.front}</div>
+            {flipped ? <div className="back">{item.back}</div> : <div className="muted small" style={{ marginTop: 16 }}>Touche pour retourner</div>}
+          </>
+        )}
       </div>
       {!flipped && (
         <div className="sticky-bottom">

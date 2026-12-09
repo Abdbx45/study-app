@@ -34,9 +34,11 @@ export default function Session({ filter, onExit, toast }: Props) {
   const [stats, setStats] = useState({ total: 0, correct: 0, xp: 0, bestCombo: 0 });
   const [done, setDone] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [reverseFlash, setReverseFlash] = useState(true);
 
   const next = async (idx: number) => {
     const p = await getProfile();
+    setReverseFlash(p.flashReverse);
     const target = targetDifficulty(p.adaptive[subject.id] ?? newAdaptive());
     // une question ratée revient ~4 questions plus tard dans la session
     const r = retry.current.find((x) => x.at <= idx);
@@ -166,7 +168,7 @@ export default function Session({ filter, onExit, toast }: Props) {
         <span className="pill" style={{ fontWeight: 400 }}>{chapterTitle(subject, item.chapter)}</span>
       </div>
 
-      <QuestionView key={`${item.id}-${index}`} item={item} card={cards.current.get(item.id)} revealed={!!result} onGrade={onGrade} />
+      <QuestionView key={`${item.id}-${index}`} item={item} card={cards.current.get(item.id)} revealed={!!result} onGrade={onGrade} reverseFlash={reverseFlash} />
 
       {result && item.type !== 'flashcard' && (
         <>

@@ -18,6 +18,8 @@ export interface Flashcard extends BaseItem {
   type: 'flashcard';
   front: string;
   back: string;
+  /** Carte « terme / définition » : on peut l'afficher à l'envers (définition → retrouver le terme). */
+  isTerm: boolean;
 }
 export interface Qcm extends BaseItem {
   type: 'qcm' | 'qrm';

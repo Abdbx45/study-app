@@ -9,7 +9,7 @@ export interface ProgressSnapshot {
   days: Omit<DayStat, 'synced'>[];
 }
 
-const ACCOUNT_KEYS = ['displayName', 'groupCode', 'playerId', 'theme'] as const;
+const ACCOUNT_KEYS = ['displayName', 'groupCode', 'playerId', 'theme', 'flashReverse'] as const;
 
 export async function snapshot(): Promise<ProgressSnapshot> {
   const [profile, cards, days] = await Promise.all([getProfile(), db.cards.toArray(), db.days.toArray()]);

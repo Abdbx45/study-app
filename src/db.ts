@@ -56,6 +56,8 @@ export interface Profile {
   groupCode: string;
   playerId: string; // compte en ligne (vide = pas connecté)
   theme: 'dark' | 'light';
+  /** Sens des flashcards « terme » : true = on montre la définition, il faut retrouver le mot. */
+  flashReverse: boolean;
 }
 
 export const DEFAULT_PROFILE: Profile = {
@@ -75,7 +77,8 @@ export const DEFAULT_PROFILE: Profile = {
   displayName: '',
   groupCode: '',
   playerId: '',
-  theme: 'dark'
+  theme: 'dark',
+  flashReverse: true
 };
 
 class StudyDB extends Dexie {
