@@ -1,0 +1,361 @@
+{
+  "subject": {
+    "id": "biologie-moleculaire",
+    "title": "Biologie moléculaire",
+    "course_code": "BMOL-J201"
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Structure des acides nucléiques (ADN, ARN)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch1.1",
+          "title": "Composition des acides nucléiques"
+        },
+        {
+          "id": "ch1.2",
+          "title": "La double hélice et les sillons"
+        },
+        {
+          "id": "ch1.3",
+          "title": "Appariement et dénaturation"
+        },
+        {
+          "id": "ch1.4",
+          "title": "ADN bactérien, ligase et topoisomérases"
+        },
+        {
+          "id": "ch1.5",
+          "title": "ADN mitochondrial et aminoglycosides"
+        },
+        {
+          "id": "ch1.6",
+          "title": "Structure de l'ARN"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 1_structure acides nucléiques_2026-2027.pdf",
+          "pages": "1-35"
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "number": 2,
+      "title": "Structure de l'ADN dans les noyaux et rôle de l'ADN",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch2.1",
+          "title": "Chromosome bactérien et plasmides"
+        },
+        {
+          "id": "ch2.2",
+          "title": "Chromosomes eucaryotes et compaction"
+        },
+        {
+          "id": "ch2.3",
+          "title": "Histones et nucléosomes"
+        },
+        {
+          "id": "ch2.4",
+          "title": "Chromatine, modifications des histones et expression"
+        },
+        {
+          "id": "ch2.5",
+          "title": "Sondes et Southern blot"
+        },
+        {
+          "id": "ch2.6",
+          "title": "Rôle de l'ADN : Griffith, Avery, Hershey-Chase"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 2_structure de l'ADN dans les noyaux_rôle de l'ADN_2024-2025.pdf",
+          "pages": "1-35"
+        }
+      ]
+    },
+    {
+      "id": "ch3",
+      "number": 3,
+      "title": "Réplication de l'ADN ; le génome humain",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch3.1",
+          "title": "Réplication semi-conservative (Meselson et Stahl)"
+        },
+        {
+          "id": "ch3.2",
+          "title": "Réplication chez les procaryotes : fourche et enzymes"
+        },
+        {
+          "id": "ch3.3",
+          "title": "Réplication chez les eucaryotes"
+        },
+        {
+          "id": "ch3.4",
+          "title": "Télomères et télomérase"
+        },
+        {
+          "id": "ch3.5",
+          "title": "Réparation (NER) et anticancéreux"
+        },
+        {
+          "id": "ch3.6",
+          "title": "PCR et séquençage (Sanger, NGS)"
+        },
+        {
+          "id": "ch3.7",
+          "title": "Génome humain, SNP et pharmacogénomique"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 3_réplication_génome humain_2024-2025.pdf",
+          "pages": "1-58"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "Transcription et maturation de l'ARN",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch4.1",
+          "title": "Principe de la transcription"
+        },
+        {
+          "id": "ch4.2",
+          "title": "Transcription chez les procaryotes"
+        },
+        {
+          "id": "ch4.3",
+          "title": "Transcription chez les eucaryotes"
+        },
+        {
+          "id": "ch4.4",
+          "title": "Coiffe et polyadénylation"
+        },
+        {
+          "id": "ch4.5",
+          "title": "Introns et épissage"
+        },
+        {
+          "id": "ch4.6",
+          "title": "Épissage alternatif"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 4_transcription_2024-2025.pdf",
+          "pages": "1-39"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Traduction (synthèse des protéines)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch5.1",
+          "title": "Le code génétique"
+        },
+        {
+          "id": "ch5.2",
+          "title": "Mutations"
+        },
+        {
+          "id": "ch5.3",
+          "title": "ADN recombinant (insuline, enzymes de restriction)"
+        },
+        {
+          "id": "ch5.4",
+          "title": "Les ARNt et les aminoacyl-ARNt synthétases"
+        },
+        {
+          "id": "ch5.5",
+          "title": "Initiation de la traduction"
+        },
+        {
+          "id": "ch5.6",
+          "title": "Élongation et terminaison"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 5_traduction_2024-2025.pdf",
+          "pages": "1-53"
+        }
+      ]
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "Destinée des protéines et modifications post-traductionnelles",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch6.1",
+          "title": "Synthèse et entrée des protéines dans le RER"
+        },
+        {
+          "id": "ch6.2",
+          "title": "Protéines transmembranaires (types I, II, III, GPI)"
+        },
+        {
+          "id": "ch6.3",
+          "title": "Repliement, contrôle qualité et UPR"
+        },
+        {
+          "id": "ch6.4",
+          "title": "Ubiquitine et protéasome"
+        },
+        {
+          "id": "ch6.5",
+          "title": "Transport vésiculaire (COPI, COPII, KDEL, clathrine)"
+        },
+        {
+          "id": "ch6.6",
+          "title": "Sécrétion, endocytose et lysosomes"
+        },
+        {
+          "id": "ch6.7",
+          "title": "Modifications post-traductionnelles"
+        },
+        {
+          "id": "ch6.8",
+          "title": "Glycosylation"
+        },
+        {
+          "id": "ch6.9",
+          "title": "Protéines thérapeutiques (tPA)"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 6_destinée de protéines_mod post-trad_2024-2025.pdf",
+          "pages": "1-76"
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "title": "Régulation de l'expression des gènes",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch7.1",
+          "title": "Principes et opérons chez les procaryotes"
+        },
+        {
+          "id": "ch7.2",
+          "title": "L'opéron lac et l'empreinte DNase I"
+        },
+        {
+          "id": "ch7.3",
+          "title": "Opérons ara et trp"
+        },
+        {
+          "id": "ch7.4",
+          "title": "Promoteurs, enhancers et éléments de réponse (eucaryotes)"
+        },
+        {
+          "id": "ch7.5",
+          "title": "Domaines de fixation de l'ADN des facteurs de transcription"
+        },
+        {
+          "id": "ch7.6",
+          "title": "Activation des facteurs de transcription (CREB, STAT, AP-1, NF-κB)"
+        },
+        {
+          "id": "ch7.7",
+          "title": "Récepteurs nucléaires (types 1 et 2)"
+        },
+        {
+          "id": "ch7.8",
+          "title": "Méthylation de l'ADN (îlots CpG)"
+        },
+        {
+          "id": "ch7.9",
+          "title": "Contrôles post-transcriptionnels (poly-A, dégradation, fer)"
+        },
+        {
+          "id": "ch7.10",
+          "title": "ARN non codants : ARNmi, ARNsi, CRISPR"
+        },
+        {
+          "id": "ch7.11",
+          "title": "Médicaments oligonucléotidiques (ASO, gapmers)"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 7_Régulation de l'expression des gènes_2024-2025.pdf",
+          "pages": "1-96"
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "title": "Le cycle cellulaire",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch8.1",
+          "title": "Division cellulaire et phases du cycle"
+        },
+        {
+          "id": "ch8.2",
+          "title": "Microtubules, centrosome et fuseau"
+        },
+        {
+          "id": "ch8.3",
+          "title": "Les phases de la mitose et l'anaphase"
+        },
+        {
+          "id": "ch8.4",
+          "title": "Facteurs cytoplasmiques, modèles expérimentaux, MPF"
+        },
+        {
+          "id": "ch8.5",
+          "title": "Cyclines, Cdk et activation de la M-Cdk"
+        },
+        {
+          "id": "ch8.6",
+          "title": "APC, sécurine, séparase et sortie de mitose"
+        },
+        {
+          "id": "ch8.7",
+          "title": "Phase G1, Rb/E2F et phase S"
+        },
+        {
+          "id": "ch8.8",
+          "title": "Points de contrôle, p53, HPV"
+        },
+        {
+          "id": "ch8.9",
+          "title": "La méiose"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Biomol_chapitre 8_le cycle cellulaire_2023-2024.pdf",
+          "pages": "1-94"
+        }
+      ]
+    }
+  ]
+}

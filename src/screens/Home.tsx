@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { SUBJECTS } from '../content';
 import { db, todayKey, type Profile } from '../db';
-import { countDue, loadCards, MODE_TYPES, type Mode, type SessionFilter } from '../engine';
+import { countDue, inSelection, loadCards, type Mode, type SessionFilter } from '../engine';
 import { levelInfo, levelTitle, newAdaptive } from '../game';
 
 const MODES: { id: Mode; label: string }[] = [
@@ -18,12 +18,13 @@ interface Selection {
   subject: string;
   chapters: Record<string, string[]>; // par cours : chapitres cochés ([] = tous)
   mode: Mode;
+  exam?: boolean;
 }
 
 function loadSelection(): Selection {
   try {
     const s = JSON.parse(localStorage.getItem(SEL_KEY) ?? '') as Selection;
-    if (SUBJECTS.some((x) => x.id === s.subject)) return { subject: s.subject, chapters: s.chapters ?? {}, mode: s.mode ?? 'mix' };
+    if (SUBJECTS.some((x) => x.id === s.subject)) return { subject: s.subject, chapters: s.chapters ?? {}, mode: s.mode ?? 'mix', exam: !!s.exam };
   } catch {
     /* première visite */
   }
@@ -37,6 +38,8 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
   const subject = SUBJECTS.find((s) => s.id === sel.subject) ?? SUBJECTS[0];
   const picked = sel.chapters[subject.id] ?? [];
   const mode = sel.mode;
+  const prioCount = useMemo(() => subject.items.filter((i) => (i.priority ?? 0) > 0).length, [subject]);
+  const exam = !!sel.exam && prioCount > 0;
 
   const today = useLiveQuery(() => db.days.get(todayKey()), []);
   const cards = useLiveQuery(() => loadCards(subject.id), [subject.id]);
@@ -50,10 +53,7 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
     return list;
   }, [subject]);
 
-  const pool = useMemo(
-    () => subject.items.filter((i) => (picked.length === 0 || picked.includes(i.chapter)) && MODE_TYPES[mode].includes(i.type)),
-    [subject, picked, mode]
-  );
+  const pool = useMemo(() => subject.items.filter((i) => inSelection(i, { subject: subject.id, chapters: picked, mode, exam })), [subject, picked, mode, exam]);
   const counts = cards ? countDue(pool, cards) : { due: 0, fresh: 0 };
 
   const lvl = levelInfo(profile.xp);
@@ -141,6 +141,16 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
           </button>
         ))}
       </div>
+      {prioCount > 0 && (
+        <div className="chips" style={{ marginTop: 8 }}>
+          <button className={`chip ${exam ? 'on' : ''}`} onClick={() => setSel((x) => ({ ...x, exam: !x.exam }))}>
+            ⭐ Priorité examen {exam ? '(activé)' : ''}
+          </button>
+          <span className="muted small" style={{ alignSelf: 'center' }}>
+            {prioCount} questions tirées des annales et des questions fréquentes
+          </span>
+        </div>
+      )}
 
       <div className="card" style={{ marginTop: 16 }}>
         <div className="stat-grid">
@@ -161,7 +171,7 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
           className="btn primary block"
           style={{ marginTop: 14 }}
           disabled={pool.length === 0}
-          onClick={() => onStart({ subject: subject.id, chapters: picked, mode })}
+          onClick={() => onStart({ subject: subject.id, chapters: picked, mode, exam })}
         >
           {pool.length === 0 ? 'Aucune question pour ce choix' : counts.due > 0 ? `Réviser (${counts.due} à revoir)` : 'Commencer une session'}
         </button>

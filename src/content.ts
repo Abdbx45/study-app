@@ -25,6 +25,7 @@ function normalizeItem(raw: Raw, subject: string): Item | null {
     chapter: String(raw.chapter ?? 'general'),
     section: raw.section ? String(raw.section) : undefined,
     difficulty: Math.min(5, Math.max(1, Number.isFinite(diff) ? Math.round(diff) : 2)),
+    priority: Number(raw.priority) > 0 ? Number(raw.priority) : undefined,
     tags: Array.isArray(raw.tags) ? (raw.tags as string[]) : [],
     source: Array.isArray(raw.source) ? (raw.source as Item['source']) : [],
     explanation: String(raw.explanation ?? '')
