@@ -1,0 +1,1890 @@
+{
+  "subject": "biochimie",
+  "version": 1,
+  "items": [
+    {
+      "id": "bc-ch1-fc-001",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Structure primaire",
+      "back": "Succession précise d'un nombre particulier d'acides aminés (répertoire de 20), associés par des liens peptidiques. Elle se lit de l'extrémité N-terminale à l'extrémité C-terminale."
+    },
+    {
+      "id": "bc-ch1-fc-002",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Structure secondaire",
+      "back": "Reploiement local de la chaîne principale : hélice (alpha, 3-10 ou pi), feuillet bêta ou tournant."
+    },
+    {
+      "id": "bc-ch1-fc-003",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Structure tertiaire",
+      "back": "Reploiement global de la chaîne peptidique dans l'espace, grâce aux interactions mutuelles des chaînes latérales des acides aminés."
+    },
+    {
+      "id": "bc-ch1-fc-004",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Structure quaternaire",
+      "back": "Agencement spatial des différentes chaînes en structure tertiaire. Exemple : l'hémoglobine (4 sous-unités)."
+    },
+    {
+      "id": "bc-ch1-fc-005",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Pont salin",
+      "back": "Interaction électrostatique entre des groupements chargés de la protéine. C'est une force de longue portée."
+    },
+    {
+      "id": "bc-ch1-fc-006",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Pont hydrogène",
+      "back": "Lien entre un groupement donneur (amine ou hydroxyle) et un atome accepteur (azote ou oxygène). Énergie relativement faible, qui dépend fortement de la distance."
+    },
+    {
+      "id": "bc-ch1-fc-007",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Forces de Van der Waals",
+      "back": "Liaisons non covalentes de force faible, mais très nombreuses."
+    },
+    {
+      "id": "bc-ch4-fc-001",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 2,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "SDS-PAGE",
+      "back": "Électrophorèse dénaturante. Le SDS déroule les protéines et leur donne une charge globale négative : elles migrent vers la borne + et se séparent surtout selon leur taille (les petites en premier)."
+    },
+    {
+      "id": "bc-ch4-fc-002",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 3,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Pourquoi le SDS dénature-t-il les protéines ?",
+      "back": "Il se fixe sur la chaîne par interactions ioniques et effet hydrophobe. Les répulsions entre ses nombreuses têtes polaires entraînent le déroulement du polypeptide."
+    },
+    {
+      "id": "bc-ch4-fc-003",
+      "chapter": "ch4",
+      "section": "ch4.4",
+      "difficulty": 2,
+      "tags": [
+        "électrophorèse 2D",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Électrophorèse 2D",
+      "back": "Combinaison de deux séparations : 1re dimension selon le pH isoélectrique (IEF), 2e dimension selon la masse moléculaire apparente (SDS-PAGE), avec un champ perpendiculaire au premier."
+    },
+    {
+      "id": "bc-ch4-fc-004",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 1,
+      "tags": [
+        "pH isoélectrique",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "pH isoélectrique",
+      "back": "pH auquel la charge globale d'une protéine est neutre. Elle n'est alors plus attirée par les bornes et ne migre plus."
+    },
+    {
+      "id": "bc-ch4-fc-005",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 2,
+      "tags": [
+        "focalisation isoélectrique",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Focalisation isoélectrique",
+      "back": "Électrophorèse dans un gradient de pH : chaque protéine migre jusqu'à son pH isoélectrique, puis s'arrête. Sépare selon la charge (abréviation : IEF)."
+    },
+    {
+      "id": "bc-ch4-fc-006",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 3,
+      "tags": [
+        "focalisation isoélectrique",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Pourquoi ajoute-t-on de l'urée et un détergent zwitterionique en IEF ?",
+      "back": "Pour maintenir les protéines solubles même à leur pH isoélectrique."
+    },
+    {
+      "id": "bc-ch4-fc-007",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Chromatographie échangeuse d'ions",
+      "back": "Colonne de résine chargée + ou -. Selon leur charge (qui dépend du pH), les protéines sont retenues ou éluées rapidement. Élution par un gradient de NaCl."
+    },
+    {
+      "id": "bc-ch4-fc-008",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Chromatographie d'exclusion de taille",
+      "back": "Colonne de billes à micropores : les petites protéines entrent dans les pores et sortent plus tard, les grosses sortent directement."
+    },
+    {
+      "id": "bc-ch4-fc-009",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Chromatographie en phase inverse",
+      "back": "Séparation selon l'hydrophobicité : la partie hydrophobe interagit avec la phase stationnaire. Pour de petites protéines ; rapide, mais la protéine ne sort pas sous sa forme native."
+    },
+    {
+      "id": "bc-ch4-fc-010",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Chromatographie d'affinité",
+      "back": "Séparation grâce à l'interaction avec un ligand (ion, molécule ou autre protéine) fixé sur la résine."
+    },
+    {
+      "id": "bc-ch6-fc-001",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Graphe 1/V en fonction de 1/[S] : où la droite coupe-t-elle l'axe X ?",
+      "back": "En -1/Km."
+    },
+    {
+      "id": "bc-ch6-fc-002",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Graphe 1/V en fonction de 1/[S] : où la droite coupe-t-elle l'axe Y ?",
+      "back": "En 1/Vmax."
+    },
+    {
+      "id": "bc-ch6-fc-003",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Graphe 1/V en fonction de 1/[S] : que vaut le coefficient angulaire (pente) ?",
+      "back": "Km/Vmax."
+    },
+    {
+      "id": "bc-ch6-fc-004",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 3,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Équation de Michaelis-Menten : comment l'écrire ?",
+      "back": "V = Vmax·[S] / (Km + [S]). Le document pose la question sans écrire la réponse : l'équation est retrouvée ici à partir de la droite qu'il donne, 1/V = (Km/Vmax)·(1/[S]) + 1/Vmax."
+    },
+    {
+      "id": "bc-ch7-fc-001",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 2,
+      "tags": [
+        "protéasome",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Protéasome",
+      "back": "Complexe en forme de cylindre, avec une entrée, une sortie et des chambres à activité protéase. Il coupe en peptides les protéines marquées par l'ubiquitine."
+    },
+    {
+      "id": "bc-ch7-fc-002",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 2,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Ubiquitine",
+      "back": "Petite molécule fixée en chaîne sur une protéine pour la marquer, afin qu'elle soit reconnue et dégradée par le protéasome."
+    },
+    {
+      "id": "bc-ch7-fc-003",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Rôles respectifs de E1, E2 et de l'ubiquitine ligase",
+      "back": "E1 active l'ubiquitine, E2 la conjugue, l'ubiquitine ligase la lie à une lysine de la protéine à dégrader. (Le document parle d'un lien « éther » avec E1 : il s'agit d'un lien thioester.)"
+    },
+    {
+      "id": "bc-ch7-fc-004",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "peptide signal",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Peptide signal",
+      "back": "Courte séquence N-terminale hydrophobe, entourée de quelques résidus hydrophiles, qui indique que la protéine doit être sécrétée ou membranaire."
+    },
+    {
+      "id": "bc-ch7-fc-005",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "SRP",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "SRP",
+      "back": "Structure qui se lie au peptide signal à la sortie du ribosome, stoppe la traduction, puis reconnaît son récepteur à la surface du RE et place le ribosome face au translocon."
+    },
+    {
+      "id": "bc-ch7-fc-006",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "signal peptidase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Signal peptidase",
+      "back": "Enzyme qui clive le peptide signal dans le lumen du RE."
+    },
+    {
+      "id": "bc-ch7-fc-007",
+      "chapter": "ch7",
+      "section": "ch7.2",
+      "difficulty": 2,
+      "tags": [
+        "Anfinsen",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Selon Anfinsen, qu'est-ce qui détermine la structure tertiaire native ?",
+      "back": "La séquence en acides aminés (structure primaire), dans un environnement donné."
+    },
+    {
+      "id": "bc-ch7-fc-008",
+      "chapter": "ch7",
+      "section": "ch7.3",
+      "difficulty": 2,
+      "tags": [
+        "chaperons",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Protéine chaperon",
+      "back": "Protéine qui assiste le reploiement d'autres protéines, en agissant avec la chaîne polypeptidique en cours de formation."
+    },
+    {
+      "id": "bc-ch7-fc-009",
+      "chapter": "ch7",
+      "section": "ch7.3",
+      "difficulty": 3,
+      "tags": [
+        "chaperons",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Hsp70 vs Hsp60",
+      "back": "Hsp70 se fixe à la chaîne naissante (régions hydrophobes) et bloque provisoirement son reploiement. Hsp60 (ex. GroEL) reçoit ensuite la chaîne et l'aide à prendre sa conformation native."
+    },
+    {
+      "id": "bc-ch7-fc-010",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "translocon"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "type": "flashcard",
+      "front": "Translocon",
+      "back": "Structure du RE en face de laquelle la SRP place le ribosome, et par laquelle passe la chaîne polypeptidique."
+    },
+    {
+      "id": "bc-ch7-fc-011",
+      "chapter": "ch7",
+      "section": "ch7.2",
+      "difficulty": 2,
+      "tags": [
+        "crowding"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "type": "flashcard",
+      "front": "Crowding",
+      "back": "Encombrement macromoléculaire de la cellule, cité parmi les éléments qui interviennent dans le reploiement."
+    },
+    {
+      "id": "bc-ch8-fc-001",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 1,
+      "tags": [
+        "globulaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Protéine globulaire",
+      "back": "Protéine sphérique et dense, à cœur hydrophobe et surface hydrophile, riche en tournants."
+    },
+    {
+      "id": "bc-ch8-fc-002",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 1,
+      "tags": [
+        "fibreuse",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Protéine fibreuse",
+      "back": "Protéine allongée, riche en hélices. Exemples : collagène, myosine, tropomyosine, kératine."
+    },
+    {
+      "id": "bc-ch8-fc-003",
+      "chapter": "ch8",
+      "section": "ch8.3",
+      "difficulty": 2,
+      "tags": [
+        "membranaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Protéine extrinsèque",
+      "back": "Protéine associée à la membrane sans être dedans : liée par interaction électrostatique ou rattachée à une autre protéine."
+    },
+    {
+      "id": "bc-ch8-fc-004",
+      "chapter": "ch8",
+      "section": "ch8.3",
+      "difficulty": 2,
+      "tags": [
+        "membranaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Protéine intrinsèque",
+      "back": "Protéine dont un segment plonge dans la bicouche."
+    },
+    {
+      "id": "bc-ch8-fc-005",
+      "chapter": "ch8",
+      "section": "ch8.2",
+      "difficulty": 2,
+      "tags": [
+        "collagène"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "flashcard",
+      "front": "Collagène",
+      "back": "Protéine fibreuse faite de 3 chaînes polypeptidiques enroulées les unes autour des autres, riche en Gly et en Pro."
+    },
+    {
+      "id": "bc-ch8-fc-006",
+      "chapter": "ch8",
+      "section": "ch8.2",
+      "difficulty": 3,
+      "tags": [
+        "collagène",
+        "vitamine C"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "flashcard",
+      "front": "Quelle modification de la proline et de la lysine est essentielle au collagène ?",
+      "back": "Leur hydroxylation en hydroxyproline et hydroxylysine. Elle dépend de la vitamine C. (Le document appelle la vitamine C une « enzyme » qui « hydrolyse » : en réalité une enzyme hydroxyle, et la vitamine C est son cofacteur.)"
+    },
+    {
+      "id": "bc-ch9-fc-001",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 2,
+      "tags": [
+        "phosphorylation",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Phosphorylation",
+      "back": "Ajout d'un groupe phosphoryle sur la chaîne latérale d'un acide aminé, classiquement Tyr, Ser ou Thr."
+    },
+    {
+      "id": "bc-ch9-fc-002",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 2,
+      "tags": [
+        "glycosylation",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Glycosylation",
+      "back": "Ajout de sucres sur la chaîne latérale d'un acide aminé : sur Asn (N-glycosylation) ou sur Ser et Thr (O-glycosylation). Donne une glycoprotéine."
+    },
+    {
+      "id": "bc-ch9-fc-003",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 2,
+      "tags": [
+        "N-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Motif de séquence de la N-glycosylation",
+      "back": "Asn-X-Ser ou Asn-X-Thr (X = n'importe quel acide aminé). Le sucre se fixe sur l'asparagine."
+    },
+    {
+      "id": "bc-ch9-fc-004",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "calnexine",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Calnexine",
+      "back": "Protéine chaperon du RE qui reconnaît le dernier glucose du motif sucré et contrôle le reploiement des glycoprotéines."
+    },
+    {
+      "id": "bc-ch9-fc-005",
+      "chapter": "ch9",
+      "section": "ch9.3",
+      "difficulty": 2,
+      "tags": [
+        "O-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Acides aminés de la O-glycosylation",
+      "back": "Sérine, thréonine, hydroxyproline et hydroxylysine : le sucre se fixe sur leur groupement hydroxyle."
+    },
+    {
+      "id": "bc-ch9-fc-006",
+      "chapter": "ch9",
+      "section": "ch9.4",
+      "difficulty": 2,
+      "tags": [
+        "PDI",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "PDI",
+      "back": "Enzyme (disulfide isomérase) qui catalyse la formation des ponts disulfures par échange d'électrons et de protons (réaction redox)."
+    },
+    {
+      "id": "bc-ch9-fc-007",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "dolichol"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "type": "flashcard",
+      "front": "Dolichol",
+      "back": "Lipide de la membrane du RE portant 2 phosphates et le motif sucré, qu'il donne à la protéine lors de la N-glycosylation."
+    },
+    {
+      "id": "bc-ch9-fc-008",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "OST"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "flashcard",
+      "front": "OST",
+      "back": "Enzyme qui transfère le motif sucré du dolichol sur l'asparagine de la protéine."
+    },
+    {
+      "id": "bc-ch9-fc-009",
+      "chapter": "ch9",
+      "section": "ch9.5",
+      "difficulty": 2,
+      "tags": [
+        "clivage"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "flashcard",
+      "front": "Clivage protéolytique ciblé",
+      "back": "Coupure d'un ou plusieurs liens peptidiques par des protéases spécifiques. Génère des fragments actifs à partir d'un précurseur, par exemple pour activer la protéine à un endroit précis."
+    },
+    {
+      "id": "bc-ch9-fc-010",
+      "chapter": "ch9",
+      "section": "ch9.5",
+      "difficulty": 3,
+      "tags": [
+        "ancre GPI"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "flashcard",
+      "front": "Ancre GPI",
+      "back": "Ancre lipidique faite d'un oligosaccharide, de 2 chaînes d'acide gras hydrophobes et d'une éthanolamine. Elle fixe de façon covalente certaines protéines à la membrane."
+    },
+    {
+      "id": "bc-ch10-fc-001",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 2,
+      "tags": [
+        "tirette à leucine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Tirette à leucine",
+      "back": "Motif de liaison à l'ADN fait de 2 hélices alpha associées par effet hydrophobe grâce à une leucine tous les 7 résidus, puis écartées avec des faces basiques qui touchent l'ADN. Ex. : CREB."
+    },
+    {
+      "id": "bc-ch10-fc-002",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 2,
+      "tags": [
+        "doigt de zinc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Doigt de zinc",
+      "back": "Motif fait d'une hélice et de 2 feuillets antiparallèles, replié autour d'un ion Zn2+ lié à 2 Cys et 2 His (ou à 4 Cys). Il s'insère dans le grand sillon de l'ADN."
+    },
+    {
+      "id": "bc-ch11-fc-001",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 2,
+      "tags": [
+        "GPCR",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "GPCR",
+      "back": "Récepteur membranaire à 7 hélices transmembranaires, couplé sur sa face cytoplasmique à une protéine G."
+    },
+    {
+      "id": "bc-ch11-fc-002",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 2,
+      "tags": [
+        "protéine G",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Protéine G",
+      "back": "Protéine à 3 sous-unités (α, β, γ), premier relais du signal d'un GPCR. Elle porte un GDP au repos et un GTP quand elle est activée."
+    },
+    {
+      "id": "bc-ch11-fc-003",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "AMPc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "AMPc",
+      "back": "Messager secondaire intracellulaire produit à partir d'ATP par l'adénylcyclase. Il active notamment des kinases."
+    },
+    {
+      "id": "bc-ch11-fc-004",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "adénylcyclase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Adénylcyclase",
+      "back": "Enzyme effectrice de la face interne de la membrane plasmique, activée par Gα. Elle forme l'AMPc à partir d'ATP."
+    },
+    {
+      "id": "bc-ch11-fc-005",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "messager secondaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Messager secondaire",
+      "back": "Ion ou petite molécule produit rapidement et en grande quantité par une protéine effectrice, et qui relaie le signal dans la cellule."
+    },
+    {
+      "id": "bc-ch11-fc-006",
+      "chapter": "ch11",
+      "section": "ch11.3",
+      "difficulty": 2,
+      "tags": [
+        "effecteur"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "type": "flashcard",
+      "front": "Effecteur",
+      "back": "Enzyme couplée au récepteur, qui catalyse la formation de messagers secondaires. Elle n'est activée que si une hormone se fixe au récepteur."
+    },
+    {
+      "id": "bc-ch12-fc-001",
+      "chapter": "ch12",
+      "section": "ch12.1",
+      "difficulty": 2,
+      "tags": [
+        "phosphoglucose isomérase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Phosphoglucose isomérase",
+      "back": "Enzyme de la glycolyse qui transforme le glucose 6-phosphate en fructose 6-phosphate."
+    },
+    {
+      "id": "bc-ch12-fc-002",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "citrate synthase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Citrate synthase",
+      "back": "Enzyme de la matrice mitochondriale : acétyl-CoA + oxaloacétate donnent du citrate. C'est la 1re réaction du cycle de Krebs."
+    },
+    {
+      "id": "bc-ch12-fc-003",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "malonyl-CoA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Malonyl-CoA",
+      "back": "Molécule en laquelle une partie de l'acétyl-CoA est transformée pour la synthèse des acides gras."
+    },
+    {
+      "id": "bc-ch12-fc-004",
+      "chapter": "ch12",
+      "section": "ch12.3",
+      "difficulty": 2,
+      "tags": [
+        "PKA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "PKA",
+      "back": "Kinase activée par l'AMPc. Elle phosphoryle des protéines en utilisant l'ATP comme donneur de phosphate."
+    },
+    {
+      "id": "bc-ch12-fc-005",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 2,
+      "tags": [
+        "pyruvate déshydrogénase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Pyruvate déshydrogénase",
+      "back": "Enzyme de la matrice mitochondriale qui transforme le pyruvate en acétyl-CoA et alimente le cycle de Krebs."
+    },
+    {
+      "id": "bc-ch12-fc-006",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 2,
+      "tags": [
+        "pyruvate carboxylase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Pyruvate carboxylase",
+      "back": "Enzyme mitochondriale : pyruvate + bicarbonate donnent de l'oxaloacétate. 1re étape de la néoglucogenèse à partir du pyruvate."
+    },
+    {
+      "id": "bc-ch12-fc-007",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 2,
+      "tags": [
+        "lactate déshydrogénase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Lactate déshydrogénase",
+      "back": "Enzyme qui transforme le pyruvate en lactate dans un tissu privé d'oxygène."
+    },
+    {
+      "id": "bc-ch12-fc-008",
+      "chapter": "ch12",
+      "section": "ch12.5",
+      "difficulty": 2,
+      "tags": [
+        "allostérie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Régulateur allostérique",
+      "back": "Molécule qui se lie à un domaine régulateur de l'enzyme (différent du site catalytique), modifie sa conformation et donc son activité."
+    },
+    {
+      "id": "bc-ch12-fc-009",
+      "chapter": "ch12",
+      "section": "ch12.6",
+      "difficulty": 3,
+      "tags": [
+        "structures",
+        "dessin",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Quelles molécules faut-il savoir dessiner pour l'examen ?",
+      "back": "Pyruvate, DHAP, 3-GAP, 6-phosphoglucono-lactone, 6-phosphogluconate, G6P, F6P, F1,6BP, glucose, glycogène, acétyl-CoA, cétoglutarate, succinyl-CoA, succinate, fumarate, lactate, oxaloacétate et les corps cétoniques. Les structures ne sont pas dans le document : entraîne-toi avec ton cours."
+    },
+    {
+      "id": "bc-ch12-fc-010",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "bêta-oxydation"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "type": "flashcard",
+      "front": "Bêta-oxydation",
+      "back": "Dégradation des acides gras en acétyl-CoA dans les mitochondries."
+    },
+    {
+      "id": "bc-ch13-fc-001",
+      "chapter": "ch13",
+      "section": "ch13.1",
+      "difficulty": 2,
+      "tags": [
+        "hexokinase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Hexokinase",
+      "back": "Enzyme de la glycolyse, inhibée de manière allostérique par son produit, le glucose 6-phosphate."
+    },
+    {
+      "id": "bc-ch13-fc-002",
+      "chapter": "ch13",
+      "section": "ch13.1",
+      "difficulty": 2,
+      "tags": [
+        "PFK",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Phosphofructokinase (PFK)",
+      "back": "Enzyme de la glycolyse, inhibée par l'ATP et activée par le fructose 2,6-bisphosphate (régulation allostérique)."
+    },
+    {
+      "id": "bc-ch13-fc-003",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 2,
+      "tags": [
+        "complexe I",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Complexe I",
+      "back": "1er complexe de la chaîne de transport des électrons : il oxyde le NADH et expulse 4 H+ en transférant les électrons au coenzyme Q."
+    },
+    {
+      "id": "bc-ch13-fc-004",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 2,
+      "tags": [
+        "complexe II",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Complexe II",
+      "back": "Complexe qui reçoit les électrons du FADH2 et les donne au coenzyme Q, sans pomper de protons."
+    },
+    {
+      "id": "bc-ch13-fc-005",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 2,
+      "tags": [
+        "ATP synthase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "ATP synthase",
+      "back": "Enzyme mitochondriale qui produit l'ATP, actionnée par le retour des H+ dans la matrice."
+    },
+    {
+      "id": "bc-ch13-fc-006",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "cétoglutarate déshydrogénase"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "type": "flashcard",
+      "front": "Cétoglutarate déshydrogénase",
+      "back": "Enzyme du cycle de Krebs : cétoglutarate en succinyl-CoA, avec production de NADH."
+    },
+    {
+      "id": "bc-ch13-fc-007",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "succinate déshydrogénase"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "type": "flashcard",
+      "front": "Succinate déshydrogénase",
+      "back": "Enzyme du cycle de Krebs : succinate en fumarate, avec production de FADH2."
+    },
+    {
+      "id": "bc-ch14-fc-001",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 3,
+      "tags": [
+        "cascade",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Cascade PKA vers glycogène : quel est l'ordre des enzymes ?",
+      "back": "PKA, puis phosphorylase kinase, puis glycogène phosphorylase, qui dégrade le glycogène en glucose 1-phosphate."
+    },
+    {
+      "id": "bc-ch14-fc-002",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 2,
+      "tags": [
+        "glycogène phosphorylase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Glycogène phosphorylase",
+      "back": "Enzyme qui dégrade le glycogène en glucose 1-phosphate. Activée par la phosphorylase kinase."
+    },
+    {
+      "id": "bc-ch14-fc-003",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 2,
+      "tags": [
+        "phosphorylase kinase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Phosphorylase kinase",
+      "back": "Enzyme activée par la PKA, qui phosphoryle et active la glycogène phosphorylase."
+    },
+    {
+      "id": "bc-ch15-fc-001",
+      "chapter": "ch15",
+      "section": "ch15.1",
+      "difficulty": 1,
+      "tags": [
+        "glucagon",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Glucagon",
+      "back": "Hormone polypeptidique produite par le pancréas en cas d'hypoglycémie (jeûne). Elle relève la concentration sanguine de glucose."
+    },
+    {
+      "id": "bc-ch15-fc-002",
+      "chapter": "ch15",
+      "section": "ch15.2",
+      "difficulty": 1,
+      "tags": [
+        "néoglucogenèse",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Néoglucogenèse",
+      "back": "Synthèse de glucose à partir de précurseurs plus petits comme le pyruvate, surtout dans le foie en condition de jeûne."
+    },
+    {
+      "id": "bc-ch15-fc-003",
+      "chapter": "ch15",
+      "section": "ch15.3",
+      "difficulty": 2,
+      "tags": [
+        "corps cétoniques",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Corps cétoniques",
+      "back": "Molécules (acétoacétate, hydroxybutyrate) produites par le foie à partir d'acétyl-CoA en jeûne, utilisées par des organes comme le cerveau pour faire de l'ATP."
+    },
+    {
+      "id": "bc-ch15-fc-004",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 3,
+      "tags": [
+        "PEP carboxykinase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "PEP carboxykinase",
+      "back": "Enzyme de la néoglucogenèse qui transforme l'oxaloacétate en phosphoénolpyruvate."
+    },
+    {
+      "id": "bc-ch15-fc-005",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 3,
+      "tags": [
+        "malate déshydrogénase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Malate déshydrogénase",
+      "back": "Enzyme du cycle de Krebs qui oxyde le malate en oxaloacétate."
+    },
+    {
+      "id": "bc-ch15-fc-006",
+      "chapter": "ch15",
+      "section": "ch15.1",
+      "difficulty": 2,
+      "tags": [
+        "lipolyse"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "type": "flashcard",
+      "front": "Lipolyse",
+      "back": "Hydrolyse des triglycérides par des lipases, qui libère des acides gras et du glycérol."
+    },
+    {
+      "id": "bc-ch16-fc-001",
+      "chapter": "ch16",
+      "section": "ch16.1",
+      "difficulty": 2,
+      "tags": [
+        "pentoses phosphates",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Voie des pentoses phosphates",
+      "back": "Voie qui part du glucose 6-phosphate et produit du NADPH et du ribose 5-phosphate."
+    },
+    {
+      "id": "bc-ch16-fc-002",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 2,
+      "tags": [
+        "NADPH",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "NADPH",
+      "back": "Cofacteur réducteur produit surtout par la voie des pentoses phosphates. Sert à la synthèse des acides gras et à la régénération du glutathion réduit."
+    },
+    {
+      "id": "bc-ch16-fc-003",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 3,
+      "tags": [
+        "G6P déshydrogénase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "G6P déshydrogénase",
+      "back": "Enzyme de la voie des pentoses phosphates : glucose 6-phosphate en 6-phosphoglucono-δ-lactone, avec production de NADPH."
+    },
+    {
+      "id": "bc-ch16-fc-004",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 3,
+      "tags": [
+        "glutathion réductase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "flashcard",
+      "front": "Glutathion réductase",
+      "back": "Enzyme qui régénère le glutathion réduit (GSH) à partir du glutathion oxydé (GSSG), en utilisant le NADPH."
+    },
+    {
+      "id": "bc-ch16-fc-005",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 1,
+      "tags": [
+        "ROS"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "type": "flashcard",
+      "front": "ROS",
+      "back": "Espèces réactives de l'oxygène, toxiques car elles endommagent l'ADN, les protéines et les membranes."
+    },
+    {
+      "id": "bc-ch16-fc-006",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 2,
+      "tags": [
+        "glutathion"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "type": "flashcard",
+      "front": "Glutathion",
+      "back": "Tripeptide très important pour réduire les ROS en eau. GSH = forme réduite, GSSG = forme oxydée."
+    },
+    {
+      "id": "bc-ch17-fc-001",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 1,
+      "tags": [
+        "triglycérides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Triglycérides",
+      "back": "Lipides (triacylglycérols) qui forment la réserve énergétique la plus importante chez les animaux. Leur dégradation donne du glycérol et des acides gras."
+    },
+    {
+      "id": "bc-ch17-fc-002",
+      "chapter": "ch17",
+      "section": "ch17.2",
+      "difficulty": 2,
+      "tags": [
+        "phospholipides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "flashcard",
+      "front": "Phospholipide",
+      "back": "Lipide fait d'un glycérol lié à un phosphate (partie invariante), d'acides gras et d'un groupement variable. Compose les membranes cellulaires."
+    }
+  ]
+}

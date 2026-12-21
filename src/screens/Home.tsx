@@ -147,7 +147,7 @@ export default function Home({ profile, onStart }: { profile: Profile; onStart: 
             ⭐ Priorité examen {exam ? '(activé)' : ''}
           </button>
           <span className="muted small" style={{ alignSelf: 'center' }}>
-            {prioCount} questions tirées des annales et des questions fréquentes
+            {prioCount} {subject.priority.note}
           </span>
         </div>
       )}

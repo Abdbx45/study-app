@@ -1,0 +1,394 @@
+{
+  "subject": {
+    "id": "biochimie",
+    "title": "Biochimie",
+    "priority": {
+      "note": "questions les plus susceptibles de tomber, d'après le document « Potentiel question de Biochimie »",
+      "labels": {
+        "3": "priorité haute",
+        "2": "question probable"
+      }
+    }
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "number": 1,
+      "title": "Structure des protéines (ch. 1 à 3 du cours)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch1.1",
+          "title": "Niveaux structuraux"
+        },
+        {
+          "id": "ch1.2",
+          "title": "Interactions qui stabilisent la structure tertiaire"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "1"
+        }
+      ]
+    },
+    {
+      "id": "ch4",
+      "number": 4,
+      "title": "Méthodes d'analyse des protéines",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch4.1",
+          "title": "Électrophorèse : vue d'ensemble"
+        },
+        {
+          "id": "ch4.2",
+          "title": "Focalisation isoélectrique (IEF)"
+        },
+        {
+          "id": "ch4.3",
+          "title": "SDS-PAGE"
+        },
+        {
+          "id": "ch4.4",
+          "title": "Électrophorèse 2D"
+        },
+        {
+          "id": "ch4.5",
+          "title": "Chromatographies"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "1-3"
+        }
+      ]
+    },
+    {
+      "id": "ch5",
+      "number": 5,
+      "title": "Protéines membranaires",
+      "status": "planned",
+      "sections": []
+    },
+    {
+      "id": "ch6",
+      "number": 6,
+      "title": "Protéines enzymatiques (Michaelis-Menten)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch6.1",
+          "title": "Michaelis-Menten et graphe en double inverse"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "3"
+        }
+      ]
+    },
+    {
+      "id": "ch7",
+      "number": 7,
+      "title": "Reploiement des protéines",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch7.1",
+          "title": "Peptide signal"
+        },
+        {
+          "id": "ch7.2",
+          "title": "Principe d'Anfinsen et forces du reploiement"
+        },
+        {
+          "id": "ch7.3",
+          "title": "Chaperons"
+        },
+        {
+          "id": "ch7.4",
+          "title": "Dégradation des protéines mal reployées"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "3-5"
+        }
+      ]
+    },
+    {
+      "id": "ch8",
+      "number": 8,
+      "title": "Synthèse et classes de protéines",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch8.1",
+          "title": "Protéines globulaires et fibreuses"
+        },
+        {
+          "id": "ch8.2",
+          "title": "Collagène"
+        },
+        {
+          "id": "ch8.3",
+          "title": "Protéines membranaires : extrinsèques et intrinsèques"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "5"
+        }
+      ]
+    },
+    {
+      "id": "ch9",
+      "number": 9,
+      "title": "Modifications post-traductionnelles",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch9.1",
+          "title": "Vue d'ensemble"
+        },
+        {
+          "id": "ch9.2",
+          "title": "N-glycosylation"
+        },
+        {
+          "id": "ch9.3",
+          "title": "O-glycosylation"
+        },
+        {
+          "id": "ch9.4",
+          "title": "Ponts disulfure et PDI"
+        },
+        {
+          "id": "ch9.5",
+          "title": "Clivage protéolytique et ancre lipidique"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "5-7"
+        }
+      ]
+    },
+    {
+      "id": "ch10",
+      "number": 10,
+      "title": "Interaction ligand-protéine (doigts de zinc, tirettes à leucine)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch10.1",
+          "title": "Tirettes à leucine"
+        },
+        {
+          "id": "ch10.2",
+          "title": "Doigts de zinc"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "7-9"
+        }
+      ]
+    },
+    {
+      "id": "ch11",
+      "number": 11,
+      "title": "Signalisation (GPCR, AMPc)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch11.1",
+          "title": "GPCR et protéine G"
+        },
+        {
+          "id": "ch11.2",
+          "title": "Voie de l'AMP cyclique"
+        },
+        {
+          "id": "ch11.3",
+          "title": "Récepteurs membranaires (7TM)"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "8-9"
+        }
+      ]
+    },
+    {
+      "id": "ch12",
+      "number": 12,
+      "title": "Métabolisme : intermédiaires clés (G-6P, acétyl-CoA, pyruvate, PKA)",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch12.1",
+          "title": "Devenirs du glucose 6-phosphate"
+        },
+        {
+          "id": "ch12.2",
+          "title": "Acétyl-CoA"
+        },
+        {
+          "id": "ch12.3",
+          "title": "Protéine kinase A (PKA)"
+        },
+        {
+          "id": "ch12.4",
+          "title": "Pyruvate"
+        },
+        {
+          "id": "ch12.5",
+          "title": "Régulation allostérique"
+        },
+        {
+          "id": "ch12.6",
+          "title": "Molécules à savoir dessiner"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "9-11, 17"
+        }
+      ]
+    },
+    {
+      "id": "ch13",
+      "number": 13,
+      "title": "Métabolisme : glycolyse, Krebs, NADH et FADH2",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch13.1",
+          "title": "Régulation de la glycolyse"
+        },
+        {
+          "id": "ch13.2",
+          "title": "Entrée de l'acétyl-CoA dans le cycle de Krebs"
+        },
+        {
+          "id": "ch13.3",
+          "title": "NADH, FADH2 et production d'ATP"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "11-13"
+        }
+      ]
+    },
+    {
+      "id": "ch14",
+      "number": 14,
+      "title": "Métabolisme : dégradation du glycogène",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch14.1",
+          "title": "PKA et cascade de dégradation du glycogène"
+        },
+        {
+          "id": "ch14.2",
+          "title": "Glucagon et adrénaline"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "13"
+        }
+      ]
+    },
+    {
+      "id": "ch15",
+      "number": 15,
+      "title": "Métabolisme : néoglucogenèse et corps cétoniques",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch15.1",
+          "title": "Glucagon"
+        },
+        {
+          "id": "ch15.2",
+          "title": "Néoglucogenèse"
+        },
+        {
+          "id": "ch15.3",
+          "title": "Corps cétoniques"
+        },
+        {
+          "id": "ch15.4",
+          "title": "Oxaloacétate"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "13-15"
+        }
+      ]
+    },
+    {
+      "id": "ch16",
+      "number": 16,
+      "title": "Métabolisme : voie des pentoses phosphates",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch16.1",
+          "title": "Précurseur et produits"
+        },
+        {
+          "id": "ch16.2",
+          "title": "NADPH et protection contre les ROS"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "15-16"
+        }
+      ]
+    },
+    {
+      "id": "ch17",
+      "number": 17,
+      "title": "Métabolisme : lipides et acides gras",
+      "status": "available",
+      "sections": [
+        {
+          "id": "ch17.1",
+          "title": "Triglycérides et production d'énergie"
+        },
+        {
+          "id": "ch17.2",
+          "title": "Phospholipides"
+        }
+      ],
+      "sources": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "pages": "16-17"
+        }
+      ]
+    }
+  ]
+}
