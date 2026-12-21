@@ -9,6 +9,8 @@ interface BaseItem {
   chapter: string;
   section?: string;
   difficulty: number; // 1..5
+  /** Probabilité de tomber à l'examen d'après les annales : 3 très fréquent, 2 fréquent, 1 tombé une fois. */
+  priority?: number;
   tags: string[];
   source: SourceRef[];
   explanation: string;

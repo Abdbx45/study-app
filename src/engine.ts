@@ -16,6 +16,13 @@ export interface SessionFilter {
   subject: string;
   chapters: string[]; // [] = tous les chapitres
   mode: Mode;
+  /** Seulement les questions marquées prioritaires (déjà tombées / fréquentes aux examens). */
+  exam?: boolean;
+}
+
+/** Une question fait-elle partie de la sélection (chapitres, mode, priorité examen) ? */
+export function inSelection(i: Item, f: SessionFilter) {
+  return (f.chapters.length === 0 || f.chapters.includes(i.chapter)) && MODE_TYPES[f.mode].includes(i.type) && (!f.exam || (i.priority ?? 0) > 0);
 }
 
 export async function loadCards(subject: string): Promise<Map<string, CardState>> {

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ITEMS_BY_ID, SUBJECTS, chapterTitle } from '../content';
 import { db, getProfile, type CardState } from '../db';
-import { finishSession, loadCards, MODE_TYPES, pickNext, recordAnswer, type AnswerResult, type SessionFilter } from '../engine';
+import { finishSession, inSelection, loadCards, pickNext, recordAnswer, type AnswerResult, type SessionFilter } from '../engine';
 import { BADGES, comboMultiplier, newAdaptive, targetDifficulty, type ChestReward } from '../game';
 import QuestionView from '../components/QuestionView';
 import { requestSync } from '../leaderboard';
@@ -18,7 +18,7 @@ interface Props {
 export default function Session({ filter, onExit, toast }: Props) {
   const subject = SUBJECTS.find((s) => s.id === filter.subject)!;
   const pool = useMemo(
-    () => subject.items.filter((i) => (filter.chapters.length === 0 || filter.chapters.includes(i.chapter)) && MODE_TYPES[filter.mode].includes(i.type)),
+    () => subject.items.filter((i) => inSelection(i, filter)),
     [subject, filter]
   );
 
@@ -165,6 +165,11 @@ export default function Session({ filter, onExit, toast }: Props) {
       <div className="qmeta">
         <span className="pill">{TYPE_LABELS[item.type]}</span>
         <span className="pill">{'●'.repeat(item.difficulty)}{'○'.repeat(5 - item.difficulty)}</span>
+        {item.priority ? (
+          <span className="pill" title="Question fréquente aux examens (annales)">
+            {item.priority >= 3 ? '⭐ très fréquent' : item.priority === 2 ? '⭐ fréquent' : '⭐ déjà tombé'}
+          </span>
+        ) : null}
         <span className="pill" style={{ fontWeight: 400 }}>{chapterTitle(subject, item.chapter)}</span>
       </div>
 
@@ -233,5 +238,9 @@ function explanationOf(item: Item): string {
 
 function shortFile(f: string) {
   if (/syllabus/i.test(f)) return 'Syllabus';
+  const ch = f.match(/^Biomol_chapitre\s*(\d+)/i);
+  if (ch) return `Biomol chap. ${ch[1]}`;
+  if (/questions\s+frequentes/i.test(f)) return 'Questions fréquentes';
+  if (/annales/i.test(f)) return 'Annales';
   return f.replace(/\.pdf$/i, '').replace(/\s*_\s*/g, ' : ').trim();
 }
