@@ -166,8 +166,8 @@ export default function Session({ filter, onExit, toast }: Props) {
         <span className="pill">{TYPE_LABELS[item.type]}</span>
         <span className="pill">{'●'.repeat(item.difficulty)}{'○'.repeat(5 - item.difficulty)}</span>
         {item.priority ? (
-          <span className="pill" title="Question fréquente aux examens (annales)">
-            {item.priority >= 3 ? '⭐ très fréquent' : item.priority === 2 ? '⭐ fréquent' : '⭐ déjà tombé'}
+          <span className="pill" title={`Priorité examen : ${subject.priority.note}`}>
+            ⭐ {subject.priority.labels[item.priority] ?? 'priorité examen'}
           </span>
         ) : null}
         <span className="pill" style={{ fontWeight: 400 }}>{chapterTitle(subject, item.chapter)}</span>

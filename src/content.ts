@@ -1,8 +1,8 @@
-import type { Chapter, Item, Subject } from './types';
+import type { Chapter, Item, PriorityInfo, Subject } from './types';
 
 /**
  * Charge toutes les matières depuis content/<matiere>/*.json au moment du build.
- * - chapters.json : { subject: {id, title}, chapters: [...] } (optionnel)
+ * - chapters.json : { subject: {id, title, priority?}, chapters: [...] } (optionnel)
  * - tout autre .json : { items: [...] } ou directement un tableau d'items
  * Les fichiers sont intégrés au bundle, donc disponibles hors ligne.
  */
@@ -14,6 +14,12 @@ const files = import.meta.glob('/content/*/*.json', { eager: true, import: 'defa
 const VALID_TYPES = new Set(['flashcard', 'qcm', 'qrm', 'vrai_faux', 'texte_a_trous', 'ouverte']);
 
 type Raw = Record<string, unknown>;
+
+/** Utilisé par les cours dont les priorités viennent des annales (pas de subject.priority). */
+const DEFAULT_PRIORITY: PriorityInfo = {
+  note: 'questions tirées des annales et des questions fréquentes',
+  labels: { 3: 'très fréquent', 2: 'fréquent', 1: 'déjà tombé' }
+};
 
 function normalizeItem(raw: Raw, subject: string): Item | null {
   const type = String(raw.type ?? '');
@@ -91,7 +97,7 @@ function load(): Subject[] {
   const get = (id: string) => {
     let s = bySubject.get(id);
     if (!s) {
-      s = { id, title: prettify(id), chapters: [], items: [] };
+      s = { id, title: prettify(id), priority: DEFAULT_PRIORITY, chapters: [], items: [] };
       bySubject.set(id, s);
     }
     return s;
@@ -106,6 +112,7 @@ function load(): Subject[] {
       const d = data as Raw;
       const meta = d.subject as Raw | undefined;
       if (meta?.title) subject.title = String(meta.title);
+      if (meta?.priority) subject.priority = { ...DEFAULT_PRIORITY, ...(meta.priority as Partial<PriorityInfo>) };
       if (Array.isArray(d.chapters)) subject.chapters = d.chapters as Chapter[];
       continue;
     }

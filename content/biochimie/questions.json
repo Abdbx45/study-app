@@ -1,0 +1,5503 @@
+{
+  "subject": "biochimie",
+  "version": 1,
+  "items": [
+    {
+      "id": "bc-ch1-q-001",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 3,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Donnez et expliquez les niveaux structuraux des protéines.",
+      "explanation": "Structure primaire : succession précise d'un nombre particulier d'acides aminés (répertoire de 20), associés par des liens peptidiques et lue de l'extrémité N-terminale à l'extrémité C-terminale. Structure secondaire : reploiement local de la chaîne principale en hélice (alpha, 3-10 ou pi), feuillet bêta ou tournant. Structure tertiaire : reploiement global de la chaîne dans l'espace, grâce aux interactions entre les chaînes latérales (effet hydrophobe, ponts salins, ponts hydrogène, liaisons covalentes ou non covalentes). Structure quaternaire : agencement spatial des différentes chaînes déjà en structure tertiaire, par exemple l'hémoglobine (4 sous-unités).",
+      "model_answer": "Structure primaire : succession précise d'un nombre particulier d'acides aminés (répertoire de 20), associés par des liens peptidiques et lue de l'extrémité N-terminale à l'extrémité C-terminale. Structure secondaire : reploiement local de la chaîne principale en hélice (alpha, 3-10 ou pi), feuillet bêta ou tournant. Structure tertiaire : reploiement global de la chaîne dans l'espace, grâce aux interactions entre les chaînes latérales (effet hydrophobe, ponts salins, ponts hydrogène, liaisons covalentes ou non covalentes). Structure quaternaire : agencement spatial des différentes chaînes déjà en structure tertiaire, par exemple l'hémoglobine (4 sous-unités).",
+      "key_points": [
+        "Primaire : séquence d'acides aminés, liens peptidiques, de N vers C",
+        "Secondaire : reploiement local de la chaîne principale (hélice, feuillet bêta, tournant)",
+        "Tertiaire : reploiement global, interactions entre chaînes latérales",
+        "Quaternaire : agencement de plusieurs chaînes, ex. hémoglobine"
+      ]
+    },
+    {
+      "id": "bc-ch1-q-002",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quel niveau structural décrit le reploiement local de la chaîne principale ?",
+      "explanation": "Hélices, feuillets bêta et tournants forment la structure secondaire. La structure tertiaire décrit le reploiement global.",
+      "choices": [
+        "La structure secondaire",
+        "La structure quaternaire",
+        "La structure tertiaire",
+        "La structure primaire"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch1-q-003",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "niveaux structuraux",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelles parties des acides aminés interagissent pour donner la structure tertiaire ?",
+      "explanation": "La structure tertiaire se fait grâce aux interactions mutuelles des chaînes latérales.",
+      "choices": [
+        "Les extrémités N- et C-terminales",
+        "Les chaînes latérales",
+        "Les atomes de la chaîne principale uniquement",
+        "Les liens peptidiques"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch1-q-004",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "hémoglobine",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "L'hémoglobine sert d'exemple pour quel niveau structural ?",
+      "explanation": "Elle est formée de 4 sous-unités agencées dans l'espace.",
+      "choices": [
+        "Aucun : elle n'a qu'une seule chaîne",
+        "La structure quaternaire",
+        "La structure secondaire",
+        "La structure primaire"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch1-q-005",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 2,
+      "tags": [
+        "structure secondaire"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "qrm",
+      "question": "Quels éléments font partie de la structure secondaire ?",
+      "explanation": "Les hélices (alpha, 3-10, pi), feuillets bêta et tournants sont des reploiements locaux. La séquence est la structure primaire.",
+      "choices": [
+        "Hélice alpha",
+        "Tournant",
+        "Séquence en acides aminés",
+        "Feuillet bêta",
+        "Hélice 3-10"
+      ],
+      "correct": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch1-q-006",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "structure primaire"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Par convention, une séquence protéique se lit de l'extrémité C-terminale à l'extrémité N-terminale.",
+      "explanation": "C'est l'inverse : de N-terminal vers C-terminal.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch1-q-007",
+      "chapter": "ch1",
+      "section": "ch1.1",
+      "difficulty": 1,
+      "tags": [
+        "structure primaire"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "Séquence lue de N-terminal à C-terminal.",
+      "text": "La structure primaire est une succession d'acides aminés, issus d'un répertoire de {{1}}, associés par des liens {{2}}.",
+      "blanks": [
+        {
+          "answers": [
+            "20",
+            "vingt"
+          ]
+        },
+        {
+          "answers": [
+            "peptidiques",
+            "peptidique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch1-q-008",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "En dehors de l'effet hydrophobe, quels sont les 4 types d'interactions qui peuvent stabiliser la structure tertiaire d'une protéine ?",
+      "explanation": "1. Les ponts salins : interactions électrostatiques entre groupements chargés, force de longue portée. 2. Les ponts (liens) hydrogène : entre un groupement donneur (amine, hydroxyle) et un atome accepteur d'azote ou d'oxygène ; énergie relativement faible, qui dépend fortement de la distance. 3. Le pont disulfure (lien covalent). 4. Les liaisons non covalentes de Van der Waals : faibles mais très nombreuses.",
+      "model_answer": "1. Les ponts salins : interactions électrostatiques entre groupements chargés, force de longue portée. 2. Les ponts (liens) hydrogène : entre un groupement donneur (amine, hydroxyle) et un atome accepteur d'azote ou d'oxygène ; énergie relativement faible, qui dépend fortement de la distance. 3. Le pont disulfure (lien covalent). 4. Les liaisons non covalentes de Van der Waals : faibles mais très nombreuses.",
+      "key_points": [
+        "Ponts salins : électrostatiques, longue portée",
+        "Ponts hydrogène : donneur et accepteur, dépendent de la distance",
+        "Pont disulfure : covalent",
+        "Van der Waals : faibles mais très nombreuses"
+      ]
+    },
+    {
+      "id": "bc-ch1-q-009",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Laquelle de ces interactions stabilisant la structure tertiaire est covalente ?",
+      "explanation": "Le pont disulfure est le lien covalent de la liste. Les autres sont non covalentes.",
+      "choices": [
+        "Le pont salin",
+        "Le pont disulfure",
+        "La liaison de Van der Waals",
+        "Le pont hydrogène"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch1-q-010",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle interaction est décrite comme une force électrostatique de longue portée ?",
+      "explanation": "Le pont salin relie des groupements chargés de la protéine.",
+      "choices": [
+        "Le pont hydrogène",
+        "Le pont disulfure",
+        "La liaison de Van der Waals",
+        "Le pont salin"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch1-q-011",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 3,
+      "tags": [
+        "interactions",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "En dehors de l'effet hydrophobe, lesquelles stabilisent la structure tertiaire ?",
+      "explanation": "Les 4 réponses attendues : ponts salins, ponts H, pont disulfure et Van der Waals.",
+      "choices": [
+        "Liens phosphodiesters",
+        "Ponts salins",
+        "Forces de Van der Waals",
+        "Ponts hydrogène",
+        "Ponts disulfure"
+      ],
+      "correct": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch1-q-012",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "L'énergie d'un pont hydrogène dépend fortement de la distance entre les deux acides aminés.",
+      "explanation": "Son énergie est relativement faible et dépend fortement de la distance.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch1-q-013",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "interactions"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Les liaisons de Van der Waals sont peu nombreuses mais très fortes.",
+      "explanation": "C'est l'inverse : elles sont faibles mais très nombreuses.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch1-q-014",
+      "chapter": "ch1",
+      "section": "ch1.2",
+      "difficulty": 2,
+      "tags": [
+        "pont hydrogène"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "qcm",
+      "question": "Dans un pont hydrogène, quels atomes jouent le rôle d'accepteur ?",
+      "explanation": "Donneurs : groupements amine ou hydroxyle. Accepteurs : azote ou oxygène.",
+      "choices": [
+        "Le carbone ou le soufre",
+        "L'azote ou l'oxygène",
+        "Le phosphore ou le carbone",
+        "Le zinc ou le fer"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch4-q-001",
+      "chapter": "ch4",
+      "section": "ch4.1",
+      "difficulty": 4,
+      "tags": [
+        "électrophorèse",
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Expliquez les méthodes d'électrophorèse et de SDS-PAGE.",
+      "explanation": "Focalisation isoélectrique (sans SDS) : chaque protéine porte une charge propre qui dépend du pH. Dans un champ électrique constant, les molécules anioniques (-) migrent vers l'anode (+) et les cationiques (+) vers la cathode (-). Dans un gradient de pH, chaque protéine migre jusqu'à son pH isoélectrique, où sa charge globale est nulle et où elle s'arrête. On ajoute de l'urée et un détergent zwitterionique pour la garder soluble. SDS-PAGE (dénaturante) : le SDS se fixe sur les protéines par interactions ioniques et par effet hydrophobe. Les répulsions entre ses têtes polaires déroulent le polypeptide et lui donnent une charge globale négative. Toutes les protéines migrent vers la borne +, et la séparation dépend surtout de la taille : les petites arrivent les premières. Gel 2D : IEF dans la première dimension, puis SDS-PAGE perpendiculairement dans la deuxième.",
+      "model_answer": "Focalisation isoélectrique (sans SDS) : chaque protéine porte une charge propre qui dépend du pH. Dans un champ électrique constant, les molécules anioniques (-) migrent vers l'anode (+) et les cationiques (+) vers la cathode (-). Dans un gradient de pH, chaque protéine migre jusqu'à son pH isoélectrique, où sa charge globale est nulle et où elle s'arrête. On ajoute de l'urée et un détergent zwitterionique pour la garder soluble. SDS-PAGE (dénaturante) : le SDS se fixe sur les protéines par interactions ioniques et par effet hydrophobe. Les répulsions entre ses têtes polaires déroulent le polypeptide et lui donnent une charge globale négative. Toutes les protéines migrent vers la borne +, et la séparation dépend surtout de la taille : les petites arrivent les premières. Gel 2D : IEF dans la première dimension, puis SDS-PAGE perpendiculairement dans la deuxième.",
+      "key_points": [
+        "IEF : séparation selon la charge, dans un gradient de pH, arrêt au pH isoélectrique",
+        "Anions vers l'anode (+), cations vers la cathode (-)",
+        "SDS : dénature et donne une charge globale négative",
+        "SDS-PAGE : séparation selon la taille, petites protéines plus rapides",
+        "2D : IEF puis SDS-PAGE"
+      ]
+    },
+    {
+      "id": "bc-ch4-q-002",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 2,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "En SDS-PAGE, de quoi dépend surtout la migration des protéines ?",
+      "explanation": "Le SDS donne à toutes une charge globale négative : la charge propre ne joue plus, la taille fait la différence.",
+      "choices": [
+        "De leur charge propre",
+        "De leur pH isoélectrique",
+        "De leur taille",
+        "De leur affinité pour un ligand"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-003",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 2,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelles protéines arrivent les premières dans un SDS-PAGE ?",
+      "explanation": "Les petites protéines migrent plus vite dans le gel.",
+      "choices": [
+        "Les plus grandes",
+        "Celles qui sont à leur pH isoélectrique",
+        "Les plus petites",
+        "Les plus basiques"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-004",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 3,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Quels sont les effets du SDS sur une protéine ?",
+      "explanation": "Les répulsions entre les têtes polaires du SDS déroulent la chaîne, et le SDS impose une charge globale négative.",
+      "choices": [
+        "Il déroule le polypeptide (dénaturation)",
+        "Il l'amène à son pH isoélectrique",
+        "Il lui rend sa conformation native",
+        "Il lui donne une charge globale négative",
+        "Il s'y fixe par interactions ioniques et effet hydrophobe"
+      ],
+      "correct": [
+        0,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch4-q-005",
+      "chapter": "ch4",
+      "section": "ch4.3",
+      "difficulty": 2,
+      "tags": [
+        "SDS-PAGE",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "vrai_faux",
+      "question": "En présence de SDS, les protéines migrent vers la borne négative.",
+      "explanation": "Le SDS les charge négativement : elles migrent vers la borne positive (l'anode).",
+      "answer": false
+    },
+    {
+      "id": "bc-ch4-q-006",
+      "chapter": "ch4",
+      "section": "ch4.4",
+      "difficulty": 2,
+      "tags": [
+        "électrophorèse 2D",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Dans un gel à deux dimensions, quel est l'ordre des séparations ?",
+      "explanation": "La 1re dimension est une IEF (champ horizontal), la 2e un SDS-PAGE (champ vertical).",
+      "choices": [
+        "Selon l'affinité, puis selon la charge",
+        "D'abord selon la masse, puis selon le pH isoélectrique",
+        "D'abord selon le pH isoélectrique, puis selon la masse",
+        "Selon la masse dans les deux dimensions"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-007",
+      "chapter": "ch4",
+      "section": "ch4.1",
+      "difficulty": 3,
+      "tags": [
+        "électrophorèse",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "(a) Citez les méthodes d'électrophorèse appliquées aux protéines. (b) Quels sont leurs intérêts ?",
+      "explanation": "(a) La focalisation isoélectrique (IEF), le SDS-PAGE et l'électrophorèse à 2 dimensions. (b) Déterminer le pH isoélectrique apparent et la masse apparente des protéines, les séparer et les quantifier. En 2D, on peut faire de la protéomique différentielle et quantitative. Ces méthodes permettent aussi de visualiser certaines modifications post-traductionnelles.",
+      "model_answer": "(a) La focalisation isoélectrique (IEF), le SDS-PAGE et l'électrophorèse à 2 dimensions. (b) Déterminer le pH isoélectrique apparent et la masse apparente des protéines, les séparer et les quantifier. En 2D, on peut faire de la protéomique différentielle et quantitative. Ces méthodes permettent aussi de visualiser certaines modifications post-traductionnelles.",
+      "key_points": [
+        "IEF, SDS-PAGE, 2D",
+        "pH isoélectrique et masse apparents",
+        "Séparer et quantifier",
+        "Protéomique différentielle et quantitative (2D)",
+        "Visualiser certaines modifications post-traductionnelles"
+      ]
+    },
+    {
+      "id": "bc-ch4-q-008",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 4,
+      "tags": [
+        "focalisation isoélectrique",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Décrivez la méthode de focalisation isoélectrique (isoelectric focusing).",
+      "explanation": "L'électrophorèse repose sur la différence de vitesse de migration de molécules soumises à un champ électrique constant. La charge d'une protéine dépend du pH. On introduit un gradient de pH le long du gel : les protéines migrent jusqu'à la zone où le pH est égal à leur pH isoélectrique. Là, leur charge globale est neutre, elles ne sont plus attirées par les bornes et s'arrêtent. La méthode sert à déterminer le pH isoélectrique et à séparer les isoformes d'une protéine. On ajoute souvent de l'urée concentrée et un détergent zwitterionique pour garder les protéines solubles à leur pH isoélectrique.",
+      "model_answer": "L'électrophorèse repose sur la différence de vitesse de migration de molécules soumises à un champ électrique constant. La charge d'une protéine dépend du pH. On introduit un gradient de pH le long du gel : les protéines migrent jusqu'à la zone où le pH est égal à leur pH isoélectrique. Là, leur charge globale est neutre, elles ne sont plus attirées par les bornes et s'arrêtent. La méthode sert à déterminer le pH isoélectrique et à séparer les isoformes d'une protéine. On ajoute souvent de l'urée concentrée et un détergent zwitterionique pour garder les protéines solubles à leur pH isoélectrique.",
+      "key_points": [
+        "Champ électrique constant",
+        "Gradient de pH le long du gel",
+        "Arrêt au pH isoélectrique : charge globale neutre",
+        "Détermine le pH isoélectrique, sépare les isoformes",
+        "Urée + détergent zwitterionique pour la solubilité"
+      ]
+    },
+    {
+      "id": "bc-ch4-q-009",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 2,
+      "tags": [
+        "focalisation isoélectrique",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Pourquoi une protéine s'arrête-t-elle de migrer en focalisation isoélectrique ?",
+      "explanation": "À son pH isoélectrique, la protéine n'est plus attirée par aucune borne.",
+      "choices": [
+        "Sa charge globale devient neutre",
+        "Le SDS neutralise toutes ses charges",
+        "Elle est trop grande pour les pores du gel",
+        "Elle se fixe à un ligand du gel"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch4-q-010",
+      "chapter": "ch4",
+      "section": "ch4.2",
+      "difficulty": 2,
+      "tags": [
+        "électrophorèse",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Vers quelle borne migre une protéine anionique (chargée -) ?",
+      "explanation": "Les anions vont vers l'anode (+), les cations vers la cathode (-).",
+      "choices": [
+        "L'une ou l'autre selon sa taille",
+        "Aucune : elle ne migre pas",
+        "L'anode (+)",
+        "La cathode (-)"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-011",
+      "chapter": "ch4",
+      "section": "ch4.1",
+      "difficulty": 2,
+      "tags": [
+        "séparation",
+        "charge",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Quelles méthodes de séparation des polypeptides sont basées sur la charge ?",
+      "explanation": "Réponse attendue : IEF, électrophorèse 2D (sa 1re dimension) et échangeuse d'ions. L'exclusion sépare selon la taille, la phase inverse selon l'hydrophobicité.",
+      "choices": [
+        "Chromatographie échangeuse d'ions",
+        "Focalisation isoélectrique (IEF)",
+        "Électrophorèse 2D",
+        "Chromatographie d'exclusion de taille",
+        "Chromatographie en phase inverse"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-012",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 4,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Citez les différents types de chromatographie et leurs grandes caractéristiques. Lesquelles peut-on utiliser pour purifier une protéine à l'état natif ?",
+      "explanation": "Échangeuse d'ions : colonne de résine chargée + ou - ; selon le pH, les protéines chargées sont plus ou moins retenues ; on élue plutôt avec un gradient de NaCl, car au pH isoélectrique il y a un risque d'agrégation. Exclusion de taille : billes à micropores ; les petites protéines entrent dans les pores et sortent plus tard, les grosses sortent directement. Phase inverse : basée sur l'hydrophobicité, pour de petites protéines ; elle est rapide mais dénature partiellement la protéine. Affinité : interaction spécifique avec un ligand fixé sur la résine, puis élution avec un excès de ligand. État natif : échangeuse d'ions, exclusion de taille et affinité, mais pas la phase inverse, dont la protéine ne sort pas sous sa forme native.",
+      "model_answer": "Échangeuse d'ions : colonne de résine chargée + ou - ; selon le pH, les protéines chargées sont plus ou moins retenues ; on élue plutôt avec un gradient de NaCl, car au pH isoélectrique il y a un risque d'agrégation. Exclusion de taille : billes à micropores ; les petites protéines entrent dans les pores et sortent plus tard, les grosses sortent directement. Phase inverse : basée sur l'hydrophobicité, pour de petites protéines ; elle est rapide mais dénature partiellement la protéine. Affinité : interaction spécifique avec un ligand fixé sur la résine, puis élution avec un excès de ligand. État natif : échangeuse d'ions, exclusion de taille et affinité, mais pas la phase inverse, dont la protéine ne sort pas sous sa forme native.",
+      "key_points": [
+        "Échangeuse d'ions : charge, élution au NaCl",
+        "Exclusion : taille, les grosses sortent d'abord",
+        "Phase inverse : hydrophobicité, dénature partiellement",
+        "Affinité : ligand spécifique",
+        "À l'état natif : toutes sauf la phase inverse"
+      ]
+    },
+    {
+      "id": "bc-ch4-q-013",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle chromatographie ne convient PAS pour purifier une protéine à l'état natif ?",
+      "explanation": "En phase inverse, l'environnement hydrophobe dénature partiellement la protéine.",
+      "choices": [
+        "L'affinité",
+        "L'exclusion de taille",
+        "La phase inverse",
+        "L'échangeuse d'ions"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-014",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "En exclusion de taille, quelles protéines sortent en premier de la colonne ?",
+      "explanation": "Les grosses n'entrent pas dans les pores. Attention, c'est l'inverse du SDS-PAGE, où les petites arrivent en premier.",
+      "choices": [
+        "Les plus petites",
+        "Les plus chargées",
+        "Les plus grosses",
+        "Les plus hydrophobes"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-015",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 3,
+      "tags": [
+        "échangeuse d'ions"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        }
+      ],
+      "type": "qcm",
+      "question": "En échangeuse d'ions, pourquoi préfère-t-on éluer avec un gradient de NaCl plutôt qu'en amenant la protéine à son pH isoélectrique ?",
+      "explanation": "D'où l'élution par un gradient de concentration en sel.",
+      "choices": [
+        "Le pH n'a aucun effet sur la charge",
+        "Le NaCl dénature la protéine",
+        "Au pH isoélectrique, la protéine risque de s'agréger",
+        "La résine est détruite au pH isoélectrique"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch4-q-016",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 3,
+      "tags": [
+        "affinité",
+        "ATPase"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "type": "qcm",
+      "question": "Pour purifier une ATPase par affinité, que fixe-t-on sur la résine ?",
+      "explanation": "L'ATPase se fixe par son site actif sans pouvoir hydrolyser : elle reste liée à la résine.",
+      "choices": [
+        "De l'ADP radioactif",
+        "Un équivalent d'ATP non hydrolysable",
+        "Un détergent zwitterionique",
+        "Du SDS"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch4-q-017",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 3,
+      "tags": [
+        "affinité",
+        "ATPase"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "type": "qcm",
+      "question": "Comment élue-t-on ensuite l'ATPase retenue sur cette colonne d'affinité ?",
+      "explanation": "Les non-ATPases sortent d'abord. L'excès d'ATP fait ensuite sortir les ATPases.",
+      "choices": [
+        "En chauffant la colonne",
+        "Avec du SDS",
+        "Avec un gradient de pH",
+        "Avec un excès d'ATP"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch4-q-018",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 3,
+      "tags": [
+        "exclusion de taille"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "En exclusion de taille, les très grosses protéines sont bien séparées les unes des autres.",
+      "explanation": "Elles sortent toutes en même temps, et les très petites aussi. Seules les protéines de taille moyenne sont séparées.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch4-q-019",
+      "chapter": "ch4",
+      "section": "ch4.1",
+      "difficulty": 2,
+      "tags": [
+        "protéomique"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "L'électrophorèse 2D permet de faire de la protéomique différentielle et quantitative.",
+      "explanation": "C'est un des intérêts cités de la 2D.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch4-q-020",
+      "chapter": "ch4",
+      "section": "ch4.5",
+      "difficulty": 2,
+      "tags": [
+        "chromatographie"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 2
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "La chromatographie en phase inverse sépare selon l'{{1}}, la chromatographie échangeuse d'ions selon la {{2}}.",
+      "blanks": [
+        {
+          "answers": [
+            "hydrophobicité",
+            "hydrophobie"
+          ]
+        },
+        {
+          "answers": [
+            "charge"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch6-q-001",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans un graphe 1/V en fonction de 1/[S], que vaut l'intersection avec l'axe Y ?",
+      "explanation": "Axe Y : 1/Vmax ; axe X : -1/Km ; pente : Km/Vmax.",
+      "choices": [
+        "Km/Vmax",
+        "1/Vmax",
+        "Vmax",
+        "-1/Km"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch6-q-002",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans un graphe 1/V en fonction de 1/[S], que vaut l'intersection avec l'axe X ?",
+      "explanation": "Attention au signe moins.",
+      "choices": [
+        "1/Km",
+        "1/Vmax",
+        "-1/Km",
+        "-Km"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch6-q-003",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans un graphe 1/V en fonction de 1/[S], que vaut la pente de la droite ?",
+      "explanation": "Le coefficient angulaire est Km/Vmax.",
+      "choices": [
+        "1/Vmax",
+        "Vmax/Km",
+        "Km/Vmax",
+        "1/Km"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch6-q-004",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 3,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle équation correspond à la droite du graphe 1/V en fonction de 1/[S] ?",
+      "explanation": "Pente Km/Vmax et ordonnée à l'origine 1/Vmax. Si 1/V = 0, on retrouve 1/[S] = -1/Km.",
+      "choices": [
+        "1/V = (Vmax/Km)·(1/[S]) + 1/Vmax",
+        "1/V = (Km/Vmax)·(1/[S]) - 1/Km",
+        "1/V = (Km/Vmax)·(1/[S]) + 1/Vmax",
+        "1/V = (1/Km)·(1/[S]) + Vmax"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch6-q-005",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 4,
+      "tags": [
+        "Michaelis-Menten",
+        "calcul",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Une droite 1/V = f(1/[S]) coupe l'axe X en -0,5 (µM⁻¹). Que vaut Km ?",
+      "explanation": "-1/Km = -0,5, donc Km = 1/0,5 = 2 µM.",
+      "choices": [
+        "-2 µM",
+        "2 µM",
+        "0,5 µM",
+        "5 µM"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch6-q-006",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 4,
+      "tags": [
+        "Michaelis-Menten",
+        "calcul",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Une droite 1/V = f(1/[S]) coupe l'axe Y en 0,1 et sa pente vaut 0,4. Que valent Vmax et Km (en unités cohérentes) ?",
+      "explanation": "1/Vmax = 0,1 donc Vmax = 10. Pente = Km/Vmax = 0,4 donc Km = 0,4 × 10 = 4.",
+      "choices": [
+        "Vmax = 10 et Km = 0,04",
+        "Vmax = 0,1 et Km = 0,4",
+        "Vmax = 10 et Km = 4",
+        "Vmax = 4 et Km = 10"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch6-q-007",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 4,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Dessinez l'allure de la courbe de Michaelis-Menten dans un graphe 1/V (ordonnée) en fonction de 1/[S] (abscisse). Indiquez les valeurs aux croisements des axes et le coefficient angulaire.",
+      "explanation": "C'est une droite croissante d'équation 1/V = (Km/Vmax)·(1/[S]) + 1/Vmax. Elle coupe l'axe X en -1/Km et l'axe Y en 1/Vmax. Son coefficient angulaire est Km/Vmax.",
+      "model_answer": "C'est une droite croissante d'équation 1/V = (Km/Vmax)·(1/[S]) + 1/Vmax. Elle coupe l'axe X en -1/Km et l'axe Y en 1/Vmax. Son coefficient angulaire est Km/Vmax.",
+      "key_points": [
+        "Une droite croissante",
+        "Axe X : -1/Km",
+        "Axe Y : 1/Vmax",
+        "Pente : Km/Vmax"
+      ]
+    },
+    {
+      "id": "bc-ch6-q-008",
+      "chapter": "ch6",
+      "section": "ch6.1",
+      "difficulty": 2,
+      "tags": [
+        "Michaelis-Menten",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "La pente vaut Km/Vmax.",
+      "text": "Dans le graphe en double inverse, la droite coupe l'axe Y en 1/{{1}} et l'axe X en -1/{{2}}.",
+      "blanks": [
+        {
+          "answers": [
+            "Vmax"
+          ]
+        },
+        {
+          "answers": [
+            "Km"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch7-q-001",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 4,
+      "tags": [
+        "dégradation",
+        "protéasome",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Quel mécanisme est à l'origine de la destruction d'une partie des protéines mal reployées ? Expliquez les étapes principales.",
+      "explanation": "Voies non spécifiques, par le lysosome. Endocytose : l'endosome fusionne avec un lysosome, le pH baisse et les hydrolases clivent le contenu. Autophagie : une vésicule entoure la protéine puis fusionne avec un lysosome, dont les hydrolases la clivent ; les acides aminés sont réutilisés. Voies sélectives : captation de protéines moins nécessaires en cas de stress, et surtout voie ubiquitine-protéasome. L'ubiquitine est activée par E1, transférée à E2, puis l'ubiquitine ligase la lie à une lysine de la protéine à dégrader. Il faut une poly-ubiquitinylation (4 à 10 ubiquitines). Le chapeau du protéasome reconnaît la chaîne d'ubiquitines, déroule la protéine en hydrolysant de l'ATP, et les protéases internes la coupent en petits peptides. L'ubiquitine n'entre pas : elle est recyclée.",
+      "model_answer": "Voies non spécifiques, par le lysosome. Endocytose : l'endosome fusionne avec un lysosome, le pH baisse et les hydrolases clivent le contenu. Autophagie : une vésicule entoure la protéine puis fusionne avec un lysosome, dont les hydrolases la clivent ; les acides aminés sont réutilisés. Voies sélectives : captation de protéines moins nécessaires en cas de stress, et surtout voie ubiquitine-protéasome. L'ubiquitine est activée par E1, transférée à E2, puis l'ubiquitine ligase la lie à une lysine de la protéine à dégrader. Il faut une poly-ubiquitinylation (4 à 10 ubiquitines). Le chapeau du protéasome reconnaît la chaîne d'ubiquitines, déroule la protéine en hydrolysant de l'ATP, et les protéases internes la coupent en petits peptides. L'ubiquitine n'entre pas : elle est recyclée.",
+      "key_points": [
+        "Voies non spécifiques : lysosome (endocytose, autophagie)",
+        "E1 active, E2 conjugue, l'ubiquitine ligase fixe sur une lysine",
+        "Poly-ubiquitinylation (4 à 10)",
+        "Déroulement avec hydrolyse d'ATP",
+        "Clivage en peptides dans le protéasome, ubiquitine recyclée"
+      ]
+    },
+    {
+      "id": "bc-ch7-q-002",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Sur quel acide aminé de la protéine cible l'ubiquitine est-elle fixée ?",
+      "explanation": "L'ubiquitine ligase la lie à une lysine. L'asparagine concerne la N-glycosylation.",
+      "choices": [
+        "Une lysine",
+        "Une leucine",
+        "Une asparagine",
+        "Une sérine"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch7-q-003",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quel marquage envoie une protéine vers le protéasome ?",
+      "explanation": "Il faut une poly-ubiquitinylation.",
+      "choices": [
+        "Une ancre GPI",
+        "Un peptide signal N-terminal",
+        "Une seule molécule de glucose",
+        "Une chaîne de 4 à 10 ubiquitines"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch7-q-004",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Que devient l'ubiquitine quand la protéine marquée est dégradée ?",
+      "explanation": "L'ubiquitine n'entre pas dans la chambre du protéasome.",
+      "choices": [
+        "Elle reste fixée au lysosome",
+        "Elle est coupée en acides aminés avec la protéine",
+        "Elle est sécrétée hors de la cellule",
+        "Elle est recyclée sans entrer dans le protéasome"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch7-q-005",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "dégradation",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Quelles voies de dégradation sont NON spécifiques ?",
+      "explanation": "Les voies lysosomales sont classées non spécifiques ; le protéasome et la captation sélective sont des voies sélectives.",
+      "choices": [
+        "L'endocytose suivie de la fusion avec un lysosome",
+        "L'autophagie",
+        "La captation sélective de protéines moins nécessaires",
+        "La voie ubiquitine-protéasome"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bc-ch7-q-006",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "protéasome",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "vrai_faux",
+      "question": "Une protéine entre dans le protéasome en gardant ses structures secondaires.",
+      "explanation": "Elle doit être déroulée, ce qui consomme de l'ATP.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch7-q-007",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "ubiquitine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "L'ubiquitine est activée par {{1}}, conjuguée par {{2}}, puis fixée par l'ubiquitine ligase sur une {{3}} de la protéine.",
+      "blanks": [
+        {
+          "answers": [
+            "E1"
+          ]
+        },
+        {
+          "answers": [
+            "E2"
+          ]
+        },
+        {
+          "answers": [
+            "lysine",
+            "lys"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch7-q-008",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 4,
+      "tags": [
+        "peptide signal",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Qu'est-ce que le peptide signal ? À quoi sert-il ? Sur quels types de protéines le trouve-t-on ? Avec quelles structures interagit-il ? Où se trouve-t-il sur la protéine mature ?",
+      "explanation": "C'est une courte séquence d'acides aminés à l'extrémité N-terminale, faite de résidus hydrophobes entourés de quelques résidus hydrophiles. Il indique pendant la traduction que la protéine doit être sécrétée ou membranaire. À sa sortie du ribosome, il interagit avec la SRP, ce qui stoppe la traduction. La SRP reconnaît son récepteur à la surface du RE et place le ribosome face à un translocon. La séquence signal passe dans le translocon, la traduction reprend et la translocation est cotraductionnelle. Dans le lumen du RE, une signal peptidase le clive : il est donc absent de la protéine mature.",
+      "model_answer": "C'est une courte séquence d'acides aminés à l'extrémité N-terminale, faite de résidus hydrophobes entourés de quelques résidus hydrophiles. Il indique pendant la traduction que la protéine doit être sécrétée ou membranaire. À sa sortie du ribosome, il interagit avec la SRP, ce qui stoppe la traduction. La SRP reconnaît son récepteur à la surface du RE et place le ribosome face à un translocon. La séquence signal passe dans le translocon, la traduction reprend et la translocation est cotraductionnelle. Dans le lumen du RE, une signal peptidase le clive : il est donc absent de la protéine mature.",
+      "key_points": [
+        "Courte séquence N-terminale hydrophobe",
+        "Protéines sécrétées ou membranaires",
+        "SRP : arrêt de la traduction",
+        "Récepteur de la SRP au RE, translocon",
+        "Translocation cotraductionnelle",
+        "Clivé par la signal peptidase : absent de la protéine mature"
+      ]
+    },
+    {
+      "id": "bc-ch7-q-009",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "peptide signal",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Où se trouve le peptide signal sur la protéine mature ?",
+      "explanation": "Il est clivé par la signal peptidase dans le lumen du RE.",
+      "choices": [
+        "Nulle part : il a été clivé",
+        "À l'extrémité N-terminale",
+        "À l'extrémité C-terminale",
+        "Au centre de la protéine"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch7-q-010",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "SRP",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Que provoque la liaison de la SRP au peptide signal ?",
+      "explanation": "La traduction reprend quand le ribosome est en face du translocon.",
+      "choices": [
+        "L'arrêt temporaire de la traduction",
+        "La poly-ubiquitinylation de la protéine",
+        "La dégradation du ribosome",
+        "Le clivage du peptide signal"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch7-q-011",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "peptide signal",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Quelles protéines portent un peptide signal au cours de leur synthèse ?",
+      "explanation": "Le peptide signal indique une destination de sécrétion ou de membrane.",
+      "choices": [
+        "Les protéines sécrétées",
+        "Les protéines qui restent dans le cytosol",
+        "Toutes les protéines sans exception",
+        "Les protéines membranaires"
+      ],
+      "correct": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch7-q-012",
+      "chapter": "ch7",
+      "section": "ch7.2",
+      "difficulty": 3,
+      "tags": [
+        "Anfinsen",
+        "reploiement",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "(a) Selon Anfinsen, quelle est la seule information nécessaire pour obtenir la structure tertiaire native ? (b) Quelles forces sont à l'origine du reploiement et de la stabilité ? (c) Dans quel pourcentage des cas le reploiement est-il spontané in vivo, et qu'est-ce qui peut l'aider ?",
+      "explanation": "(a) La séquence en acides aminés, c'est-à-dire la structure primaire (dans un environnement donné). (b) Liens covalents (pont disulfure), liens électrostatiques (pont salin), liens H, forces de Van der Waals et effet hydrophobe. (c) Environ 80 %. Peuvent aider : les chaperons (hsp, DnaK, DnaJ), les chaperonines (GroEL, GroES, TriC), la disulfide isomérase, la prolyl isomérase et le crowding (encombrement macromoléculaire).",
+      "model_answer": "(a) La séquence en acides aminés, c'est-à-dire la structure primaire (dans un environnement donné). (b) Liens covalents (pont disulfure), liens électrostatiques (pont salin), liens H, forces de Van der Waals et effet hydrophobe. (c) Environ 80 %. Peuvent aider : les chaperons (hsp, DnaK, DnaJ), les chaperonines (GroEL, GroES, TriC), la disulfide isomérase, la prolyl isomérase et le crowding (encombrement macromoléculaire).",
+      "key_points": [
+        "Structure primaire",
+        "Pont disulfure, pont salin, liens H, Van der Waals, effet hydrophobe",
+        "Environ 80 % spontanément",
+        "Chaperons, chaperonines, isomérases, crowding"
+      ]
+    },
+    {
+      "id": "bc-ch7-q-013",
+      "chapter": "ch7",
+      "section": "ch7.2",
+      "difficulty": 2,
+      "tags": [
+        "reploiement",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "In vivo, environ quel pourcentage des cas de reploiement est spontané ?",
+      "explanation": "Les autres cas font intervenir chaperons, chaperonines ou isomérases.",
+      "choices": [
+        "50 %",
+        "5 %",
+        "80 %",
+        "20 %"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch7-q-014",
+      "chapter": "ch7",
+      "section": "ch7.2",
+      "difficulty": 3,
+      "tags": [
+        "reploiement",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Qu'est-ce qui peut faciliter le reploiement des protéines in vivo ?",
+      "explanation": "Le document cite aussi le crowding (encombrement macromoléculaire). La signal peptidase clive le peptide signal.",
+      "choices": [
+        "Les chaperonines (GroEL, GroES)",
+        "La prolyl isomérase",
+        "Les chaperons (DnaK, DnaJ)",
+        "La signal peptidase",
+        "La disulfide isomérase"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch7-q-015",
+      "chapter": "ch7",
+      "section": "ch7.3",
+      "difficulty": 3,
+      "tags": [
+        "chaperons",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Expliquez le rôle des protéines chaperons.",
+      "explanation": "Ce sont des protéines qui assistent le reploiement d'autres protéines, en agissant avec la chaîne en cours de formation. Hsp70 se fixe sur des régions souvent hydrophobes de la chaîne qui sort du ribosome et empêche provisoirement son reploiement tant qu'elle n'est pas assez longue. Hsp60 : la chaîne, maintenue dépliée par les premiers chaperons, est transférée dans un deuxième complexe (ex. GroEL), qui la force à adopter sa configuration native avant de la libérer.",
+      "model_answer": "Ce sont des protéines qui assistent le reploiement d'autres protéines, en agissant avec la chaîne en cours de formation. Hsp70 se fixe sur des régions souvent hydrophobes de la chaîne qui sort du ribosome et empêche provisoirement son reploiement tant qu'elle n'est pas assez longue. Hsp60 : la chaîne, maintenue dépliée par les premiers chaperons, est transférée dans un deuxième complexe (ex. GroEL), qui la force à adopter sa configuration native avant de la libérer.",
+      "key_points": [
+        "Assistent le reploiement d'autres protéines",
+        "Hsp70 : se fixe aux régions hydrophobes, empêche un reploiement trop précoce",
+        "Hsp60 (GroEL) : la chaîne y adopte sa conformation native puis est libérée"
+      ]
+    },
+    {
+      "id": "bc-ch7-q-016",
+      "chapter": "ch7",
+      "section": "ch7.3",
+      "difficulty": 3,
+      "tags": [
+        "chaperons",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quel est le rôle de Hsp70 ?",
+      "explanation": "Hsp70 se fixe sur des régions souvent hydrophobes tant que la chaîne n'est pas assez longue.",
+      "choices": [
+        "Couper les protéines mal reployées",
+        "Cliver le peptide signal",
+        "Empêcher provisoirement le reploiement de la chaîne naissante",
+        "Fixer l'ubiquitine sur la protéine"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch7-q-017",
+      "chapter": "ch7",
+      "section": "ch7.3",
+      "difficulty": 3,
+      "tags": [
+        "chaperons",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "GroEL est un exemple de :",
+      "explanation": "La chaîne y est transférée et adopte sa configuration native.",
+      "choices": [
+        "Protéase lysosomale",
+        "Chaperonine (Hsp60)",
+        "Ubiquitine ligase",
+        "Signal peptidase"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch7-q-018",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 3,
+      "tags": [
+        "mal reployées",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Détaillez les systèmes de défense de l'organisme contre les protéines mal reployées.",
+      "explanation": "1. L'association des chaînes polypeptidiques avec des chaperons, qui aident au bon reploiement. 2. La dégradation des protéines mal reployées : par des voies non spécifiques (lysosomes) ou spécifiques (l'ubiquitine marque la protéine, reconnue puis coupée par le protéasome).",
+      "model_answer": "1. L'association des chaînes polypeptidiques avec des chaperons, qui aident au bon reploiement. 2. La dégradation des protéines mal reployées : par des voies non spécifiques (lysosomes) ou spécifiques (l'ubiquitine marque la protéine, reconnue puis coupée par le protéasome).",
+      "key_points": [
+        "Chaperons",
+        "Dégradation non spécifique : lysosomes",
+        "Dégradation spécifique : ubiquitine puis protéasome"
+      ]
+    },
+    {
+      "id": "bc-ch7-q-019",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "translocation"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "La translocation dans le RE d'une protéine à peptide signal est cotraductionnelle.",
+      "explanation": "La chaîne passe par le translocon pendant que la traduction continue.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch7-q-020",
+      "chapter": "ch7",
+      "section": "ch7.1",
+      "difficulty": 2,
+      "tags": [
+        "peptide signal"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 3
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Le cœur du peptide signal est formé de résidus hydrophiles.",
+      "explanation": "Il est formé de résidus hydrophobes, entourés de quelques résidus hydrophiles.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch7-q-021",
+      "chapter": "ch7",
+      "section": "ch7.4",
+      "difficulty": 2,
+      "tags": [
+        "lysosome"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 4
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "qcm",
+      "question": "Dans la voie lysosomale, qu'est-ce qui dégrade les protéines ?",
+      "explanation": "L'endosome ou la vésicule fusionne avec le lysosome, le pH baisse et les hydrolases clivent.",
+      "choices": [
+        "La glucosidase",
+        "L'ubiquitine ligase",
+        "Des hydrolases, après acidification",
+        "Des kinases, après phosphorylation"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch8-q-001",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 3,
+      "tags": [
+        "classes de protéines",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Donnez et expliquez les différentes classes de protéines.",
+      "explanation": "Globulaires : sphériques et denses, cœur hydrophobe et surface hydrophile, riches en tournants. Fibreuses : allongées, riches en hélices ; ex. collagène, myosine, tropomyosine, kératine. Membranaires : extrinsèques, associées à la membrane sans y être insérées (interaction électrostatique ou liaison à une autre protéine) ; intrinsèques, dont un segment plonge dans la bicouche.",
+      "model_answer": "Globulaires : sphériques et denses, cœur hydrophobe et surface hydrophile, riches en tournants. Fibreuses : allongées, riches en hélices ; ex. collagène, myosine, tropomyosine, kératine. Membranaires : extrinsèques, associées à la membrane sans y être insérées (interaction électrostatique ou liaison à une autre protéine) ; intrinsèques, dont un segment plonge dans la bicouche.",
+      "key_points": [
+        "Globulaires : sphériques, cœur hydrophobe, surface hydrophile",
+        "Fibreuses : allongées, ex. collagène, kératine, myosine",
+        "Membranaires extrinsèques : associées sans être insérées",
+        "Membranaires intrinsèques : un segment dans la bicouche"
+      ]
+    },
+    {
+      "id": "bc-ch8-q-002",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 1,
+      "tags": [
+        "globulaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Comment les résidus sont-ils répartis dans une protéine globulaire ?",
+      "explanation": "",
+      "choices": [
+        "Cœur hydrophile, surface hydrophobe",
+        "Entièrement hydrophile",
+        "Cœur hydrophobe, surface hydrophile",
+        "Entièrement hydrophobe"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch8-q-003",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 2,
+      "tags": [
+        "fibreuse",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Lesquelles sont des protéines fibreuses ?",
+      "explanation": "Les quatre premières sont les exemples du document. L'hémoglobine, formée de 4 sous-unités, n'en fait pas partie.",
+      "choices": [
+        "Kératine",
+        "Tropomyosine",
+        "Hémoglobine",
+        "Myosine",
+        "Collagène"
+      ],
+      "correct": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch8-q-004",
+      "chapter": "ch8",
+      "section": "ch8.3",
+      "difficulty": 2,
+      "tags": [
+        "membranaire",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Comment une protéine extrinsèque est-elle retenue à la membrane ?",
+      "explanation": "Si un segment plonge dans la bicouche, la protéine est intrinsèque.",
+      "choices": [
+        "Par un segment qui traverse la bicouche",
+        "Par des ponts disulfure avec les lipides",
+        "Par interaction électrostatique ou par une autre protéine",
+        "Par 7 hélices transmembranaires"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch8-q-005",
+      "chapter": "ch8",
+      "section": "ch8.2",
+      "difficulty": 1,
+      "tags": [
+        "collagène"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "qcm",
+      "question": "Combien de chaînes polypeptidiques forment le collagène ?",
+      "explanation": "Elles s'enroulent les unes autour des autres.",
+      "choices": [
+        "7",
+        "4",
+        "2",
+        "3"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch8-q-006",
+      "chapter": "ch8",
+      "section": "ch8.2",
+      "difficulty": 2,
+      "tags": [
+        "collagène"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "qrm",
+      "question": "En quels acides aminés le collagène est-il riche ?",
+      "explanation": "",
+      "choices": [
+        "Glycine",
+        "Cystéine",
+        "Tryptophane",
+        "Proline"
+      ],
+      "correct": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch8-q-007",
+      "chapter": "ch8",
+      "section": "ch8.2",
+      "difficulty": 3,
+      "tags": [
+        "collagène",
+        "vitamine C"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "qcm",
+      "question": "Quelle vitamine est nécessaire à la formation de l'hydroxyproline et de l'hydroxylysine du collagène ?",
+      "explanation": "Elle est le cofacteur de l'enzyme qui hydroxyle Pro et Lys (le document simplifie en la présentant comme l'enzyme).",
+      "choices": [
+        "La vitamine D",
+        "La vitamine C",
+        "La vitamine A",
+        "La vitamine K"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch8-q-008",
+      "chapter": "ch8",
+      "section": "ch8.1",
+      "difficulty": 1,
+      "tags": [
+        "globulaire"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Les protéines globulaires sont riches en tournants.",
+      "explanation": "",
+      "answer": true
+    },
+    {
+      "id": "bc-ch9-q-001",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 3,
+      "tags": [
+        "modifications post-traductionnelles",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Citez et définissez très brièvement 4 types de modification post-traductionnelle.",
+      "explanation": "1. Glycosylation : ajout d'une arborescence de sucres sur la chaîne latérale d'un acide aminé (N- sur Asn, O- sur Ser ou Thr). 2. Phosphorylation : ajout d'un groupe phosphoryle sur la chaîne latérale (Tyr, Ser, Thr classiquement). 3. Clivage protéolytique ciblé (processing) : coupure de liens peptidiques par des protéases spécifiques, qui génère des fragments actifs à partir d'un précurseur plus long. 4. Ajout d'une ancre lipidique : ajout covalent d'un acide gras ou d'un lipide plus complexe, ex. ancre GPI.",
+      "model_answer": "1. Glycosylation : ajout d'une arborescence de sucres sur la chaîne latérale d'un acide aminé (N- sur Asn, O- sur Ser ou Thr). 2. Phosphorylation : ajout d'un groupe phosphoryle sur la chaîne latérale (Tyr, Ser, Thr classiquement). 3. Clivage protéolytique ciblé (processing) : coupure de liens peptidiques par des protéases spécifiques, qui génère des fragments actifs à partir d'un précurseur plus long. 4. Ajout d'une ancre lipidique : ajout covalent d'un acide gras ou d'un lipide plus complexe, ex. ancre GPI.",
+      "key_points": [
+        "Glycosylation (Asn ; Ser, Thr)",
+        "Phosphorylation (Tyr, Ser, Thr)",
+        "Clivage protéolytique ciblé",
+        "Ancre lipidique (ex. GPI)"
+      ]
+    },
+    {
+      "id": "bc-ch9-q-002",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 4,
+      "tags": [
+        "modifications post-traductionnelles",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 1
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Parlez des modifications post-traductionnelles en général et détaillez 2 exemples (par exemple N-glycosylation et pont disulfure).",
+      "explanation": "Ce sont des modifications de la protéine après sa synthèse : glycosylation, phosphorylation, clivage protéolytique, ancre lipidique, pont disulfure. N-glycosylation : le dolichol, chargé d'un motif de 2 N-acétylglucosamines, de nombreux mannoses et de 3 glucoses, bascule dans le lumen du RE grâce à une flippase. L'OST transfère ce motif sur une Asn. Les glucoses sont clivés pour contrôler le reploiement (calnexine), puis un mannose est enlevé, et la protéine « high mannose » part vers le Golgi, où des mannoses sont clivés et d'autres sucres ajoutés. Pont disulfure : lien S-S formé dans un compartiment oxydant, catalysé par les Dsb et la PDI par réaction redox ; DsbC et DsbG corrigent les mauvais ponts. Pour les mettre en évidence, les méthodes d'électrophorèse permettent de visualiser certaines de ces modifications.",
+      "model_answer": "Ce sont des modifications de la protéine après sa synthèse : glycosylation, phosphorylation, clivage protéolytique, ancre lipidique, pont disulfure. N-glycosylation : le dolichol, chargé d'un motif de 2 N-acétylglucosamines, de nombreux mannoses et de 3 glucoses, bascule dans le lumen du RE grâce à une flippase. L'OST transfère ce motif sur une Asn. Les glucoses sont clivés pour contrôler le reploiement (calnexine), puis un mannose est enlevé, et la protéine « high mannose » part vers le Golgi, où des mannoses sont clivés et d'autres sucres ajoutés. Pont disulfure : lien S-S formé dans un compartiment oxydant, catalysé par les Dsb et la PDI par réaction redox ; DsbC et DsbG corrigent les mauvais ponts. Pour les mettre en évidence, les méthodes d'électrophorèse permettent de visualiser certaines de ces modifications.",
+      "key_points": [
+        "Définition et exemples",
+        "N-glycosylation : dolichol, OST, Asn, contrôle par la calnexine, Golgi",
+        "Pont disulfure : redox, Dsb / PDI, correction par DsbC et DsbG",
+        "Mise en évidence : électrophorèse"
+      ]
+    },
+    {
+      "id": "bc-ch9-q-003",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 1,
+      "tags": [
+        "phosphorylation",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quels acides aminés sont les cibles classiques de la phosphorylation ?",
+      "explanation": "L'asparagine est la cible de la N-glycosylation.",
+      "choices": [
+        "Asparagine et glutamine",
+        "Lysine, arginine et histidine",
+        "Sérine, thréonine et tyrosine",
+        "Glycine, proline et leucine"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch9-q-004",
+      "chapter": "ch9",
+      "section": "ch9.1",
+      "difficulty": 2,
+      "tags": [
+        "modifications post-traductionnelles",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 5
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Lesquelles sont des modifications post-traductionnelles ?",
+      "explanation": "Attention : le titre du document dit « post-transcriptionnelle » par erreur, il s'agit bien de modifications post-traductionnelles.",
+      "choices": [
+        "Glycosylation",
+        "Clivage protéolytique ciblé",
+        "Ajout d'une ancre GPI",
+        "Phosphorylation",
+        "Transcription"
+      ],
+      "correct": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch9-q-005",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 5,
+      "tags": [
+        "N-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Où se passe la première étape de la N-glycosylation ? Quel est le rôle de l'enlèvement des 3 glucoses terminaux ? Pourquoi « high mannose » avant le Golgi et « complex carbohydrates » après ?",
+      "explanation": "Elle se passe dans le lumen du RE rugueux : le dolichol diphosphate transfère son oligoside sur l'asparagine d'un motif Asn-X-Ser ou Asn-X-Thr. L'enlèvement des glucoses est une étape de contrôle du reploiement : deux glucoses sont enlevés, le dernier est reconnu par la calnexine (chaperon), puis il est enlevé si la protéine est bien repliée, et elle part dans la voie de sécrétion. Avant le Golgi, le sucre contient de nombreux mannoses, d'où « high mannose ». Dans le Golgi, des mannoses sont clivés et d'autres sucres sont ajoutés : la chaîne devient complexe (« complex carbohydrates »).",
+      "model_answer": "Elle se passe dans le lumen du RE rugueux : le dolichol diphosphate transfère son oligoside sur l'asparagine d'un motif Asn-X-Ser ou Asn-X-Thr. L'enlèvement des glucoses est une étape de contrôle du reploiement : deux glucoses sont enlevés, le dernier est reconnu par la calnexine (chaperon), puis il est enlevé si la protéine est bien repliée, et elle part dans la voie de sécrétion. Avant le Golgi, le sucre contient de nombreux mannoses, d'où « high mannose ». Dans le Golgi, des mannoses sont clivés et d'autres sucres sont ajoutés : la chaîne devient complexe (« complex carbohydrates »).",
+      "key_points": [
+        "Lumen du RE rugueux",
+        "Transfert depuis le dolichol sur Asn",
+        "Glucoses : contrôle du bon reploiement (calnexine)",
+        "High mannose : riche en mannoses, avant le Golgi",
+        "Golgi : mannoses enlevés, autres sucres ajoutés"
+      ]
+    },
+    {
+      "id": "bc-ch9-q-006",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 2,
+      "tags": [
+        "N-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Sur quel motif trouve-t-on une N-glycosylation ?",
+      "explanation": "X est n'importe quel acide aminé.",
+      "choices": [
+        "Lys-X-Ser/Thr",
+        "Asn-X-Ser/Thr",
+        "Cys-X-Cys",
+        "Gly-X-Pro"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch9-q-007",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "calnexine",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Que se passe-t-il si une glycoprotéine sans glucose n'est pas encore bien repliée ?",
+      "explanation": "C'est le cycle de contrôle : le glucose rajouté permet une nouvelle prise en charge par la calnexine.",
+      "choices": [
+        "Une glucosyltransférase lui rajoute un glucose pour que la calnexine la reconnaisse",
+        "La signal peptidase la coupe",
+        "Elle part directement vers le Golgi",
+        "L'OST lui retire tout son motif sucré"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch9-q-008",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "N-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "De quoi est fait le motif sucré porté par le dolichol ?",
+      "explanation": "La N-acétylgalactosamine concerne la O-glycosylation.",
+      "choices": [
+        "1 N-acétylgalactosamine",
+        "2 N-acétylglucosamines",
+        "3 riboses",
+        "De nombreux mannoses",
+        "3 glucoses"
+      ],
+      "correct": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch9-q-009",
+      "chapter": "ch9",
+      "section": "ch9.3",
+      "difficulty": 2,
+      "tags": [
+        "O-glycosylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Sur quels acides aminés les sucres se fixent-ils dans la O-glycosylation ?",
+      "explanation": "Tous portent un groupement hydroxyle. L'asparagine est la cible de la N-glycosylation.",
+      "choices": [
+        "Hydroxylysine",
+        "Thréonine",
+        "Asparagine",
+        "Hydroxyproline",
+        "Sérine"
+      ],
+      "correct": [
+        0,
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch9-q-010",
+      "chapter": "ch9",
+      "section": "ch9.4",
+      "difficulty": 3,
+      "tags": [
+        "PDI",
+        "pont disulfure",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Quelle est la fonction générale de la PDI ou des protéines de la famille DsbC ? Que se passe-t-il si elles ne peuvent pas intervenir ?",
+      "explanation": "Elles assistent la formation des ponts disulfures corrects et corrigent les mauvais, ce qui aide la protéine à bien se reployer. (Le document dit « PID » et la situe chez les bactéries : ce sont les Dsb qui sont bactériennes, la PDI se trouve dans le RE des eucaryotes.) Sans elles, la protéine peut mal se reployer et former des agrégats. S'ils ne sont pas éliminés, ces agrégats peuvent entraîner des pathologies, comme les maladies à prions (vache folle, Creutzfeldt-Jakob), avec dégénérescence du système nerveux central.",
+      "model_answer": "Elles assistent la formation des ponts disulfures corrects et corrigent les mauvais, ce qui aide la protéine à bien se reployer. (Le document dit « PID » et la situe chez les bactéries : ce sont les Dsb qui sont bactériennes, la PDI se trouve dans le RE des eucaryotes.) Sans elles, la protéine peut mal se reployer et former des agrégats. S'ils ne sont pas éliminés, ces agrégats peuvent entraîner des pathologies, comme les maladies à prions (vache folle, Creutzfeldt-Jakob), avec dégénérescence du système nerveux central.",
+      "key_points": [
+        "Formation et correction des ponts disulfures",
+        "Aide au bon reploiement",
+        "Sinon : mauvais reploiement et agrégats",
+        "Pathologies possibles, ex. maladies à prions"
+      ]
+    },
+    {
+      "id": "bc-ch9-q-011",
+      "chapter": "ch9",
+      "section": "ch9.4",
+      "difficulty": 3,
+      "tags": [
+        "DsbC",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quel est le rôle de DsbC et DsbG ?",
+      "explanation": "",
+      "choices": [
+        "Ajouter des sucres sur l'asparagine",
+        "Phosphoryler les sérines",
+        "Corriger les mauvais ponts disulfures",
+        "Marquer les protéines à dégrader"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch9-q-012",
+      "chapter": "ch9",
+      "section": "ch9.2",
+      "difficulty": 3,
+      "tags": [
+        "flippase"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "type": "qcm",
+      "question": "Comment les sucres pris dans le cytosol arrivent-ils dans le lumen du RE ?",
+      "explanation": "Le dolichol est chargé de sucres dans le cytosol puis bascule.",
+      "choices": [
+        "Une flippase retourne le dolichol et sa partie glycosylée",
+        "La calnexine les transporte un par un",
+        "Ils passent par le protéasome",
+        "Des vésicules du Golgi les apportent"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch9-q-013",
+      "chapter": "ch9",
+      "section": "ch9.3",
+      "difficulty": 3,
+      "tags": [
+        "O-glycosylation"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "qcm",
+      "question": "Quel sucre se lie à l'oxygène de la sérine ou de la thréonine en premier dans la O-glycosylation ?",
+      "explanation": "Les sucres arrivent sous forme de dérivés nucléoside diphosphate, dont l'énergie sert à la liaison.",
+      "choices": [
+        "Le mannose",
+        "Le ribose",
+        "La N-acétylgalactosamine",
+        "Le glucose"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch9-q-014",
+      "chapter": "ch9",
+      "section": "ch9.4",
+      "difficulty": 3,
+      "tags": [
+        "pont disulfure"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "La formation d'un pont disulfure est une réaction d'oxydoréduction.",
+      "explanation": "Elle se fait par échange d'électrons et de protons, dans un compartiment oxydant. (Le document cite le Golgi ; la PDI agit dans le RE.)",
+      "answer": true
+    },
+    {
+      "id": "bc-ch9-q-015",
+      "chapter": "ch9",
+      "section": "ch9.5",
+      "difficulty": 4,
+      "tags": [
+        "ancre GPI"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 6
+        }
+      ],
+      "type": "qcm",
+      "question": "Quelle enzyme coupe la partie transmembranaire de la protéine lors de la pose de l'ancre lipidique ?",
+      "explanation": "Elle reconnaît une séquence type dans le lumen du RE. (Orthographiée « transmidase » dans le document.)",
+      "choices": [
+        "La glucosidase",
+        "La signal peptidase",
+        "L'ubiquitine ligase",
+        "La transamidase"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch10-q-001",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 4,
+      "tags": [
+        "tirette à leucine",
+        "doigt de zinc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Expliquez ce que sont les doigts de zinc et les tirettes à leucine.",
+      "explanation": "Ce sont des motifs protéiques qui se lient à l'ADN. Tirette à leucine (ex. CREB) : association de 2 hélices alpha. Dans la première région, elles sont parallèles et maintenues par effet hydrophobe grâce à une leucine tous les 7 résidus (2 tours d'hélice). Dans la deuxième, elles se séparent, et leurs groupements basiques chargés + interagissent avec les phosphates de l'ADN. Doigt de zinc : une hélice et 2 feuillets antiparallèles repliés autour d'un ion Zn2+ lié à 2 cystéines et 2 histidines (ou à 4 cystéines). Ce domaine compact s'insère dans le grand sillon de l'ADN.",
+      "model_answer": "Ce sont des motifs protéiques qui se lient à l'ADN. Tirette à leucine (ex. CREB) : association de 2 hélices alpha. Dans la première région, elles sont parallèles et maintenues par effet hydrophobe grâce à une leucine tous les 7 résidus (2 tours d'hélice). Dans la deuxième, elles se séparent, et leurs groupements basiques chargés + interagissent avec les phosphates de l'ADN. Doigt de zinc : une hélice et 2 feuillets antiparallèles repliés autour d'un ion Zn2+ lié à 2 cystéines et 2 histidines (ou à 4 cystéines). Ce domaine compact s'insère dans le grand sillon de l'ADN.",
+      "key_points": [
+        "Motifs de liaison à l'ADN",
+        "Tirette : 2 hélices, une leucine tous les 7 résidus, effet hydrophobe",
+        "Régions basiques (+) avec les phosphates (-)",
+        "Doigt : 1 hélice + 2 feuillets antiparallèles autour de Zn2+",
+        "Zn2+ lié à 2 Cys + 2 His, ou 4 Cys",
+        "Insertion dans le grand sillon"
+      ]
+    },
+    {
+      "id": "bc-ch10-q-002",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 2,
+      "tags": [
+        "tirette à leucine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Tous les combien de résidus trouve-t-on une leucine dans une tirette à leucine ?",
+      "explanation": "7 résidus correspondent à 2 tours d'hélice : les leucines sont du même côté.",
+      "choices": [
+        "10",
+        "3",
+        "7",
+        "4"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch10-q-003",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 3,
+      "tags": [
+        "tirette à leucine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Qu'est-ce qui stabilise l'association des deux hélices d'une tirette à leucine ?",
+      "explanation": "Les faces hydrophobes sont maintenues l'une contre l'autre. L'ion Zn2+ concerne les doigts de zinc.",
+      "choices": [
+        "Des ponts disulfures",
+        "Des liaisons avec le GTP",
+        "Un ion Zn2+",
+        "L'effet hydrophobe entre leurs leucines"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch10-q-004",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 3,
+      "tags": [
+        "tirette à leucine",
+        "ADN",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Avec quelle partie de l'ADN les régions basiques de la tirette à leucine interagissent-elles ?",
+      "explanation": "Charges + de la protéine et charges - des phosphates.",
+      "choices": [
+        "Les groupements hydroxyles du sucre",
+        "Les groupements phosphates",
+        "Les liaisons hydrogène entre les bases",
+        "L'extrémité 3' uniquement"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch10-q-005",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 4,
+      "tags": [
+        "CREB",
+        "tirette à leucine",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "CREB interagit avec l'ADN grâce à des motifs structuraux spécifiques. Quels sont-ils, qu'est-ce qui les stabilise, et avec quelle partie de l'ADN interagissent-ils ?",
+      "explanation": "Le motif est la tirette à leucine (leucine zipper) : deux hélices alpha associées, parallèles dans leur première partie. Une leucine tous les 7 résidus (2 tours d'hélice) crée des faces hydrophobes, maintenues ensemble par effet hydrophobe. Plus bas, les hélices s'écartent et leurs groupements basiques, chargés positivement, interagissent avec les groupements phosphates de l'ADN.",
+      "model_answer": "Le motif est la tirette à leucine (leucine zipper) : deux hélices alpha associées, parallèles dans leur première partie. Une leucine tous les 7 résidus (2 tours d'hélice) crée des faces hydrophobes, maintenues ensemble par effet hydrophobe. Plus bas, les hélices s'écartent et leurs groupements basiques, chargés positivement, interagissent avec les groupements phosphates de l'ADN.",
+      "key_points": [
+        "Tirette à leucine : 2 hélices alpha",
+        "Une leucine tous les 7 résidus",
+        "Effet hydrophobe",
+        "Groupements basiques (+) et phosphates de l'ADN"
+      ]
+    },
+    {
+      "id": "bc-ch10-q-006",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 2,
+      "tags": [
+        "doigt de zinc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "À quels acides aminés l'ion Zn2+ d'un doigt de zinc est-il lié ?",
+      "explanation": "",
+      "choices": [
+        "4 lysines",
+        "2 cystéines et 2 histidines, ou 4 cystéines",
+        "2 asparagines et 2 thréonines",
+        "2 leucines et 2 sérines, ou 4 leucines"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch10-q-007",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 2,
+      "tags": [
+        "doigt de zinc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Où le doigt de zinc s'insère-t-il dans l'ADN ?",
+      "explanation": "",
+      "choices": [
+        "Entre les deux brins séparés",
+        "À l'extrémité 5'",
+        "Dans le petit sillon",
+        "Dans le grand sillon"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch10-q-008",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 3,
+      "tags": [
+        "doigt de zinc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Dessinez schématiquement un doigt de zinc. Quel est le type de liaison entre le zinc et les acides aminés, et avec quels acides aminés ?",
+      "explanation": "Schéma : la chaîne forme une boucle en doigt, tenue à sa base par un ion Zn2+ relié à 4 résidus. La liaison est de type complexe (coordination). Les résidus sont 2 cystéines et 2 histidines, ou bien 4 cystéines. Cela provoque le repli de la séquence sur elle-même.",
+      "model_answer": "Schéma : la chaîne forme une boucle en doigt, tenue à sa base par un ion Zn2+ relié à 4 résidus. La liaison est de type complexe (coordination). Les résidus sont 2 cystéines et 2 histidines, ou bien 4 cystéines. Cela provoque le repli de la séquence sur elle-même.",
+      "key_points": [
+        "Boucle en doigt autour de Zn2+",
+        "Liaison de type complexe",
+        "2 Cys + 2 His, ou 4 Cys"
+      ]
+    },
+    {
+      "id": "bc-ch10-q-009",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 2,
+      "tags": [
+        "doigt de zinc"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Un doigt de zinc combine une hélice et deux feuillets antiparallèles.",
+      "explanation": "",
+      "answer": true
+    },
+    {
+      "id": "bc-ch10-q-010",
+      "chapter": "ch10",
+      "section": "ch10.1",
+      "difficulty": 3,
+      "tags": [
+        "CREB"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "type": "qcm",
+      "question": "De quoi dépend la régulation de la transcription par CREB ?",
+      "explanation": "",
+      "choices": [
+        "Du nombre de ribosomes",
+        "De la concentration en AMPc",
+        "Du pH du lysosome",
+        "De la concentration en Zn2+"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch10-q-011",
+      "chapter": "ch10",
+      "section": "ch10.2",
+      "difficulty": 2,
+      "tags": [
+        "doigt de zinc"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 7
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "Ou bien à 4 cystéines.",
+      "text": "Dans un doigt de zinc, l'ion Zn2+ est lié à 2 {{1}} et 2 {{2}}.",
+      "blanks": [
+        {
+          "answers": [
+            "cystéines",
+            "cystéine",
+            "Cys"
+          ]
+        },
+        {
+          "answers": [
+            "histidines",
+            "histidine",
+            "His"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch11-q-001",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 4,
+      "tags": [
+        "GPCR",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Qu'est-ce que les GPCR ? Expliquez leur rôle dans la signalisation intracellulaire.",
+      "explanation": "Les GPCR (G protein coupled receptors) sont des protéines transmembranaires couplées, sur la face cytoplasmique, à une protéine G faite de 3 sous-unités α, β et γ. Au repos, la protéine G porte un GDP. Quand l'hormone se fixe à l'extérieur, le GDP est échangé contre un GTP et la sous-unité Gα est libérée. Gα agit sur une protéine effectrice, qui produit vite et en grande quantité des messagers secondaires. Exemple : l'adénylcyclase produit l'AMPc à partir d'ATP, et l'AMPc déclenche une cascade (kinases, canaux ioniques, facteurs de transcription).",
+      "model_answer": "Les GPCR (G protein coupled receptors) sont des protéines transmembranaires couplées, sur la face cytoplasmique, à une protéine G faite de 3 sous-unités α, β et γ. Au repos, la protéine G porte un GDP. Quand l'hormone se fixe à l'extérieur, le GDP est échangé contre un GTP et la sous-unité Gα est libérée. Gα agit sur une protéine effectrice, qui produit vite et en grande quantité des messagers secondaires. Exemple : l'adénylcyclase produit l'AMPc à partir d'ATP, et l'AMPc déclenche une cascade (kinases, canaux ioniques, facteurs de transcription).",
+      "key_points": [
+        "Récepteurs transmembranaires couplés à une protéine G",
+        "Protéine G : α, β, γ",
+        "Échange GDP vers GTP, libération de Gα",
+        "Protéine effectrice et messagers secondaires",
+        "Exemple : adénylcyclase, AMPc, kinases"
+      ]
+    },
+    {
+      "id": "bc-ch11-q-002",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 2,
+      "tags": [
+        "protéine G",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Que se passe-t-il sur la protéine G quand l'hormone se fixe au récepteur ?",
+      "explanation": "GDP au repos, GTP à l'état activé. La sous-unité α est alors libérée.",
+      "choices": [
+        "Elle hydrolyse de l'AMPc",
+        "Elle échange son GTP contre un GDP",
+        "Elle échange son GDP contre un GTP",
+        "Elle quitte la cellule"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch11-q-003",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 2,
+      "tags": [
+        "protéine G",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle sous-unité de la protéine G active l'adénylcyclase ?",
+      "explanation": "Gα est libérée après fixation du GTP.",
+      "choices": [
+        "γ",
+        "β",
+        "α",
+        "Aucune : c'est l'hormone elle-même"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch11-q-004",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 5,
+      "tags": [
+        "AMPc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Décrivez la voie de signalisation de l'AMP cyclique.",
+      "explanation": "1. L'hormone se fixe sur un GPCR (7 hélices transmembranaires), ce qui modifie légèrement l'alignement des hélices et l'interaction avec la protéine G. 2. La protéine G échange son GDP contre un GTP et libère Gα. 3. Gα active l'adénylcyclase, sur la face interne de la membrane plasmique. 4. L'adénylcyclase produit beaucoup d'AMPc à partir d'ATP : le signal est amplifié. 5. L'AMPc active des kinases, qui phosphorylent par exemple CREB. 6. CREB se lie à l'ADN et régule la transcription : c'est l'effet physiologique de l'hormone.",
+      "model_answer": "1. L'hormone se fixe sur un GPCR (7 hélices transmembranaires), ce qui modifie légèrement l'alignement des hélices et l'interaction avec la protéine G. 2. La protéine G échange son GDP contre un GTP et libère Gα. 3. Gα active l'adénylcyclase, sur la face interne de la membrane plasmique. 4. L'adénylcyclase produit beaucoup d'AMPc à partir d'ATP : le signal est amplifié. 5. L'AMPc active des kinases, qui phosphorylent par exemple CREB. 6. CREB se lie à l'ADN et régule la transcription : c'est l'effet physiologique de l'hormone.",
+      "key_points": [
+        "Hormone sur GPCR",
+        "GDP remplacé par GTP, Gα libérée",
+        "Adénylcyclase : ATP donne AMPc",
+        "Amplification du signal",
+        "Kinases, phosphorylation de CREB",
+        "Régulation de la transcription"
+      ]
+    },
+    {
+      "id": "bc-ch11-q-005",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "adénylcyclase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "À partir de quelle molécule l'adénylcyclase forme-t-elle l'AMPc ?",
+      "explanation": "Le GTP active la protéine G, mais l'AMPc vient de l'ATP.",
+      "choices": [
+        "Le NADPH",
+        "Le GTP",
+        "L'ATP",
+        "Le GDP"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch11-q-006",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 3,
+      "tags": [
+        "AMPc",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 3,
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "L'hormone se fixe au GPCR, la protéine G échange son GDP contre un {{1}}, la sous-unité {{2}} active l'adénylcyclase, qui produit l'{{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "GTP"
+          ]
+        },
+        {
+          "answers": [
+            "alpha",
+            "α",
+            "Gα"
+          ]
+        },
+        {
+          "answers": [
+            "AMPc",
+            "AMP cyclique"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch11-q-007",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "CREB",
+        "phosphorylation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Quel type de modification post-traductionnelle active la protéine CREB ? Sur quels acides aminés cette modification peut-elle avoir lieu ?",
+      "explanation": "La phosphorylation. Elle peut avoir lieu sur une sérine (Ser, S), une thréonine (Thr, T) ou une tyrosine (Tyr, Y).",
+      "model_answer": "La phosphorylation. Elle peut avoir lieu sur une sérine (Ser, S), une thréonine (Thr, T) ou une tyrosine (Tyr, Y).",
+      "key_points": [
+        "Phosphorylation",
+        "Sérine, thréonine ou tyrosine"
+      ]
+    },
+    {
+      "id": "bc-ch11-q-008",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "CREB",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle modification active la protéine CREB ?",
+      "explanation": "Elle est réalisée par des kinases activées par l'AMPc.",
+      "choices": [
+        "L'ubiquitinylation",
+        "L'ajout d'une ancre GPI",
+        "La N-glycosylation",
+        "La phosphorylation"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch11-q-009",
+      "chapter": "ch11",
+      "section": "ch11.3",
+      "difficulty": 3,
+      "tags": [
+        "7TM",
+        "récepteurs",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Parlez des récepteurs 7TM.",
+      "explanation": "Ce sont des récepteurs de la membrane plasmique. Un récepteur membranaire a 3 parties : un domaine extracellulaire qui lie l'hormone spécifique, un domaine transmembranaire hydrophobe et un domaine intracellulaire. Les récepteurs 7TM, ou GPCR, ont 7 hélices transmembranaires qui les fixent dans la membrane, et leur domaine intracellulaire lie une protéine G, premier relais du signal. (Le document écrit que le ligand « peut entrer dans la cellule » : c'est une faute, un récepteur membranaire sert justement quand le ligand n'y entre pas.)",
+      "model_answer": "Ce sont des récepteurs de la membrane plasmique. Un récepteur membranaire a 3 parties : un domaine extracellulaire qui lie l'hormone spécifique, un domaine transmembranaire hydrophobe et un domaine intracellulaire. Les récepteurs 7TM, ou GPCR, ont 7 hélices transmembranaires qui les fixent dans la membrane, et leur domaine intracellulaire lie une protéine G, premier relais du signal. (Le document écrit que le ligand « peut entrer dans la cellule » : c'est une faute, un récepteur membranaire sert justement quand le ligand n'y entre pas.)",
+      "key_points": [
+        "Domaine extracellulaire : lie l'hormone",
+        "Domaine transmembranaire hydrophobe : 7 hélices",
+        "Domaine intracellulaire : lie la protéine G"
+      ]
+    },
+    {
+      "id": "bc-ch11-q-010",
+      "chapter": "ch11",
+      "section": "ch11.3",
+      "difficulty": 1,
+      "tags": [
+        "7TM",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Combien d'hélices transmembranaires possède un GPCR ?",
+      "explanation": "D'où leur nom de récepteurs 7TM.",
+      "choices": [
+        "10",
+        "3",
+        "4",
+        "7"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch11-q-011",
+      "chapter": "ch11",
+      "section": "ch11.3",
+      "difficulty": 2,
+      "tags": [
+        "récepteurs",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Quels sont les 3 domaines d'un récepteur membranaire ?",
+      "explanation": "Extracellulaire : liaison de l'hormone. Transmembranaire : hydrophobe. Intracellulaire : transmission du signal.",
+      "choices": [
+        "Nucléaire",
+        "Intracellulaire",
+        "Extracellulaire",
+        "Mitochondrial",
+        "Transmembranaire"
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch11-q-012",
+      "chapter": "ch11",
+      "section": "ch11.1",
+      "difficulty": 2,
+      "tags": [
+        "protéine G"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Au repos, la protéine G porte une molécule de GTP.",
+      "explanation": "Elle porte un GDP au repos et un GTP à l'état activé.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch11-q-013",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 2,
+      "tags": [
+        "AMPc"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Un seul signal hormonal permet de produire une grande quantité d'AMPc.",
+      "explanation": "Le signal est amplifié.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch11-q-014",
+      "chapter": "ch11",
+      "section": "ch11.2",
+      "difficulty": 3,
+      "tags": [
+        "AMPc"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        }
+      ],
+      "type": "qrm",
+      "question": "Que peut déclencher l'AMPc dans la cellule ?",
+      "explanation": "",
+      "choices": [
+        "La phosphorylation de protéines",
+        "L'activation de canaux ioniques",
+        "L'activation de facteurs de transcription",
+        "La formation d'ATP à partir de GTP"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bc-ch12-q-001",
+      "chapter": "ch12",
+      "section": "ch12.1",
+      "difficulty": 4,
+      "tags": [
+        "glucose 6-phosphate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Le glucose 6-phosphate (G-6P) : en quoi est-il transformé (1) dans un muscle en exercice, (2) dans un adipocyte qui synthétise des acides gras, (3) dans le foie sous l'action du glucagon ? Citez la voie métabolique.",
+      "explanation": "(1) En fructose 6-phosphate, par la phosphoglucose isomérase : glycolyse, pour produire l'ATP du travail musculaire. (2) En 6-phosphoglucono-lactone, par la G6P déshydrogénase : voie des pentoses phosphates, qui produit le NADPH nécessaire à la synthèse des acides gras. (3) En glucose, par déphosphorylation : néoglucogenèse ; le glucose est sécrété pour restaurer la concentration sanguine. Le document ne nomme pas l'enzyme de l'étape (3) : à compléter avec ton cours. L'énoncé demande aussi de dessiner les structures.",
+      "model_answer": "(1) En fructose 6-phosphate, par la phosphoglucose isomérase : glycolyse, pour produire l'ATP du travail musculaire. (2) En 6-phosphoglucono-lactone, par la G6P déshydrogénase : voie des pentoses phosphates, qui produit le NADPH nécessaire à la synthèse des acides gras. (3) En glucose, par déphosphorylation : néoglucogenèse ; le glucose est sécrété pour restaurer la concentration sanguine. Le document ne nomme pas l'enzyme de l'étape (3) : à compléter avec ton cours. L'énoncé demande aussi de dessiner les structures.",
+      "key_points": [
+        "Muscle : fructose 6-P, phosphoglucose isomérase, glycolyse",
+        "Adipocyte : 6-phosphoglucono-lactone, voie des pentoses phosphates, NADPH",
+        "Foie + glucagon : glucose sécrété, néoglucogenèse"
+      ]
+    },
+    {
+      "id": "bc-ch12-q-002",
+      "chapter": "ch12",
+      "section": "ch12.1",
+      "difficulty": 2,
+      "tags": [
+        "glucose 6-phosphate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans une cellule de muscle en exercice, en quoi le G-6P est-il transformé ?",
+      "explanation": "C'est la phosphoglucose isomérase, dans la glycolyse.",
+      "choices": [
+        "En glucose libre sécrété",
+        "En 6-phosphoglucono-lactone",
+        "En oxaloacétate",
+        "En fructose 6-phosphate"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch12-q-003",
+      "chapter": "ch12",
+      "section": "ch12.1",
+      "difficulty": 2,
+      "tags": [
+        "glucose 6-phosphate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans le foie stimulé par le glucagon, que devient le G-6P ?",
+      "explanation": "Cela restaure la concentration sanguine de glucose.",
+      "choices": [
+        "Il est stocké en triglycérides",
+        "Il est déphosphorylé en glucose, qui est sécrété",
+        "Il est transformé en acétyl-CoA puis en citrate",
+        "Il est transformé en lactate"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch12-q-004",
+      "chapter": "ch12",
+      "section": "ch12.1",
+      "difficulty": 3,
+      "tags": [
+        "glucose 6-phosphate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 9
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Pourquoi un adipocyte qui synthétise des acides gras envoie-t-il le G-6P dans la voie des pentoses phosphates ?",
+      "explanation": "Le NADPH est nécessaire à la synthèse des acides gras.",
+      "choices": [
+        "Pour produire de l'AMPc",
+        "Pour produire du NADPH",
+        "Pour sécréter du glucose",
+        "Pour produire du FADH2"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch12-q-005",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 5,
+      "tags": [
+        "acétyl-CoA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "L'acétyl-CoA : (1) par quelles voies est-il produit et quand ? (2) Que devient-il dans un muscle en exercice, (3) avec un régime hypercalorique, (4) dans le foie en jeûne ?",
+      "explanation": "(1) À partir du pyruvate issu de la glycolyse, par la pyruvate déshydrogénase, quand la charge énergétique baisse et que glucose et O2 sont suffisants ; par la bêta-oxydation des acides gras dans les mitochondries, surtout quand glucose et glycogène sont faibles ; à partir des corps cétoniques en jeûne prolongé (ex. cerveau). (2) Il se condense avec l'oxaloacétate pour donner du citrate, par la citrate synthase, dans la matrice mitochondriale : 1re réaction du cycle de Krebs. (3) Il sert à la synthèse des acides gras dans le tissu adipeux, en partie transformé en malonyl-CoA. (4) Il est converti en corps cétoniques (acétoacétate, hydroxybutyrate), car l'oxaloacétate part vers la néoglucogenèse. Libérés par le foie, ils sont reconvertis en acétyl-CoA par des organes comme le cerveau. L'énoncé demande aussi de dessiner la structure de l'acétyl-CoA, que le document ne donne pas.",
+      "model_answer": "(1) À partir du pyruvate issu de la glycolyse, par la pyruvate déshydrogénase, quand la charge énergétique baisse et que glucose et O2 sont suffisants ; par la bêta-oxydation des acides gras dans les mitochondries, surtout quand glucose et glycogène sont faibles ; à partir des corps cétoniques en jeûne prolongé (ex. cerveau). (2) Il se condense avec l'oxaloacétate pour donner du citrate, par la citrate synthase, dans la matrice mitochondriale : 1re réaction du cycle de Krebs. (3) Il sert à la synthèse des acides gras dans le tissu adipeux, en partie transformé en malonyl-CoA. (4) Il est converti en corps cétoniques (acétoacétate, hydroxybutyrate), car l'oxaloacétate part vers la néoglucogenèse. Libérés par le foie, ils sont reconvertis en acétyl-CoA par des organes comme le cerveau. L'énoncé demande aussi de dessiner la structure de l'acétyl-CoA, que le document ne donne pas.",
+      "key_points": [
+        "Pyruvate déshydrogénase (glycolyse)",
+        "Bêta-oxydation",
+        "Corps cétoniques (jeûne prolongé)",
+        "Muscle : citrate, citrate synthase, matrice mitochondriale",
+        "Régime riche : acides gras, malonyl-CoA, tissu adipeux",
+        "Jeûne : corps cétoniques, carburant du cerveau"
+      ]
+    },
+    {
+      "id": "bc-ch12-q-006",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "acétyl-CoA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "À partir de quoi l'acétyl-CoA peut-il être produit ?",
+      "explanation": "Les deux premières voies sont les plus courantes.",
+      "choices": [
+        "Le pyruvate",
+        "Le ribose 5-phosphate",
+        "Les acides gras (bêta-oxydation)",
+        "Les corps cétoniques",
+        "L'AMPc"
+      ],
+      "correct": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch12-q-007",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "acétyl-CoA",
+        "citrate synthase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle enzyme condense l'acétyl-CoA avec l'oxaloacétate ?",
+      "explanation": "Le produit est le citrate : 1re réaction du cycle de Krebs.",
+      "choices": [
+        "La malate déshydrogénase",
+        "La pyruvate carboxylase",
+        "La citrate synthase",
+        "La pyruvate déshydrogénase"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch12-q-008",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "acétyl-CoA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Où l'acétyl-CoA se condense-t-il avec l'oxaloacétate ?",
+      "explanation": "",
+      "choices": [
+        "Dans le noyau",
+        "Dans le cytosol",
+        "Dans la matrice mitochondriale",
+        "Dans le lumen du RE"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch12-q-009",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 3,
+      "tags": [
+        "acétyl-CoA",
+        "jeûne",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Pourquoi le foie en jeûne transforme-t-il l'acétyl-CoA en corps cétoniques ?",
+      "explanation": "Sans oxaloacétate disponible, l'acétyl-CoA ne peut plus entrer dans le cycle de Krebs et s'accumule.",
+      "choices": [
+        "Le NADPH est épuisé",
+        "L'oxaloacétate est utilisé par la néoglucogenèse",
+        "La citrate synthase est détruite",
+        "L'oxygène manque"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch12-q-010",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "acétyl-CoA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Avec un régime hypercalorique, vers quelle voie l'acétyl-CoA est-il dirigé ?",
+      "explanation": "Il est en partie transformé en malonyl-CoA.",
+      "choices": [
+        "La dégradation du glycogène dans le muscle",
+        "La synthèse des acides gras dans le tissu adipeux",
+        "La formation de corps cétoniques dans le foie",
+        "La néoglucogenèse dans le cerveau"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch12-q-011",
+      "chapter": "ch12",
+      "section": "ch12.3",
+      "difficulty": 4,
+      "tags": [
+        "PKA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "La protéine kinase A (PKA) : (1) quelle est son activité catalytique ? (2) Quel est son activateur ? (3) Donnez un exemple d'hormone qui l'active et la voie métabolique régulée.",
+      "explanation": "(1) Elle phosphoryle des protéines, en utilisant l'ATP comme donneur de groupement phosphate. (2) Son activateur est l'AMP cyclique. (3) Le glucagon active la PKA dans le foie et déclenche la dégradation du glycogène pour restaurer la concentration sanguine de glucose. Autres réponses possibles : la glycogène synthase phosphorylée est inhibée ; l'adrénaline fait dégrader le glycogène dans les muscles ; adrénaline et glucagon stimulent la dégradation des triglycérides dans les adipocytes.",
+      "model_answer": "(1) Elle phosphoryle des protéines, en utilisant l'ATP comme donneur de groupement phosphate. (2) Son activateur est l'AMP cyclique. (3) Le glucagon active la PKA dans le foie et déclenche la dégradation du glycogène pour restaurer la concentration sanguine de glucose. Autres réponses possibles : la glycogène synthase phosphorylée est inhibée ; l'adrénaline fait dégrader le glycogène dans les muscles ; adrénaline et glucagon stimulent la dégradation des triglycérides dans les adipocytes.",
+      "key_points": [
+        "Phosphoryle des protéines, ATP donneur de phosphate",
+        "Activateur : AMPc",
+        "Glucagon dans le foie : dégradation du glycogène",
+        "Ou adrénaline dans le muscle, ou triglycérides dans l'adipocyte"
+      ]
+    },
+    {
+      "id": "bc-ch12-q-012",
+      "chapter": "ch12",
+      "section": "ch12.3",
+      "difficulty": 1,
+      "tags": [
+        "PKA",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle molécule active la PKA ?",
+      "explanation": "",
+      "choices": [
+        "Le NADH",
+        "L'AMP cyclique",
+        "Le glucose 6-phosphate",
+        "Le fructose 2,6-bisphosphate"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch12-q-013",
+      "chapter": "ch12",
+      "section": "ch12.3",
+      "difficulty": 3,
+      "tags": [
+        "PKA",
+        "glycogène synthase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quel est l'effet de la phosphorylation de la glycogène synthase via la PKA ?",
+      "explanation": "C'est cohérent avec le glucagon : on dégrade le glycogène et on arrête d'en faire.",
+      "choices": [
+        "Elle est dégradée par le protéasome",
+        "Elle produit du lactate",
+        "Elle est inhibée : la synthèse de glycogène est bloquée",
+        "Elle est activée : le glycogène s'accumule"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch12-q-014",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 5,
+      "tags": [
+        "pyruvate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Le pyruvate : en quoi est-il transformé (1) dans un muscle en exercice, (2) dans un tissu privé d'oxygène, (3) dans le foie en jeûne ? Donnez l'enzyme et la voie.",
+      "explanation": "(1) En acétyl-CoA, par la pyruvate déshydrogénase, dans la matrice mitochondriale : alimente le cycle de Krebs et la production d'ATP via la chaîne de transport des électrons. (2) En lactate, par la lactate déshydrogénase. (3) En oxaloacétate, par la pyruvate carboxylase (pyruvate + bicarbonate), dans la mitochondrie : alimente la néoglucogenèse. L'énoncé demande aussi la structure du pyruvate et les cofacteurs, que le document ne donne pas.",
+      "model_answer": "(1) En acétyl-CoA, par la pyruvate déshydrogénase, dans la matrice mitochondriale : alimente le cycle de Krebs et la production d'ATP via la chaîne de transport des électrons. (2) En lactate, par la lactate déshydrogénase. (3) En oxaloacétate, par la pyruvate carboxylase (pyruvate + bicarbonate), dans la mitochondrie : alimente la néoglucogenèse. L'énoncé demande aussi la structure du pyruvate et les cofacteurs, que le document ne donne pas.",
+      "key_points": [
+        "Avec O2 : acétyl-CoA, pyruvate déshydrogénase, matrice mitochondriale",
+        "Sans O2 : lactate, lactate déshydrogénase",
+        "Foie en jeûne : oxaloacétate, pyruvate carboxylase, néoglucogenèse"
+      ]
+    },
+    {
+      "id": "bc-ch12-q-015",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 2,
+      "tags": [
+        "pyruvate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Dans un tissu privé d'oxygène, en quoi le pyruvate est-il transformé ?",
+      "explanation": "Par la lactate déshydrogénase.",
+      "choices": [
+        "En glycérol",
+        "En acétyl-CoA",
+        "En lactate",
+        "En citrate"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch12-q-016",
+      "chapter": "ch12",
+      "section": "ch12.4",
+      "difficulty": 2,
+      "tags": [
+        "pyruvate déshydrogénase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle enzyme transforme le pyruvate en acétyl-CoA ?",
+      "explanation": "Dans la matrice mitochondriale.",
+      "choices": [
+        "La pyruvate déshydrogénase",
+        "La lactate déshydrogénase",
+        "La citrate synthase",
+        "La pyruvate carboxylase"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch12-q-017",
+      "chapter": "ch12",
+      "section": "ch12.5",
+      "difficulty": 3,
+      "tags": [
+        "allostérie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "(1) Définissez le mode d'action d'un régulateur allostérique. (2) Donnez un exemple dans le métabolisme du glucose.",
+      "explanation": "(1) C'est une molécule qui se lie à un domaine régulateur de l'enzyme, différent du site catalytique, et en modifie la conformation, donc l'activité catalytique. Négatif : il inhibe. Positif : il active. (2) Négatif : le glucose 6-phosphate sur l'hexokinase. Positif : le fructose 2,6-bisphosphate sur la phosphofructokinase. Les deux enzymes sont dans la glycolyse.",
+      "model_answer": "(1) C'est une molécule qui se lie à un domaine régulateur de l'enzyme, différent du site catalytique, et en modifie la conformation, donc l'activité catalytique. Négatif : il inhibe. Positif : il active. (2) Négatif : le glucose 6-phosphate sur l'hexokinase. Positif : le fructose 2,6-bisphosphate sur la phosphofructokinase. Les deux enzymes sont dans la glycolyse.",
+      "key_points": [
+        "Se lie à un domaine différent du site catalytique",
+        "Modifie la conformation et l'activité",
+        "Négatif : G-6P sur l'hexokinase",
+        "Positif : F-2,6-BP sur la PFK"
+      ]
+    },
+    {
+      "id": "bc-ch12-q-018",
+      "chapter": "ch12",
+      "section": "ch12.5",
+      "difficulty": 2,
+      "tags": [
+        "allostérie",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Où se lie un régulateur allostérique ?",
+      "explanation": "",
+      "choices": [
+        "Dans le site catalytique",
+        "Sur le substrat",
+        "Sur l'ARNm de l'enzyme",
+        "Sur un domaine différent du site catalytique"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch12-q-019",
+      "chapter": "ch12",
+      "section": "ch12.5",
+      "difficulty": 3,
+      "tags": [
+        "allostérie",
+        "PFK",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quel est l'effet du fructose 2,6-bisphosphate sur la phosphofructokinase ?",
+      "explanation": "L'ATP, lui, inhibe la PFK.",
+      "choices": [
+        "Il l'inhibe (régulateur allostérique négatif)",
+        "Il la phosphoryle",
+        "Il est son produit",
+        "Il l'active (régulateur allostérique positif)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch12-q-020",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 2,
+      "tags": [
+        "bêta-oxydation"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "La bêta-oxydation est surtout active quand les réserves de glucose et de glycogène sont élevées.",
+      "explanation": "Elle est active surtout quand ces réserves sont faibles et que la charge énergétique diminue.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch12-q-021",
+      "chapter": "ch12",
+      "section": "ch12.2",
+      "difficulty": 4,
+      "tags": [
+        "corps cétoniques"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        }
+      ],
+      "type": "qcm",
+      "question": "Quelle enzyme aide à reconvertir les corps cétoniques en acétyl-CoA dans les organes utilisateurs ?",
+      "explanation": "",
+      "choices": [
+        "Une CoA transférase",
+        "La citrate synthase",
+        "La glycogène phosphorylase",
+        "La pyruvate carboxylase"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch12-q-022",
+      "chapter": "ch12",
+      "section": "ch12.3",
+      "difficulty": 3,
+      "tags": [
+        "PKA",
+        "hormones"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "type": "qrm",
+      "question": "Quelles hormones activent la voie de la PKA dans les adipocytes et stimulent la dégradation des triglycérides ?",
+      "explanation": "",
+      "choices": [
+        "L'adrénaline",
+        "Le glucagon",
+        "La calnexine",
+        "La vitamine C"
+      ],
+      "correct": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bc-ch13-q-001",
+      "chapter": "ch13",
+      "section": "ch13.1",
+      "difficulty": 2,
+      "tags": [
+        "hexokinase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Par quelle molécule l'hexokinase est-elle inhibée ?",
+      "explanation": "C'est une inhibition allostérique par son propre produit.",
+      "choices": [
+        "Le glucose 6-phosphate",
+        "Le fructose 2,6-bisphosphate",
+        "L'AMPc",
+        "Le citryl-CoA"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch13-q-002",
+      "chapter": "ch13",
+      "section": "ch13.1",
+      "difficulty": 3,
+      "tags": [
+        "PFK",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle molécule inhibe la PFK de manière allostérique ?",
+      "explanation": "Le fructose 2,6-bisphosphate est au contraire un activateur.",
+      "choices": [
+        "L'ATP",
+        "Le NADPH",
+        "L'AMPc",
+        "Le fructose 2,6-bisphosphate"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch13-q-003",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 5,
+      "tags": [
+        "NADH",
+        "FADH2",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Expliquez pourquoi l'oxydation mitochondriale du NADH produit plus d'ATP que celle du FADH2.",
+      "explanation": "Le NADH est oxydé par le complexe I de la chaîne de transport des électrons, qui expulse 4 H+ en transférant les électrons au coenzyme Q. Le FADH2 donne ses électrons au complexe II, qui n'est pas une pompe à protons, avant le coenzyme Q. Ensuite, le trajet est le même jusqu'à la réduction de l'oxygène en eau. Bilan : 10 H+ expulsés pour le NADH, 6 H+ pour le FADH2. Comme l'ATP synthase est actionnée par le retour des H+ dans la matrice, le FADH2 donne moins d'ATP.",
+      "model_answer": "Le NADH est oxydé par le complexe I de la chaîne de transport des électrons, qui expulse 4 H+ en transférant les électrons au coenzyme Q. Le FADH2 donne ses électrons au complexe II, qui n'est pas une pompe à protons, avant le coenzyme Q. Ensuite, le trajet est le même jusqu'à la réduction de l'oxygène en eau. Bilan : 10 H+ expulsés pour le NADH, 6 H+ pour le FADH2. Comme l'ATP synthase est actionnée par le retour des H+ dans la matrice, le FADH2 donne moins d'ATP.",
+      "key_points": [
+        "NADH : complexe I, qui pompe 4 H+",
+        "FADH2 : complexe II, qui ne pompe pas",
+        "Même trajet à partir du coenzyme Q",
+        "Bilan : 10 H+ contre 6 H+",
+        "ATP synthase actionnée par le retour des H+"
+      ]
+    },
+    {
+      "id": "bc-ch13-q-004",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "NADH",
+        "FADH2",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Donnez un exemple de réaction qui produit du NADH et un exemple de réaction qui produit du FADH2.",
+      "explanation": "NADH : cétoglutarate en succinyl-CoA, par la cétoglutarate déshydrogénase. FADH2 : succinate en fumarate, par la succinate déshydrogénase.",
+      "model_answer": "NADH : cétoglutarate en succinyl-CoA, par la cétoglutarate déshydrogénase. FADH2 : succinate en fumarate, par la succinate déshydrogénase.",
+      "key_points": [
+        "NADH : cétoglutarate vers succinyl-CoA (cétoglutarate déshydrogénase)",
+        "FADH2 : succinate vers fumarate (succinate déshydrogénase)"
+      ]
+    },
+    {
+      "id": "bc-ch13-q-005",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 2,
+      "tags": [
+        "FADH2",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle réaction produit du FADH2 ?",
+      "explanation": "Par la succinate déshydrogénase. Le cétoglutarate donne du NADH.",
+      "choices": [
+        "Succinate en fumarate",
+        "Pyruvate en oxaloacétate",
+        "Acétyl-CoA + oxaloacétate en citrate",
+        "Cétoglutarate en succinyl-CoA"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch13-q-006",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "NADH",
+        "FADH2",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Combien de H+ sont expulsés au total par l'oxydation d'un NADH et d'un FADH2 ?",
+      "explanation": "La différence de 4 H+ vient du complexe I.",
+      "choices": [
+        "4 pour le NADH, 2 pour le FADH2",
+        "10 pour le NADH, 6 pour le FADH2",
+        "10 pour les deux",
+        "6 pour le NADH, 10 pour le FADH2"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch13-q-007",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "FADH2",
+        "complexe II",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Pourquoi le FADH2 donne-t-il moins d'ATP que le NADH ?",
+      "explanation": "",
+      "choices": [
+        "Il réduit l'oxygène en lactate",
+        "Il passe par le complexe II, qui ne pompe pas de protons",
+        "Il ne peut pas donner ses électrons au coenzyme Q",
+        "Il est oxydé dans le cytosol"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch13-q-008",
+      "chapter": "ch13",
+      "section": "ch13.2",
+      "difficulty": 3,
+      "tags": [
+        "citryl-CoA",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quel intermédiaire se forme entre oxaloacétate + acétyl-CoA et citrate ?",
+      "explanation": "Oxaloacétate + acétyl-CoA, puis citryl-CoA, puis citrate.",
+      "choices": [
+        "Le fumarate",
+        "Le malonyl-CoA",
+        "Le citryl-CoA",
+        "Le succinyl-CoA"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch13-q-009",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 3,
+      "tags": [
+        "NADH",
+        "FADH2"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "Le NADH est oxydé par le complexe {{1}} et le FADH2 par le complexe {{2}}. Tous deux donnent leurs électrons au coenzyme {{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "I",
+            "1"
+          ]
+        },
+        {
+          "answers": [
+            "II",
+            "2"
+          ]
+        },
+        {
+          "answers": [
+            "Q"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch13-q-010",
+      "chapter": "ch13",
+      "section": "ch13.3",
+      "difficulty": 2,
+      "tags": [
+        "chaîne respiratoire"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "À la fin de la chaîne de transport des électrons, l'oxygène est réduit en eau.",
+      "explanation": "",
+      "answer": true
+    },
+    {
+      "id": "bc-ch13-q-011",
+      "chapter": "ch13",
+      "section": "ch13.2",
+      "difficulty": 2,
+      "tags": [
+        "glycolyse"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 12
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "En conditions aérobies, le pyruvate de la glycolyse peut être converti en acétyl-CoA.",
+      "explanation": "Par la pyruvate déshydrogénase, par exemple dans un muscle en effort modéré.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch14-q-001",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 5,
+      "tags": [
+        "PKA",
+        "glycogène",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Détaillez le mécanisme d'activation de la PKA et ses conséquences sur le glycogène. Précisez l'hormone et l'organe.",
+      "explanation": "L'adrénaline (muscle) ou le glucagon (foie) se fixe sur son récepteur. L'AMPc produit active la PKA. La PKA phosphoryle, avec l'ATP comme donneur de phosphate, la phosphorylase kinase et l'active. Celle-ci phosphoryle la glycogène phosphorylase, qui dégrade le glycogène en glucose 1-phosphate. Le glucose 1-P est isomérisé en glucose 6-P : dans le muscle il alimente la glycolyse, dans le foie il est déphosphorylé et sécrété sous forme de glucose.",
+      "model_answer": "L'adrénaline (muscle) ou le glucagon (foie) se fixe sur son récepteur. L'AMPc produit active la PKA. La PKA phosphoryle, avec l'ATP comme donneur de phosphate, la phosphorylase kinase et l'active. Celle-ci phosphoryle la glycogène phosphorylase, qui dégrade le glycogène en glucose 1-phosphate. Le glucose 1-P est isomérisé en glucose 6-P : dans le muscle il alimente la glycolyse, dans le foie il est déphosphorylé et sécrété sous forme de glucose.",
+      "key_points": [
+        "Adrénaline (muscle) ou glucagon (foie)",
+        "AMPc puis PKA",
+        "PKA phosphoryle la phosphorylase kinase",
+        "Phosphorylase kinase active la glycogène phosphorylase",
+        "Glycogène donne glucose 1-P puis glucose 6-P",
+        "Muscle : glycolyse ; foie : glucose sécrété"
+      ]
+    },
+    {
+      "id": "bc-ch14-q-002",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 3,
+      "tags": [
+        "cascade",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle enzyme la PKA phosphoryle-t-elle directement pour activer la dégradation du glycogène ?",
+      "explanation": "C'est ensuite la phosphorylase kinase qui phosphoryle la glycogène phosphorylase.",
+      "choices": [
+        "La phosphorylase kinase",
+        "L'hexokinase",
+        "La glycogène phosphorylase",
+        "La phosphoglucose isomérase"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch14-q-003",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 2,
+      "tags": [
+        "glycogène phosphorylase",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quel est le produit direct de la glycogène phosphorylase ?",
+      "explanation": "Il est ensuite isomérisé en glucose 6-phosphate.",
+      "choices": [
+        "Le fructose 6-phosphate",
+        "Le glucose 6-phosphate",
+        "Le glucose 1-phosphate",
+        "Le glucose libre"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch14-q-004",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 3,
+      "tags": [
+        "cascade",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "La PKA active la phosphorylase {{1}}, qui active la glycogène {{2}}, qui libère du glucose {{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "kinase"
+          ]
+        },
+        {
+          "answers": [
+            "phosphorylase"
+          ]
+        },
+        {
+          "answers": [
+            "1-phosphate",
+            "1-P",
+            "1P",
+            "1 phosphate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch14-q-005",
+      "chapter": "ch14",
+      "section": "ch14.2",
+      "difficulty": 2,
+      "tags": [
+        "muscle",
+        "foie",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Que devient le glucose 6-phosphate issu du glycogène dans le muscle ?",
+      "explanation": "Dans le foie, au contraire, il est déphosphorylé et sécrété sous forme de glucose.",
+      "choices": [
+        "Il devient un corps cétonique",
+        "Il alimente la glycolyse",
+        "Il est déphosphorylé et sécrété",
+        "Il est exporté vers le Golgi"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch14-q-006",
+      "chapter": "ch14",
+      "section": "ch14.2",
+      "difficulty": 3,
+      "tags": [
+        "glucagon",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Le glucagon est l'hormone du jeûne. Quelle voie catabolique majeure contrôle-t-il dans le foie, quel en est le produit final, et quelle est la réaction contrôlée ?",
+      "explanation": "La dégradation du glycogène. Le produit final est le glucose, sécrété par le foie pour maintenir la concentration sanguine de glucose. Réaction contrôlée : la glycogène phosphorylase libère un glucose 1-phosphate à partir du glycogène, qui est raccourci d'autant.",
+      "model_answer": "La dégradation du glycogène. Le produit final est le glucose, sécrété par le foie pour maintenir la concentration sanguine de glucose. Réaction contrôlée : la glycogène phosphorylase libère un glucose 1-phosphate à partir du glycogène, qui est raccourci d'autant.",
+      "key_points": [
+        "Dégradation du glycogène",
+        "Produit final : glucose sécrété",
+        "Glycogène phosphorylase : glucose 1-P + glycogène restant"
+      ]
+    },
+    {
+      "id": "bc-ch14-q-007",
+      "chapter": "ch14",
+      "section": "ch14.2",
+      "difficulty": 2,
+      "tags": [
+        "adrénaline",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle hormone active la dégradation du glycogène dans les cellules musculaires ?",
+      "explanation": "Le glucagon agit sur le foie.",
+      "choices": [
+        "La vitamine C",
+        "L'adrénaline",
+        "Le glucagon",
+        "La calnexine"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch14-q-008",
+      "chapter": "ch14",
+      "section": "ch14.2",
+      "difficulty": 2,
+      "tags": [
+        "glucagon",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "priority": 2,
+      "type": "vrai_faux",
+      "question": "Sous l'action du glucagon, le foie dégrade son glycogène et sécrète du glucose.",
+      "explanation": "Cela maintient la concentration sanguine de glucose.",
+      "answer": true
+    },
+    {
+      "id": "bc-ch14-q-009",
+      "chapter": "ch14",
+      "section": "ch14.1",
+      "difficulty": 2,
+      "tags": [
+        "PKA"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "La PKA utilise le GTP comme donneur de groupement phosphate.",
+      "explanation": "Elle utilise l'ATP.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch15-q-001",
+      "chapter": "ch15",
+      "section": "ch15.1",
+      "difficulty": 4,
+      "tags": [
+        "glucagon",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 13
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Le glucagon : (1) quelle est sa nature, quel organe le produit et quand ? (2) Quelles voies contrôle-t-il et dans quels organes ?",
+      "explanation": "(1) C'est une hormone polypeptidique (petite protéine), produite par le pancréas en hypoglycémie, après une période de jeûne. (2) Dans le foie : il active la dégradation du glycogène en glucose, inhibe la synthèse de glycogène et active la néoglucogenèse à partir de précurseurs comme le pyruvate ; le glucose est sécrété pour relever la glycémie. Dans le tissu adipeux : il active la lipolyse, c'est-à-dire l'hydrolyse des triglycérides en acides gras et glycérol par des lipases.",
+      "model_answer": "(1) C'est une hormone polypeptidique (petite protéine), produite par le pancréas en hypoglycémie, après une période de jeûne. (2) Dans le foie : il active la dégradation du glycogène en glucose, inhibe la synthèse de glycogène et active la néoglucogenèse à partir de précurseurs comme le pyruvate ; le glucose est sécrété pour relever la glycémie. Dans le tissu adipeux : il active la lipolyse, c'est-à-dire l'hydrolyse des triglycérides en acides gras et glycérol par des lipases.",
+      "key_points": [
+        "Hormone polypeptidique, pancréas, hypoglycémie / jeûne",
+        "Foie : active la dégradation du glycogène, inhibe sa synthèse",
+        "Foie : active la néoglucogenèse",
+        "Tissu adipeux : active la lipolyse"
+      ]
+    },
+    {
+      "id": "bc-ch15-q-002",
+      "chapter": "ch15",
+      "section": "ch15.1",
+      "difficulty": 3,
+      "tags": [
+        "glucagon",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Quelles voies le glucagon active-t-il ?",
+      "explanation": "Il inhibe la synthèse de glycogène.",
+      "choices": [
+        "La dégradation du glycogène (foie)",
+        "La néoglucogenèse (foie)",
+        "La lipolyse (tissu adipeux)",
+        "La synthèse de glycogène (foie)"
+      ],
+      "correct": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "bc-ch15-q-003",
+      "chapter": "ch15",
+      "section": "ch15.1",
+      "difficulty": 1,
+      "tags": [
+        "glucagon",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quel organe produit le glucagon ?",
+      "explanation": "Le foie et le tissu adipeux sont ses cibles.",
+      "choices": [
+        "Le foie",
+        "Le tissu adipeux",
+        "Le pancréas",
+        "Le muscle"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch15-q-004",
+      "chapter": "ch15",
+      "section": "ch15.2",
+      "difficulty": 4,
+      "tags": [
+        "néoglucogenèse",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 8
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "La néoglucogenèse : (1) dans quel organe et quand est-elle active ? (2) Quel est son rôle ? (3) Quelle hormone l'active et par quel mécanisme ? (4) Quelle est la 1re étape de transformation du pyruvate ?",
+      "explanation": "(1) Dans le foie, en condition de jeûne. (2) Synthétiser du glucose et le sécréter pour maintenir la concentration sanguine de glucose. (3) Le glucagon ; il active dans le foie la cascade récepteur, protéine G, adénylcyclase, AMPc, PKA. (4) Le pyruvate est carboxylé en oxaloacétate par la pyruvate carboxylase, avec du bicarbonate, dans la mitochondrie.",
+      "model_answer": "(1) Dans le foie, en condition de jeûne. (2) Synthétiser du glucose et le sécréter pour maintenir la concentration sanguine de glucose. (3) Le glucagon ; il active dans le foie la cascade récepteur, protéine G, adénylcyclase, AMPc, PKA. (4) Le pyruvate est carboxylé en oxaloacétate par la pyruvate carboxylase, avec du bicarbonate, dans la mitochondrie.",
+      "key_points": [
+        "Foie, en jeûne",
+        "Maintenir la glycémie",
+        "Glucagon, AMPc, PKA",
+        "Pyruvate + bicarbonate donnent oxaloacétate (pyruvate carboxylase)"
+      ]
+    },
+    {
+      "id": "bc-ch15-q-005",
+      "chapter": "ch15",
+      "section": "ch15.2",
+      "difficulty": 2,
+      "tags": [
+        "néoglucogenèse",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 11
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle est la première étape de la néoglucogenèse à partir du pyruvate ?",
+      "explanation": "Par la pyruvate carboxylase.",
+      "choices": [
+        "Pyruvate en lactate",
+        "Pyruvate en acétyl-CoA",
+        "Pyruvate en phosphoénolpyruvate directement",
+        "Pyruvate en oxaloacétate"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch15-q-006",
+      "chapter": "ch15",
+      "section": "ch15.3",
+      "difficulty": 5,
+      "tags": [
+        "corps cétoniques",
+        "cerveau",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Quand le glucose manque, sur quelle famille de molécules repose le métabolisme énergétique du cerveau ? Décrivez-les, indiquez où et à partir de quoi elles sont produites, et comment elles remplacent le glucose.",
+      "explanation": "Sur les corps cétoniques : l'acétoacétate et le (D-3-)hydroxybutyrate. Ils sont synthétisés dans le foie à partir d'acétyl-CoA : l'oxaloacétate est mobilisé pour la néoglucogenèse, le cycle de Krebs n'est plus alimenté et l'acétyl-CoA en excès se condense. Sécrétés par le foie, ils sont reconvertis en acétyl-CoA dans le cerveau, ce qui alimente le cycle de Krebs et la respiration cellulaire et produit de l'ATP. L'énoncé demande aussi de dessiner l'un d'eux : le document ne donne pas la structure.",
+      "model_answer": "Sur les corps cétoniques : l'acétoacétate et le (D-3-)hydroxybutyrate. Ils sont synthétisés dans le foie à partir d'acétyl-CoA : l'oxaloacétate est mobilisé pour la néoglucogenèse, le cycle de Krebs n'est plus alimenté et l'acétyl-CoA en excès se condense. Sécrétés par le foie, ils sont reconvertis en acétyl-CoA dans le cerveau, ce qui alimente le cycle de Krebs et la respiration cellulaire et produit de l'ATP. L'énoncé demande aussi de dessiner l'un d'eux : le document ne donne pas la structure.",
+      "key_points": [
+        "Acétoacétate et hydroxybutyrate",
+        "Foie, à partir d'acétyl-CoA",
+        "Oxaloacétate pris par la néoglucogenèse",
+        "Reconversion en acétyl-CoA dans le cerveau",
+        "Cycle de Krebs, respiration cellulaire, ATP"
+      ]
+    },
+    {
+      "id": "bc-ch15-q-007",
+      "chapter": "ch15",
+      "section": "ch15.3",
+      "difficulty": 2,
+      "tags": [
+        "corps cétoniques",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 10
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Lesquels sont des corps cétoniques ?",
+      "explanation": "Ne pas confondre acétoacétate et oxaloacétate.",
+      "choices": [
+        "Lactate",
+        "Oxaloacétate",
+        "Citrate",
+        "Hydroxybutyrate",
+        "Acétoacétate"
+      ],
+      "correct": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch15-q-008",
+      "chapter": "ch15",
+      "section": "ch15.3",
+      "difficulty": 2,
+      "tags": [
+        "corps cétoniques",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Dans quel organe les corps cétoniques sont-ils principalement produits ?",
+      "explanation": "Le cerveau les utilise.",
+      "choices": [
+        "Le cerveau",
+        "Le muscle",
+        "Le foie",
+        "Le pancréas"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch15-q-009",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 5,
+      "tags": [
+        "oxaloacétate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "L'oxaloacétate : (1) décrivez une réaction qui le régénère. (2) En quoi peut-il être transformé, dans quelles conditions et dans quels organes ?",
+      "explanation": "(1) Carboxylation du pyruvate par la pyruvate carboxylase, ou oxydation du malate par la malate déshydrogénase dans le cycle de Krebs. (2) En citrate quand le cycle de Krebs est actif : muscle squelettique en effort modéré, muscle cardiaque, tissus gros consommateurs d'ATP. En phosphoénolpyruvate par la PEP carboxykinase quand la néoglucogenèse est active : foie en jeûne, signalé par le glucagon. En malate dans le cytosol, lors du transport de l'acétyl-CoA de la mitochondrie vers le cytosol, pour la synthèse des acides gras : adipocytes. L'énoncé demande aussi sa structure, absente du document.",
+      "model_answer": "(1) Carboxylation du pyruvate par la pyruvate carboxylase, ou oxydation du malate par la malate déshydrogénase dans le cycle de Krebs. (2) En citrate quand le cycle de Krebs est actif : muscle squelettique en effort modéré, muscle cardiaque, tissus gros consommateurs d'ATP. En phosphoénolpyruvate par la PEP carboxykinase quand la néoglucogenèse est active : foie en jeûne, signalé par le glucagon. En malate dans le cytosol, lors du transport de l'acétyl-CoA de la mitochondrie vers le cytosol, pour la synthèse des acides gras : adipocytes. L'énoncé demande aussi sa structure, absente du document.",
+      "key_points": [
+        "Pyruvate carboxylase ou malate déshydrogénase",
+        "Citrate : Krebs, muscles",
+        "PEP (PEP carboxykinase) : néoglucogenèse, foie en jeûne",
+        "Malate : synthèse des acides gras, adipocytes"
+      ]
+    },
+    {
+      "id": "bc-ch15-q-010",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 3,
+      "tags": [
+        "PEP carboxykinase",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle enzyme transforme l'oxaloacétate en phosphoénolpyruvate ?",
+      "explanation": "Quand la néoglucogenèse est active, dans le foie en jeûne.",
+      "choices": [
+        "La citrate synthase",
+        "La pyruvate carboxylase",
+        "La malate déshydrogénase",
+        "La PEP carboxykinase"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch15-q-011",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 3,
+      "tags": [
+        "oxaloacétate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Quelles enzymes peuvent produire de l'oxaloacétate ?",
+      "explanation": "Les deux dernières consomment l'oxaloacétate.",
+      "choices": [
+        "La citrate synthase",
+        "La PEP carboxykinase",
+        "La malate déshydrogénase (cycle de Krebs)",
+        "La pyruvate carboxylase"
+      ],
+      "correct": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch15-q-012",
+      "chapter": "ch15",
+      "section": "ch15.4",
+      "difficulty": 4,
+      "tags": [
+        "oxaloacétate",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "En quoi l'oxaloacétate peut-il être transformé ?",
+      "explanation": "Citrate (Krebs), PEP (néoglucogenèse), malate (cytosol, synthèse des acides gras).",
+      "choices": [
+        "Phosphoénolpyruvate",
+        "Malate",
+        "Ribose 5-phosphate",
+        "Citrate"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch15-q-013",
+      "chapter": "ch15",
+      "section": "ch15.3",
+      "difficulty": 2,
+      "tags": [
+        "cerveau"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Le cerveau utilise de préférence les corps cétoniques, même quand le glucose est abondant.",
+      "explanation": "Il utilise de préférence le glucose. Les corps cétoniques prennent le relais quand les réserves de glucose s'épuisent.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch15-q-014",
+      "chapter": "ch15",
+      "section": "ch15.2",
+      "difficulty": 2,
+      "tags": [
+        "néoglucogenèse"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "La néoglucogenèse est surtout active dans le foie après un repas riche.",
+      "explanation": "Elle est surtout active en condition de jeûne.",
+      "answer": false
+    },
+    {
+      "id": "bc-ch16-q-001",
+      "chapter": "ch16",
+      "section": "ch16.1",
+      "difficulty": 4,
+      "tags": [
+        "pentoses phosphates",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Voie des pentoses phosphates : (1) quel est le précurseur et dans quelle autre voie intervient-il ? (2) Quels sont les produits majeurs et à quoi servent-ils ? (3) Pourquoi cette voie protège-t-elle des ROS ?",
+      "explanation": "(1) Le glucose 6-phosphate, qui intervient aussi dans la glycolyse et la néoglucogenèse. (2) Le NADPH, nécessaire à la synthèse des acides gras, et le ribose 5-phosphate, composant des nucléotides, nécessaire à la synthèse des acides nucléiques. (3) Les ROS endommagent l'ADN, les protéines et les membranes. Le NADPH de la phase oxydative est le cofacteur de la glutathion réductase, qui régénère le glutathion réduit (GSH). Le GSH réduit les ROS en eau et s'oxyde en GSSG. L'énoncé demande aussi la structure du G6P, absente du document.",
+      "model_answer": "(1) Le glucose 6-phosphate, qui intervient aussi dans la glycolyse et la néoglucogenèse. (2) Le NADPH, nécessaire à la synthèse des acides gras, et le ribose 5-phosphate, composant des nucléotides, nécessaire à la synthèse des acides nucléiques. (3) Les ROS endommagent l'ADN, les protéines et les membranes. Le NADPH de la phase oxydative est le cofacteur de la glutathion réductase, qui régénère le glutathion réduit (GSH). Le GSH réduit les ROS en eau et s'oxyde en GSSG. L'énoncé demande aussi la structure du G6P, absente du document.",
+      "key_points": [
+        "Précurseur : glucose 6-P (aussi glycolyse, néoglucogenèse)",
+        "NADPH : synthèse des acides gras",
+        "Ribose 5-P : nucléotides, acides nucléiques",
+        "NADPH, glutathion réductase, GSH",
+        "GSH réduit les ROS en eau et devient GSSG"
+      ]
+    },
+    {
+      "id": "bc-ch16-q-002",
+      "chapter": "ch16",
+      "section": "ch16.1",
+      "difficulty": 1,
+      "tags": [
+        "pentoses phosphates",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quel est le précurseur de la voie des pentoses phosphates ?",
+      "explanation": "Le ribose 5-phosphate est un produit.",
+      "choices": [
+        "Le ribose 5-phosphate",
+        "Le glucose 6-phosphate",
+        "L'acétyl-CoA",
+        "Le pyruvate"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch16-q-003",
+      "chapter": "ch16",
+      "section": "ch16.1",
+      "difficulty": 2,
+      "tags": [
+        "pentoses phosphates",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qrm",
+      "question": "Quels sont les produits majeurs de la voie des pentoses phosphates ?",
+      "explanation": "",
+      "choices": [
+        "FADH2",
+        "NADPH",
+        "Acétyl-CoA",
+        "Lactate",
+        "Ribose 5-phosphate"
+      ],
+      "correct": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch16-q-004",
+      "chapter": "ch16",
+      "section": "ch16.1",
+      "difficulty": 2,
+      "tags": [
+        "ribose 5-phosphate",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "À quoi sert le ribose 5-phosphate ?",
+      "explanation": "Il est donc nécessaire à la synthèse des acides nucléiques, par exemple lors de la réplication.",
+      "choices": [
+        "À la synthèse des nucléotides",
+        "À la réduction des ROS",
+        "À l'activation de la PKA",
+        "À la synthèse des corps cétoniques"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch16-q-005",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 4,
+      "tags": [
+        "NADPH",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "ouverte",
+      "question": "Le NADPH : (1) quelle voie en produit le plus ? (2) Décrivez une réaction qui en produit. (3) Quelle voie en consomme beaucoup ? (4) Quelle autre fonction importante exerce-t-il ?",
+      "explanation": "(1) La voie des pentoses phosphates, dans sa phase oxydative. (2) Glucose 6-phosphate en 6-phosphoglucono-δ-lactone, par la G6P déshydrogénase : c'est une oxydoréduction. (3) La synthèse des acides gras. (4) La protection contre les ROS : il est l'agent réducteur qui régénère le glutathion réduit (GSH) via la glutathion réductase. Le GSH réduit les ROS en H2O et devient GSSG.",
+      "model_answer": "(1) La voie des pentoses phosphates, dans sa phase oxydative. (2) Glucose 6-phosphate en 6-phosphoglucono-δ-lactone, par la G6P déshydrogénase : c'est une oxydoréduction. (3) La synthèse des acides gras. (4) La protection contre les ROS : il est l'agent réducteur qui régénère le glutathion réduit (GSH) via la glutathion réductase. Le GSH réduit les ROS en H2O et devient GSSG.",
+      "key_points": [
+        "Pentoses phosphates, phase oxydative",
+        "G6P vers 6-phosphoglucono-δ-lactone (G6P déshydrogénase), oxydoréduction",
+        "Synthèse des acides gras",
+        "Régénère le GSH contre les ROS"
+      ]
+    },
+    {
+      "id": "bc-ch16-q-006",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 3,
+      "tags": [
+        "glutathion",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Comment le NADPH protège-t-il la cellule contre les ROS ?",
+      "explanation": "C'est le GSH qui réduit les ROS en eau.",
+      "choices": [
+        "Il permet de régénérer le glutathion réduit (GSH)",
+        "Il dégrade les ROS dans le lysosome",
+        "Il oxyde le glutathion en GSSG",
+        "Il active l'ATP synthase"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch16-q-007",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 3,
+      "tags": [
+        "glutathion",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Sous quelle forme se trouve le glutathion après avoir réduit des ROS ?",
+      "explanation": "La glutathion réductase le ramène ensuite en GSH.",
+      "choices": [
+        "NADPH",
+        "GSH (réduit)",
+        "6-phosphogluconate",
+        "GSSG (oxydé)"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch16-q-008",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 3,
+      "tags": [
+        "glutathion",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "Le {{1}} réduit les ROS en eau et devient {{2}}. La glutathion réductase le régénère grâce au {{3}}.",
+      "blanks": [
+        {
+          "answers": [
+            "GSH",
+            "glutathion réduit"
+          ]
+        },
+        {
+          "answers": [
+            "GSSG",
+            "glutathion oxydé"
+          ]
+        },
+        {
+          "answers": [
+            "NADPH"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch16-q-009",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 2,
+      "tags": [
+        "NADPH",
+        "examen : priorité haute"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 3,
+      "type": "qcm",
+      "question": "Quelle voie consomme une quantité importante de NADPH ?",
+      "explanation": "",
+      "choices": [
+        "La synthèse des acides gras",
+        "La bêta-oxydation",
+        "La glycolyse",
+        "La dégradation du glycogène"
+      ],
+      "correct": [
+        0
+      ]
+    },
+    {
+      "id": "bc-ch16-q-010",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 2,
+      "tags": [
+        "ROS"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        }
+      ],
+      "type": "qrm",
+      "question": "Quels composants cellulaires les ROS endommagent-elles ?",
+      "explanation": "D'où leur toxicité pour la cellule.",
+      "choices": [
+        "L'ADN",
+        "Les membranes",
+        "Aucun : elles sont inoffensives",
+        "Les protéines"
+      ],
+      "correct": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "bc-ch16-q-011",
+      "chapter": "ch16",
+      "section": "ch16.2",
+      "difficulty": 2,
+      "tags": [
+        "NADPH"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 15
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Le NADPH est produit lors de la phase oxydative de la voie des pentoses phosphates.",
+      "explanation": "",
+      "answer": true
+    },
+    {
+      "id": "bc-ch17-q-001",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 5,
+      "tags": [
+        "triglycérides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 14
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Quelle classe de lipides est une source énergétique importante chez les animaux ? Où sont-ils stockés, en quoi sont-ils dégradés, et comment contribuent-ils à la production d'énergie ?",
+      "explanation": "Les triglycérides (triacylglycérols), stockés dans le tissu adipeux. Ils sont dégradés en glycérol et acides gras. Le glycérol est converti en dihydroxyacétone phosphate (DHAP) et alimente la glycolyse : ATP et pyruvate, puis, avec O2, cycle de Krebs et phosphorylations oxydatives. Les acides gras sont dégradés par la bêta-oxydation en acétyl-CoA, NADH et FADH2. L'acétyl-CoA alimente le cycle de Krebs ; NADH et FADH2 sont réoxydés par les phosphorylations oxydatives, ce qui produit l'ATP via l'ATP synthase. L'énoncé demande aussi leur structure générale : un glycérol lié à des acides gras.",
+      "model_answer": "Les triglycérides (triacylglycérols), stockés dans le tissu adipeux. Ils sont dégradés en glycérol et acides gras. Le glycérol est converti en dihydroxyacétone phosphate (DHAP) et alimente la glycolyse : ATP et pyruvate, puis, avec O2, cycle de Krebs et phosphorylations oxydatives. Les acides gras sont dégradés par la bêta-oxydation en acétyl-CoA, NADH et FADH2. L'acétyl-CoA alimente le cycle de Krebs ; NADH et FADH2 sont réoxydés par les phosphorylations oxydatives, ce qui produit l'ATP via l'ATP synthase. L'énoncé demande aussi leur structure générale : un glycérol lié à des acides gras.",
+      "key_points": [
+        "Triglycérides, tissu adipeux",
+        "Dégradés en glycérol + acides gras",
+        "Glycérol : DHAP, glycolyse",
+        "Acides gras : bêta-oxydation (acétyl-CoA, NADH, FADH2)",
+        "Krebs et phosphorylations oxydatives : ATP"
+      ]
+    },
+    {
+      "id": "bc-ch17-q-002",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 2,
+      "tags": [
+        "bêta-oxydation",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        }
+      ],
+      "priority": 2,
+      "type": "qrm",
+      "question": "Que produit la bêta-oxydation des acides gras ?",
+      "explanation": "Le NADPH sert au contraire à synthétiser les acides gras.",
+      "choices": [
+        "Glycérol",
+        "FADH2",
+        "NADH",
+        "NADPH",
+        "Acétyl-CoA"
+      ],
+      "correct": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "bc-ch17-q-003",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 3,
+      "tags": [
+        "glycérol",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "En quoi le glycérol est-il converti pour entrer dans la glycolyse ?",
+      "explanation": "",
+      "choices": [
+        "En glucose 1-phosphate",
+        "En oxaloacétate",
+        "En dihydroxyacétone phosphate (DHAP)",
+        "En acétyl-CoA"
+      ],
+      "correct": [
+        2
+      ]
+    },
+    {
+      "id": "bc-ch17-q-004",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 1,
+      "tags": [
+        "triglycérides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 16
+        },
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle classe de lipides est la réserve énergétique principale chez les animaux ?",
+      "explanation": "Les phospholipides composent surtout les membranes.",
+      "choices": [
+        "Les corps cétoniques",
+        "Les triglycérides",
+        "Les glycoprotéines",
+        "Les phospholipides"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch17-q-005",
+      "chapter": "ch17",
+      "section": "ch17.2",
+      "difficulty": 3,
+      "tags": [
+        "phospholipides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "ouverte",
+      "question": "Les phospholipases agissent sur quelle classe de lipides ? Précisez les parties invariantes et variables de ces lipides, et leur fonction principale.",
+      "explanation": "Les phospholipides. Partie invariante : le glycérol associé au groupement phosphate. Parties variables : les acides gras (nombre de carbones, doubles liaisons) et un groupement fixé au phosphate. Fonction principale : composer les membranes cellulaires, grâce à leur caractère amphipathique.",
+      "model_answer": "Les phospholipides. Partie invariante : le glycérol associé au groupement phosphate. Parties variables : les acides gras (nombre de carbones, doubles liaisons) et un groupement fixé au phosphate. Fonction principale : composer les membranes cellulaires, grâce à leur caractère amphipathique.",
+      "key_points": [
+        "Phospholipides",
+        "Invariant : glycérol + phosphate",
+        "Variable : acides gras et groupement lié au phosphate",
+        "Fonction : membranes, caractère amphipathique"
+      ]
+    },
+    {
+      "id": "bc-ch17-q-006",
+      "chapter": "ch17",
+      "section": "ch17.2",
+      "difficulty": 2,
+      "tags": [
+        "phospholipides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle partie d'un phospholipide est invariante ?",
+      "explanation": "",
+      "choices": [
+        "Le groupement lié au phosphate",
+        "Le nombre de doubles liaisons",
+        "La longueur des acides gras",
+        "Le glycérol associé au phosphate"
+      ],
+      "correct": [
+        3
+      ]
+    },
+    {
+      "id": "bc-ch17-q-007",
+      "chapter": "ch17",
+      "section": "ch17.2",
+      "difficulty": 2,
+      "tags": [
+        "phospholipides",
+        "examen : question probable"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "priority": 2,
+      "type": "qcm",
+      "question": "Quelle propriété permet aux phospholipides de former les membranes ?",
+      "explanation": "Amphipathique : une partie hydrophile et une partie hydrophobe.",
+      "choices": [
+        "Leur solubilité totale dans l'eau",
+        "Leur caractère amphipathique",
+        "Leur richesse en glucose",
+        "Leur charge globale nulle"
+      ],
+      "correct": [
+        1
+      ]
+    },
+    {
+      "id": "bc-ch17-q-008",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 2,
+      "tags": [
+        "triglycérides"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "type": "texte_a_trous",
+      "question": "Complète le texte.",
+      "explanation": "",
+      "text": "Un triglycéride est dégradé en {{1}} et en acides {{2}}.",
+      "blanks": [
+        {
+          "answers": [
+            "glycérol"
+          ]
+        },
+        {
+          "answers": [
+            "gras"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc-ch17-q-009",
+      "chapter": "ch17",
+      "section": "ch17.1",
+      "difficulty": 2,
+      "tags": [
+        "glycérol"
+      ],
+      "source": [
+        {
+          "file": "Braquage-InshAllahh 2.pdf",
+          "page": 17
+        }
+      ],
+      "type": "vrai_faux",
+      "question": "Seuls les acides gras d'un triglycéride peuvent servir à produire de l'ATP.",
+      "explanation": "Le glycérol aussi : converti en DHAP, il alimente la glycolyse.",
+      "answer": false
+    }
+  ]
+}

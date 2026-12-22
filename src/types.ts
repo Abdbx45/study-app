@@ -9,7 +9,7 @@ interface BaseItem {
   chapter: string;
   section?: string;
   difficulty: number; // 1..5
-  /** Probabilité de tomber à l'examen d'après les annales : 3 très fréquent, 2 fréquent, 1 tombé une fois. */
+  /** Probabilité de tomber à l'examen, de 3 (la plus forte) à 1. Libellés : voir Subject.priority. */
   priority?: number;
   tags: string[];
   source: SourceRef[];
@@ -58,9 +58,16 @@ export interface Chapter {
   sections?: { id: string; title: string }[];
 }
 
+/** D'où viennent les priorités d'examen d'un cours et comment les afficher (chapters.json → subject.priority). */
+export interface PriorityInfo {
+  note: string;
+  labels: Record<string, string>; // clé = niveau de priorité (1 à 3)
+}
+
 export interface Subject {
   id: string;
   title: string;
+  priority: PriorityInfo;
   chapters: Chapter[];
   items: Item[];
 }
